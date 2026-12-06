@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.7.0 (2026-12-06)
+
+- [neutral] The sphere of 500 light-years around the Sun is written as a vector from Gaia DR3 (217,965 stars with M_G below 8; density 0.0144 per cubic parsec; dispersions 36, 27 and 19 km/s), with four layers filled (two measured, two inferred) and four unknown, and a holdout sphere that resembles it within the thresholds fixed before (I-0007, C-0033 to C-0035). The first Gaia fetches were truncated at 50,000 rows and discarded. Nothing was compared with a published local value yet (T-0019).
 ## 0.6.0 (2026-12-06)
 
 - [neutral] A literature-level audit of the layers of M31 against the 81 arcseconds of a SOL-500 region finds the rings at 5 and 10 kpc and the region between them comparable on both sides of the disc, the ring at 15 kpc only on the northeast, the centre with a caveat of crowding, and NGC 206 unknown (I-0006, C-0032); the sourced values of the distance, the inclination and the rotation of M31 bracket the working ones (C-0028 to C-0031). Nothing was downloaded; the prediction was inconsistent with its own manifest (the radial reach of PHAT), recorded in the iteration. Five sources are raised from `not read` to the abstract or extract level and three new ones recorded.

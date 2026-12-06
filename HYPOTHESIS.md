@@ -1,6 +1,6 @@
 # ANDROMEDA: the aim of the programme
 
-**Version:** 0.6.0
+**Version:** 0.7.0
 
 **Status:** a research programme stated as an aim, not as a hypothesis (D-0005). Unpublished and not peer reviewed.
 
@@ -57,5 +57,5 @@ In the order of [docs/PLAN.md](docs/PLAN.md), one iteration each:
 4. Q-0008: answered at toy scale by I-0004 (C-0017 to C-0023): stars locate the dust at any inclination, beating rotation at 77 degrees from 100 stars; the stellar scale height sets a floor; dust tied to gas is an assumption (C-0023).
 5. Q-0006: answered by I-0005 (C-0024 to C-0027, D-0009): the light cone is negligible for the slow observables, marginal for HII regions and young stars, excluded for supernova remnants across the disc.
 6. Q-0004: answered at the level of documentation by I-0006 (C-0032): the rings at 5 and 10 kpc and between them are comparable on both sides, the ring at 15 kpc on the northeast side; files and footprints are T-0018.
-7. Q-0005: SOL-R as a feature vector from Milky Way data.
+7. Q-0005: answered by I-0007 (C-0035): four of eight layers of SOL-R from Gaia DR3; the rest is T-0019.
 8. Q-0009: what a Synthetic Observer recovers, feature by feature, of SOL-500 placed at the distance of M31.

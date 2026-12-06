@@ -1,0 +1,79 @@
+{
+  "question": "Q-0005",
+  "iteration": "I-0007",
+  "frozen": "2026-12-06, before any query beyond the exploration listed in the iteration",
+  "radius_ly": 500,
+  "radius_pc": 153.301,
+  "min_parallax_mas_reference": 6.5231,
+  "release": "Gaia DR3, table gaiadr3.gaia_source, through the ESA TAP service (https://gea.esac.esa.int/tap-server/tap), synchronous queries",
+  "cuts": {
+    "parallax_over_error_min": 10,
+    "note": "the parallax zero-point offset (about -0.02 mas) is not corrected: it moves a distance of 153 pc by about 0.3 percent"
+  },
+  "reference_sphere": {
+    "centre": "the Sun",
+    "radius_pc": 153.301
+  },
+  "holdout_sphere": {
+    "centre_pc_galactic_xyz": [
+      -350.0,
+      0.0,
+      0.0
+    ],
+    "radius_pc": 153.301,
+    "note": "centred 350 pc toward the Galactic anticentre direction (x towards the centre); disjoint from the reference sphere; not looked at before this commit; not to be tuned on in 0.8"
+  },
+  "completeness_cut": {
+    "absolute_G_max": 8.0,
+    "note": "a luminosity cut at which both spheres are expected to be near complete: apparent G<=17 at 500 pc needs M_G<=8.5"
+  },
+  "features": {
+    "stars": [
+      "number density of stars with M_G<8 (per cubic parsec)",
+      "luminosity function: counts in bins of M_G of 1 mag from -2 to 8"
+    ],
+    "kinematics": [
+      "velocity dispersion of the three components from stars with a Gaia radial velocity, M_G<8"
+    ],
+    "dust": [
+      "median Gaia GSP-Phot extinction A_G of stars in the sphere (inferred, model dependent)",
+      "3D dust map of S-0001 (not fetched here)"
+    ],
+    "chemistry": [
+      "median GSP-Phot [M/H] (inferred, model dependent)"
+    ],
+    "history": [
+      "star formation history (not attempted)"
+    ],
+    "gas": [
+      "HI, H2, ionised gas, hot plasma (no data fetched)"
+    ],
+    "fields": [
+      "magnetic field, UV, X-ray (no data fetched)"
+    ],
+    "structure": [
+      "not attempted"
+    ]
+  },
+  "expected_status": {
+    "stars": "measured",
+    "kinematics": "measured",
+    "dust": "inferred",
+    "chemistry": "inferred",
+    "history": "unknown",
+    "gas": "unknown",
+    "fields": "unknown",
+    "structure": "unknown"
+  },
+  "thresholds": {
+    "density_ratio_holdout_over_reference": [
+      0.7,
+      1.4
+    ],
+    "lf_max_relative_difference_per_bin": 0.5,
+    "dispersion_ratio": [
+      0.7,
+      1.4
+    ]
+  }
+}
