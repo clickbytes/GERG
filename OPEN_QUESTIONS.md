@@ -4,13 +4,7 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-## Q-0009 · What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0009.md)
-
-**Blocked by:** Q-0004, Q-0005
-
-**What would close it.** For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; and the same for at least one holdout region of the Milky Way that was not used to build the pipeline. Negative controls as in docs/VALIDATION.md section 5.
+No question is open.
 
 ## Settled
 
@@ -22,3 +16,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0006](questions/Q-0006.md) · Does light-cone synchronisation change any observable used here by more than its uncertainty? · answered by I-0005, D-0009
 - [Q-0007](questions/Q-0007.md) · How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? · answered by I-0003, D-0008
 - [Q-0008](questions/Q-0008.md) · Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? · answered by I-0004
+- [Q-0009](questions/Q-0009.md) · What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? · answered by I-0008

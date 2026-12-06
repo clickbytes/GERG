@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.7.0** · a research programme, not peer reviewed
+**Version 0.8.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -36,6 +36,7 @@ Standard physics is the baseline throughout (C-0001). Work done to look around b
 | [D-0008](../decisions/D-0008.md) | Calibration is checked on clouds drawn from the model's own prior over all azimuths; the model carries the population prior of the generator | 2026-12-06 |
 | [D-0009](../decisions/D-0009.md) | The light cone is not part of the main chain of models: M6 stays optional, for HII regions and young stars across the disc, and visible supernova remnants are not used across it | 2026-12-06 |
 | [D-0010](../decisions/D-0010.md) | Native work is deferred past iteration 0.8: the runs so far are single-thread Python of seconds to two minutes | 2026-12-06 |
+| [D-0011](../decisions/D-0011.md) | The solver of I-0008 marginalises the completeness curve and integrates each bin; the world's nuisance is drawn from the solver's priors | 2026-12-07 |
 
 ## 2. Claims and their evidence
 
@@ -78,6 +79,13 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0033](../claims/C-0033.md) | From Gaia DR3 the 500 light-year sphere around the Sun holds 217,965 stars with M_G below 8 and parallax over error above 10, a density of 0.01444 per cubic parsec, with velocity dispersions of 36.2, 26.8 and 19.1 km/s | observation | computed | unknown | not compared |
 | [C-0034](../claims/C-0034.md) | A second sphere of 500 light-years centred 350 pc toward the Galactic anticentre has a density 0.77, luminosity function bins 0.64 to 0.76 and dispersions 0.93 to 0.98 of the Sun's sphere, and a median extinction 4.3 times higher | computation | computed | unknown | not compared |
 | [C-0035](../claims/C-0035.md) | From Gaia DR3 alone four of the eight layers of SOL-R can be filled for a sphere of 500 light-years, two as measured and two as inferred, and four stay unknown | computation | computed | unknown | not compared |
+| [C-0036](../claims/C-0036.md) | The experiment of I-0008 assumes that the disc has the stars and the dust of the Sun's neighbourhood, that Gaia G stands for F475W, and that completeness is a logistic curve in the magnitude whose midpoint is the 50 percent limit of PHAST | assumption | assumed | unknown | not compared |
+| [C-0037](../claims/C-0037.md) | With the dust density known, the four bright luminosity bins (M_G -2 to 2) of the Sun's sphere are recovered from resolved stars at 779 kpc with a posterior sd of 0.04 to 0.15 dex, no bias, and 90 percent intervals that cover the truth 0.78 to 0.87 of the time | computation | computed | unknown | not compared |
+| [C-0038](../claims/C-0038.md) | With the dust density unknown over two decades, the posterior sd of the bright bins rises to 0.16 to 0.59 dex and at 77 degrees none of the ten luminosity bins is identifiable | computation | computed | unknown | not compared |
+| [C-0039](../claims/C-0039.md) | A solver that took the bin centre and one completeness width was sharp and wrong: sd 0.02 dex, bias 0.26 to 0.89 dex and coverage 0 to 0.33 for the bins near the completeness limit | computation | computed | unknown | not compared |
+| [C-0040](../claims/C-0040.md) | The faint luminosity bins (M_G 3 to 8) are not identifiable at any inclination, with the dust density known or unknown: the posterior sd is 0.44 to 1.5 dex | computation | computed | unknown | not compared |
+| [C-0041](../claims/C-0041.md) | A scale height of 0.95 kpc against a prior of 0.77 +/- 0.08, a dust layer half as thick as the stars and a radial gradient bias the bright bins by 0.09 to 0.36 dex, growing with inclination, with the intervals missing the truth | computation | computed | unknown | not compared |
+| [C-0042](../claims/C-0042.md) | On the second sphere, run once with the pipeline unchanged, the pattern of C-0037, C-0038, C-0040 and C-0041 repeats: sd 0.04 to 0.15 dex and coverage 0.81 to 0.89 with the dust known, no bright bin identifiable at 77 degrees with it unknown, faint bins not identifiable, bias 0.09 to 0.36 dex in the mismatched world | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -85,4 +93,4 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |
+| | No question is open. | | | |

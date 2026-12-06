@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.7.0** · a research programme, not peer reviewed
+**Version 0.8.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 35: 4 assumed, 5 reported, 24 computed, 2 derived |
-| Questions | 1 open or proposed, of 9 |
-| Decisions | 10 in force, 0 superseded |
-| Iterations | 7: 7 closed |
+| Claims | 42: 5 assumed, 5 reported, 30 computed, 2 derived |
+| Questions | 0 open or proposed, of 9 |
+| Decisions | 11 in force, 0 superseded |
+| Iterations | 8: 8 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
-| Open tasks | 17, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 18 neutral |
+| Open tasks | 18, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 19 neutral |
 
 ## What has been overturned
 
@@ -57,12 +57,19 @@ Nothing yet.
 - [C-0033](../claims/C-0033.md) · observation, computed · On 2026-12-06 a query of Gaia DR3 (gaiadr3.gaia_source, ESA TAP, cuts in analysis/q0005/manifest.json) returned 217,965 stars inside 153.3 pc with absolute magnitude M_G below 8 (no extinction correction) and parallax over error above 10, a density of 0.01444…
 - [C-0034](../claims/C-0034.md) · computation, computed · On 2026-12-06, with the same query and cuts, the holdout sphere (centre (-350, 0, 0) pc Galactic, radius 153.3 pc, fixed in the manifest before it was looked at) holds 167,065 stars with M_G below 8, a density of 0.011070 per cubic parsec, 0.77 of the referen…
 - [C-0035](../claims/C-0035.md) · computation, computed · The vector of analysis/results/q0005.csv has, for each sphere, the stars and kinematics layers with status measured (with the selection of C-0033), the dust (GSP-Phot A_G) and chemistry (GSP-Phot [M/H]) layers with status inferred, model dependent, and the hi…
+- [C-0036](../claims/C-0036.md) · assumption, assumed · Inputs of the Synthetic Observer of I-0008, taken as given and not tested: (1) the stars of the whole disc have the luminosity function of C-0033 scaled only by the radial and vertical profile; (2) the dust density is that of C-0033's median extinction over t…
+- [C-0037](../claims/C-0037.md) · computation, computed · In the matched world of I-0008 (nuisance drawn from the solver's priors) with the dust density known, over inclinations 30, 60 and 77 degrees, three dust densities and two completeness limits (180 realisations per cell), the bins M_G -2 to -1, -1 to 0, 0 to 1…
+- [C-0038](../claims/C-0038.md) · computation, computed · In the same experiment with a log-uniform prior on the dust density from 0.1 to 10 times that of the template (seven points), the median posterior sd of log10 density is 0.158, 0.206, 0.277 and 0.395 dex for the bins M_G -2 to 2 at 30 degrees, 0.248 to 0.485…
+- [C-0039](../claims/C-0039.md) · computation, computed · In the first run of I-0008 (analysis/results/q0009_first_run.csv), with the dust density known and a world that matched the solver's geometry, the bins M_G 2 to 5 had a posterior sd of 0.014 to 0.027 dex, a median bias of 0.255 to 0.885 dex at 30 degrees (0.2…
+- [C-0040](../claims/C-0040.md) · computation, computed · In the matched world of the third run the bins M_G 3 to 4 up to 7 to 8 have a median posterior sd of log10 density of 0.53 to 1.50 dex with the dust density known and 0.65 to 1.47 dex unknown at 30 degrees (all above 0.3 dex at every inclination), by the rule…
+- [C-0041](../claims/C-0041.md) · computation, computed · In the mismatched world of I-0008 (scale height 0.95 kpc, dust layer 0.5 times the height of the stars, radial scale length 5.5 kpc along a line of sight at 45 degrees to the radius), the solver with the dust density known has for the bins M_G -2 to 2 a media…
+- [C-0042](../claims/C-0042.md) · computation, computed · With the luminosity function of the holdout sphere of C-0034 as the truth and everything else as in the third run, run once: matched world with the dust known, bright bins sd 0.041 to 0.148 dex, bias at most 0.015 dex, coverage 0.811 to 0.894; with the dust u…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |
+| | No question is open. | | | |
 
 ## Iterations under way
 
@@ -81,6 +88,6 @@ None.
 
 ## Latest released changes
 
-**0.7.0 (2026-12-06)**
+**0.8.0 (2026-12-07)**
 
-- [neutral] The sphere of 500 light-years around the Sun is written as a vector from Gaia DR3 (217,965 stars with M_G below 8; density 0.0144 per cubic parsec; dispersions 36, 27 and 19 km/s), with four layers filled (two measured, two inferred) and four unknown, and a holdout sphere that resembles it within the thresholds fixed before (I-0007, C-0033 to C-0035). The first Gaia fetches were truncated at 50,000 rows and discarded. Nothing was compared with a published local value yet (T-0019).
+- [neutral] First measured limit of the aim, at the level of the luminosity function of resolved stars: with the dust density known and the disc model right, the bright bins of SOL-500 (M_G below 2) are read to 0.04 to 0.15 dex from an aperture at M31; with the dust unknown to a factor 10 none is identifiable at 77 degrees; the faint bins are not identifiable; a scale height 23 percent off biases the answer by 0.1 dex at any inclination (I-0008, C-0036 to C-0042, D-0011). A first run with a solver exact about geometry and approximate about the instrument was sharp and wrong; it is kept. The holdout sphere repeats the pattern.
