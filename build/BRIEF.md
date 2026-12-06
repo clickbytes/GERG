@@ -9,7 +9,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 43: 5 assumed, 5 reported, 31 computed, 2 derived |
-| Questions | 0 open or proposed, of 10 |
+| Questions | 1 open or proposed, of 11 |
 | Decisions | 12 in force, 1 superseded |
 | Iterations | 9: 9 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
@@ -70,7 +70,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| | No question is open. | | | |
+| [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 
 ## Iterations under way
 

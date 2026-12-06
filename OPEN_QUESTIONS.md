@@ -4,7 +4,11 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-No question is open.
+## Q-0011 · Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0011.md)
+
+**What would close it.** The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the map along the path; and the experiment of I-0008 rerun with those in place of the assumptions, with the outcome stated before the rerun.
 
 ## Settled
 

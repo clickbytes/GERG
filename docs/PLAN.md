@@ -186,3 +186,24 @@ Tasks that no iteration owns, and the latest point at which each is needed.
 - 0.3 or 0.4 finds no depth information at all at realistic parameters: 0.8 is planned on two-dimensional features only, and that limit is the result.
 - 0.5 finds native work necessary earlier than 0.8: T-0003, T-0004 and T-0008 move ahead of 0.6.
 - Three iterations close without narrowing any line of inquiry: the reversal condition of D-0005 applies.
+
+## 7. The plan of 2026-12-07, after 0.9
+
+The aim for the next stage: GERG gives other scientists a result they can check, cite and use: the limit of what can be reconstructed of the state of matter of M31, with the tool that finds it. Three main points, each with three parts of three steps. The order follows the dependencies: A first, B1 and C1 in parallel with it, B2 and B3 after A3, C2 and C3 once B has results.
+
+**A. Turn the frame into a test on real data of M31** (iterations 0.10 and 0.11; Q-0011)
+- A1. Data on disk (T-0018): check the free space (496 GB free on 2026-12-07; the PHAST catalogue is 9.2 GB compressed); fetch the PHAT and PHAST catalogues, the HI cubes and the dust maps into `external/` with SHA-256; recompute the coverage from the footprints and find NGC 206.
+- A2. Measure the assumptions (T-0020): the completeness curve from the catalogues (artificial star tests); separate the three mismatches of I-0008 and the width of the dust prior; the dust density from S-0010 and the test of C-0023.
+- A3. A pilot on one real region: choose it by C-0032 (for example the ring at 10 kpc, northeast); run the Synthetic Observer with the measured completeness and dust; record which features are readable as claims with evidence.
+
+**B. Add a method science can cite** (0.12 and later)
+- B1. Literature and baselines: read S-0015, S-0019 and arXiv 2606.14973 in full and repeat the searches with ADS (T-0015, T-0016); build 3D-Barolo and FAT (T-0014); compare on the same scenes and report the difference honestly, also when GERG does not win.
+- B2. The missing features: kinematics; dust as a feature and the vector of SOL-R completed with the 3D dust map and gas (T-0019); the hierarchical posterior over neighbouring regions (M5) with calibration at nominal coverage.
+- B3. Publication for review: a manuscript with the negative results and the first overconfident solver; reproduction of every result from a clean clone; a preprint with a DOI, which is the author's decision.
+
+**C. Make the tool usable by others** (from now on, in parallel)
+- C1. Reproducibility: CI and the release workflow pass (on 2026-12-06 the release workflow failed for want of numpy; fixed in 0.10); a guide from nothing to a result and a shorter regeneration of the tables (the tests take about 15 minutes); the whole process run on a machine that is not this one.
+- C2. Reusable resources: publish the SOL-500 vector and the holdout sphere with queries and checksums, after the comparison with published local values (T-0019); make the Synthetic Observer a benchmark (scene, instrument, truth, identifiability metrics); the test cases for MATTER and BABE (T-0006).
+- C3. External review: observers' comments integrated by the skill `integrate-review`; issues in related repositories if the author agrees (T-0007); assembly and GPU only if a profile asks (T-0008, D-0010).
+
+Decisions that are the author's: T-0001, the preprint and its DOI, issues in other repositories, the expansion of the acronym (D-0013).
