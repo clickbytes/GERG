@@ -19,15 +19,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.8.0**, in progress, draft: this is not a release. The last released version is 0.7.0, on 2026-12-06.
+**Version 0.8.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0007](iterations/I-0007.md) How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?
-  - Question: [Q-0005](questions/Q-0005.md) How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?
+- Last closed iteration: [I-0008](iterations/I-0008.md) What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?
+  - Question: [Q-0009](questions/Q-0009.md) What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?
   - Decision: 1.
   - Direction of its changes: neutral
-- Under way: [I-0008](iterations/I-0008.md) What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? · running · on the branch `version/0.8`
 - No question is open to be taken next.
 
 ## What has been overturned
@@ -36,7 +35,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-35 claims stand: 4 assumed, 5 reported, 24 computed, 2 derived.
+42 claims stand: 5 assumed, 5 reported, 30 computed, 2 derived.
 
 - [C-0001](claims/C-0001.md) · assumption, assumed · Every model of this programme (the observation operator, the reconstruction models M0 to M8, the evolution of a state) is built on standard physics: special and general relativity in the regime each model states, the standard cosmological…
 - [C-0002](claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocent…
@@ -73,25 +72,32 @@ Nothing has been refuted yet.
 - [C-0033](claims/C-0033.md) · observation, computed · On 2026-12-06 a query of Gaia DR3 (gaiadr3.gaia_source, ESA TAP, cuts in analysis/q0005/manifest.json) returned 217,965 stars inside 153.3 pc with absolute magnitude M_G below 8 (no extinction correction) and parallax over error above 10,…
 - [C-0034](claims/C-0034.md) · computation, computed · On 2026-12-06, with the same query and cuts, the holdout sphere (centre (-350, 0, 0) pc Galactic, radius 153.3 pc, fixed in the manifest before it was looked at) holds 167,065 stars with M_G below 8, a density of 0.011070 per cubic parsec,…
 - [C-0035](claims/C-0035.md) · computation, computed · The vector of analysis/results/q0005.csv has, for each sphere, the stars and kinematics layers with status measured (with the selection of C-0033), the dust (GSP-Phot A_G) and chemistry (GSP-Phot [M/H]) layers with status inferred, model d…
+- [C-0036](claims/C-0036.md) · assumption, assumed · Inputs of the Synthetic Observer of I-0008, taken as given and not tested: (1) the stars of the whole disc have the luminosity function of C-0033 scaled only by the radial and vertical profile; (2) the dust density is that of C-0033's medi…
+- [C-0037](claims/C-0037.md) · computation, computed · In the matched world of I-0008 (nuisance drawn from the solver's priors) with the dust density known, over inclinations 30, 60 and 77 degrees, three dust densities and two completeness limits (180 realisations per cell), the bins M_G -2 to…
+- [C-0038](claims/C-0038.md) · computation, computed · In the same experiment with a log-uniform prior on the dust density from 0.1 to 10 times that of the template (seven points), the median posterior sd of log10 density is 0.158, 0.206, 0.277 and 0.395 dex for the bins M_G -2 to 2 at 30 degr…
+- [C-0039](claims/C-0039.md) · computation, computed · In the first run of I-0008 (analysis/results/q0009_first_run.csv), with the dust density known and a world that matched the solver's geometry, the bins M_G 2 to 5 had a posterior sd of 0.014 to 0.027 dex, a median bias of 0.255 to 0.885 de…
+- [C-0040](claims/C-0040.md) · computation, computed · In the matched world of the third run the bins M_G 3 to 4 up to 7 to 8 have a median posterior sd of log10 density of 0.53 to 1.50 dex with the dust density known and 0.65 to 1.47 dex unknown at 30 degrees (all above 0.3 dex at every incli…
+- [C-0041](claims/C-0041.md) · computation, computed · In the mismatched world of I-0008 (scale height 0.95 kpc, dust layer 0.5 times the height of the stars, radial scale length 5.5 kpc along a line of sight at 45 degrees to the radius), the solver with the dust density known has for the bins…
+- [C-0042](claims/C-0042.md) · computation, computed · With the luminosity function of the holdout sphere of C-0034 as the truth and everything else as in the third run, run once: matched world with the dust known, bright bins sd 0.041 to 0.148 dex, bias at most 0.015 dex, coverage 0.811 to 0.…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0018 Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints<br>T-0019 Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values |
+| data (the project can do these unaided) | T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0018 Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints<br>T-0019 Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values<br>T-0020 Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade |
 | author | T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0002 Confirm where the ANDROMEDA repository lives: clickbytes/ANDROMEDA, GERG, or local only<br>T-0003 Choose the ABI of hand-written assembly: System V through WSL2, or Win64<br>T-0004 Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE<br>T-0007 Decide whether the drafted test cases are opened as issues in MATTER and BABE<br>T-0009 Confirm that GENESIS is the predecessor of BABE and not a separate repository<br>T-0010 Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R<br>T-0011 Decide whether the journal check and qualified identifiers are offered to research-boilerplate |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.8.0 | 2026-12-07 | [I-0008](iterations/I-0008.md) | Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | 1. | no | neutral | [v0.8.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.8.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.8.0) |
 | 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | 1. | no | neutral | [v0.7.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.7.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.7.0) |
 | 0.6.0 | 2026-12-06 | [I-0006](iterations/I-0006.md) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | 1. | no | neutral | [v0.6.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.6.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-06 | [I-0005](iterations/I-0005.md) | Q-0006 Does light-cone synchronisation change any observable used here by more than its uncertainty? | 1. | no | neutral | [v0.5.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.5.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-06 | [I-0004](iterations/I-0004.md) | Q-0008 Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? | 1. | no | neutral | [v0.4.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.4.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.4.0) |
-| 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0007 How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? | 1. | no | neutral | [v0.3.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.3.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.3.0) |
 
-The 5 newest of 7. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 8. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

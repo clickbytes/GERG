@@ -59,7 +59,12 @@
     },
     "inclination_sigma_deg": 3.0,
     "kappa_ratio": "log-uniform 0.1 to 10 (variant 'marginalised') or the true value (variant 'known')",
-    "density": "log-uniform over 6 decades about the truth vector"
+    "density": "log-uniform over 6 decades about the truth vector",
+    "m50_sigma_mag": 0.3,
+    "completeness_widths": [
+      0.25,
+      0.4
+    ]
   },
   "rule": {
     "identifiable": "posterior sd of log10 density at most 0.3 dex, the median over realisations of the matched world",
@@ -91,5 +96,18 @@
   "negative_controls": [
     "a world with zero stars in every bin: no bin may be reported identifiable with a value above its prior floor",
     "kappa marginalised: the posterior of the bright bins must not be narrower than with kappa known"
-  ]
+  ],
+  "after_first_run": {
+    "table": "analysis/results/q0009_first_run.csv",
+    "outcome_of_first_run": 2,
+    "changes": [
+      "the solver marginalises the midpoint (normal, sigma 0.3 mag) and the width (0.25 or 0.4 mag) of the completeness curve and integrates each bin over five parts (it used the bin centre and one width)",
+      "the world's nuisance parameters (h in the matched world, the inclination, m50, the width) are drawn per realisation from the solver's priors instead of being fixed at their centres, so that the coverage is the coverage over the prior, as in I-0003",
+      "the generator uses 16001 points on the line of sight instead of 40001"
+    ],
+    "unchanged": [
+      "the rule, the thresholds, the scenarios, the seed, the bins, the truth vector"
+    ],
+    "decision": "D-0011"
+  }
 }

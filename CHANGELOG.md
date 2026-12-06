@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.8.0 (2026-12-07)
+
+- [neutral] First measured limit of the aim, at the level of the luminosity function of resolved stars: with the dust density known and the disc model right, the bright bins of SOL-500 (M_G below 2) are read to 0.04 to 0.15 dex from an aperture at M31; with the dust unknown to a factor 10 none is identifiable at 77 degrees; the faint bins are not identifiable; a scale height 23 percent off biases the answer by 0.1 dex at any inclination (I-0008, C-0036 to C-0042, D-0011). A first run with a solver exact about geometry and approximate about the instrument was sharp and wrong; it is kept. The holdout sphere repeats the pattern.
 ## 0.7.0 (2026-12-06)
 
 - [neutral] The sphere of 500 light-years around the Sun is written as a vector from Gaia DR3 (217,965 stars with M_G below 8; density 0.0144 per cubic parsec; dispersions 36, 27 and 19 km/s), with four layers filled (two measured, two inferred) and four unknown, and a holdout sphere that resembles it within the thresholds fixed before (I-0007, C-0033 to C-0035). The first Gaia fetches were truncated at 50,000 rows and discarded. Nothing was compared with a published local value yet (T-0019).
