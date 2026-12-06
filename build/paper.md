@@ -43,6 +43,10 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0002](../claims/C-0002.md) | Working M31 geometry: distance 2.54 million light-years, disc inclination 77 degrees, heliocentric systemic velocity -300 km/s | assumption | assumed | known | not compared |
 | [C-0003](../claims/C-0003.md) | At the working M31 distance a sphere of radius 500 light-years subtends about 81 arcseconds in diameter | computation | computed | known | not compared |
 | [C-0004](../claims/C-0004.md) | Across an M31 disc of radius 20 kpc at inclination 77 degrees, light from the near and far ends of the minor axis left about 127 thousand years apart | computation | computed | known | not compared |
+| [C-0005](../claims/C-0005.md) | In the toy line of sight with no dust, no model reports information on depth: the posterior over the eight depth cells equals the uniform prior in every one of 200 noise realisations | computation | computed | unknown | not compared |
+| [C-0006](../claims/C-0006.md) | In the toy line of sight with a known dust screen of optical depth 1, the H-alpha line alone does not tell gas in front of the screen from gas behind it, at peak signal to noise 20 | computation | computed | unknown | not compared |
+| [C-0007](../claims/C-0007.md) | In the toy line of sight with a known screen of optical depth 1 in H-alpha, adding H-beta separates gas in front of the screen in 99.5 percent of 200 realisations but gas behind it in 25.5 percent, at peak signal to noise 20 | computation | computed | unknown | not compared |
+| [C-0008](../claims/C-0008.md) | In the toy line of sight with a known screen, gas behind the screen is separated by the H-alpha to H-beta ratio in at least 95 percent of 200 realisations at five of the sixteen combinations of optical depth and signal to noise tried | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -50,7 +54,6 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0002](../questions/Q-0002.md) | Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | proposed | data | The first experiment of the founding documents (section 12), at toy scale, with a prediction fixed before it is run: 1. Scene A: emitting gas at depth d1 with radial velocity v. Scene B: the same gas at depth d2 with th… |
 | [Q-0003](../questions/Q-0003.md) | Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | proposed | data | A recorded literature search (queries, databases, date, hits), each relevant work entered as a source with its reading level, and a short table of methods: what each recovers, from which data, under which prior, and wha… |
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
