@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.2.0 (2026-12-06)
+
+- [neutral] Existing methods for depth from velocity data were searched (five queries, a shallow tool) and read at abstract level at best: two 3D tilted-ring fitters, Monte Carlo kinematic distances, a published use of the reddened fraction of stars to measure the thickness of M31's disc, and kinetic tomography for the Milky Way (docs/METHODS.md). The prediction that extinction of resolved stars would be unclaimed was overturned in part: PHAT XX already uses it, to measure thickness (I-0002, C-0009, C-0010, D-0007). Nothing is marked `known` or `new` yet; the searches are to be repeated deeper (T-0016).
 ## 0.1.0 (2026-12-06)
 
 

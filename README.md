@@ -19,15 +19,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-06.
+**Version 0.2.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0001](iterations/I-0001.md) Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them?
-  - Question: [Q-0002](questions/Q-0002.md) Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them?
+- Last closed iteration: [I-0002](iterations/I-0002.md) Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme?
+  - Question: [Q-0003](questions/Q-0003.md) Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme?
   - Decision: 1.
   - Direction of its changes: neutral
-- Under way: [I-0002](iterations/I-0002.md) Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? · running · on the branch `version/0.2`
 - Recommended next: [Q-0007](questions/Q-0007.md) How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?
   - Needs: data
   - To be worked on the branch `version/0.3`
@@ -38,7 +37,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-8 claims stand: 2 assumed, 6 computed.
+10 claims stand: 2 assumed, 2 reported, 6 computed.
 
 No claim is derived yet.
 
@@ -50,18 +49,21 @@ No claim is derived yet.
 - [C-0006](claims/C-0006.md) · computation, computed · On 2026-12-06, in the toy of I-0001 with a known screen in cell 4 of optical depth 1 in H-alpha, a depth posterior from the H-alpha line alone has a Bayes factor between the cells in front and those behind inside [1/3, 3] in all 200 realis…
 - [C-0007](claims/C-0007.md) · computation, computed · On 2026-12-06, in the toy of I-0001 with a screen in cell 4 of optical depth 1 in H-alpha and 1.4 in H-beta, an intrinsic H-alpha to H-beta ratio of 2.86 taken as known, and the same Gaussian noise per channel in both lines (peak signal to…
 - [C-0008](claims/C-0008.md) · computation, computed · On 2026-12-06, in the toy of I-0001, over optical depth in H-alpha in {0.25, 0.5, 1, 2} and peak signal to noise in {5, 10, 20, 50}, the fraction of 200 realisations in which the posterior with both lines gives a Bayes factor above 100 tow…
+- [C-0009](claims/C-0009.md) · observation, reported · Dalcanton et al.
+- [C-0010](claims/C-0010.md) · observation, reported · Kamphuis et al.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0003 Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme?<br>Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence?<br>Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?<br>Q-0006 Does light-cone synchronisation change any observable used here by more than its uncertainty?<br>Q-0007 How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?<br>Q-0008 Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?<br>Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0013 Find the publications and releases of the M31 layers not yet recorded: PHAST, GALEX, spectroscopy of HII regions and stars<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1 |
+| data (the project can do these unaided) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence?<br>Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?<br>Q-0006 Does light-cone synchronisation change any observable used here by more than its uncertainty?<br>Q-0007 How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?<br>Q-0008 Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?<br>Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0013 Find the publications and releases of the M31 layers not yet recorded: PHAST, GALEX, spectroscopy of HII regions and stars<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty |
 | author | T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0002 Confirm where the ANDROMEDA repository lives: clickbytes/ANDROMEDA, GERG, or local only<br>T-0003 Choose the ABI of hand-written assembly: System V through WSL2, or Win64<br>T-0004 Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE<br>T-0007 Decide whether the drafted test cases are opened as issues in MATTER and BABE<br>T-0009 Confirm that GENESIS is the predecessor of BABE and not a separate repository<br>T-0010 Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R<br>T-0011 Decide whether the journal check and qualified identifiers are offered to research-boilerplate |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0003 Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | 1. | no | neutral | [v0.2.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.2.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0002 Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | 1. | yes | neutral | [v0.1.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.1.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.1.0) |
 
 ## What to read

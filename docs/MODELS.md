@@ -33,9 +33,9 @@ Observables that may break the degeneracy, each only where it is measurable: ext
 | Model | What it adds | Baseline it must beat |
 | --- | --- | --- |
 | M0 | Doppler only: velocities per line of sight, no 3D | none; it is the floor |
-| M1 | kinematics of the disc: rotation curve, tilted rings | 3D-Barolo (S-0002), independent of this code; published HI kinematics (S-0006, S-0007) |
+| M1 | kinematics of the disc: rotation curve, tilted rings | 3D-Barolo (S-0002) and FAT (S-0019), independent of this code (D-0007); published HI kinematics (S-0006, S-0007) |
 | M2 | probabilistic assignment of depth with a prior on the geometry (thickness of the disc: S-0015) | M1 |
-| M3 | extinction and absorption along the line of sight | M2 |
+| M3 | extinction and absorption along the line of sight | M2; the reddened-fraction method of S-0015 where both apply (D-0007) |
 | M4 | several bands and chemistry: line ratios, populations | M3 |
 | M5 | hierarchical spatial inference over neighbouring regions | M4 |
 | M6 | the light cone, and propagation to a common epoch | M5 (Q-0006 may show it is unneeded) |

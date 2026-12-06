@@ -32,6 +32,7 @@ Standard physics is the baseline throughout (C-0001). Work done to look around b
 | [D-0004](../decisions/D-0004.md) | A dated journal is kept beside the records; it holds the course of work and no claim | 2026-12-06 |
 | [D-0005](../decisions/D-0005.md) | The programme is stated as an aim to measure, not as a hypothesis; falsifiers are written per iteration | 2026-12-06 |
 | [D-0006](../decisions/D-0006.md) | Exploration is allowed without preregistration; it makes questions, never claims, and what it finds is confirmed on data it was not found in | 2026-12-06 |
+| [D-0007](../decisions/D-0007.md) | Baselines for the first models: 3D-Barolo and FAT for M1, the reddened-fraction method of PHAT XX for M3, and stated depth priors for M2 | 2026-12-06 |
 
 ## 2. Claims and their evidence
 
@@ -47,6 +48,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0006](../claims/C-0006.md) | In the toy line of sight with a known dust screen of optical depth 1, the H-alpha line alone does not tell gas in front of the screen from gas behind it, at peak signal to noise 20 | computation | computed | unknown | not compared |
 | [C-0007](../claims/C-0007.md) | In the toy line of sight with a known screen of optical depth 1 in H-alpha, adding H-beta separates gas in front of the screen in 99.5 percent of 200 realisations but gas behind it in 25.5 percent, at peak signal to noise 20 | computation | computed | unknown | not compared |
 | [C-0008](../claims/C-0008.md) | In the toy line of sight with a known screen, gas behind the screen is separated by the H-alpha to H-beta ratio in at least 95 percent of 200 realisations at five of the sixteen combinations of optical depth and signal to noise tried | computation | computed | unknown | not compared |
+| [C-0009](../claims/C-0009.md) | Dalcanton et al. report that the asymmetry of the fraction of reddened red giant stars across the disc of M31 gives a stellar scale height of about 770 pc | observation | reported | known | found in part |
+| [C-0010](../claims/C-0010.md) | Kamphuis et al. report that FAT fits tilted rings to HI cubes without priors on inclination for galaxies about eight beams across the major axis, and cannot fix inclination from a velocity field alone for marginally resolved ones | observation | reported | known | found in part |
 
 ## 3. What is open
 
@@ -54,7 +57,6 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0003](../questions/Q-0003.md) | Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | proposed | data | A recorded literature search (queries, databases, date, hits), each relevant work entered as a source with its reading level, and a short table of methods: what each recovers, from which data, under which prior, and wha… |
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0006](../questions/Q-0006.md) | Does light-cone synchronisation change any observable used here by more than its uncertainty? | proposed | data | For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the… |
