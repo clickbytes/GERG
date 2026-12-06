@@ -4,14 +4,6 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-## Q-0004 · Which M31 datasets cover the candidate regions, at what resolution, and under what licence?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
-
-**Blocks:** Q-0009
-
-**What would close it.** For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/inputs.tsv when fetched. Then a coverage map of the candidate regions by layer, computed by a script.
-
 ## Q-0005 · How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0005.md)
@@ -33,6 +25,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
 - [Q-0002](questions/Q-0002.md) · Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · answered by I-0001, C-0005, C-0006, C-0007, C-0008
 - [Q-0003](questions/Q-0003.md) · Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? · answered by I-0002, D-0007
+- [Q-0004](questions/Q-0004.md) · Which M31 datasets cover the candidate regions, at what resolution, and under what licence? · answered by I-0006
 - [Q-0006](questions/Q-0006.md) · Does light-cone synchronisation change any observable used here by more than its uncertainty? · answered by I-0005, D-0009
 - [Q-0007](questions/Q-0007.md) · How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? · answered by I-0003, D-0008
 - [Q-0008](questions/Q-0008.md) · Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? · answered by I-0004

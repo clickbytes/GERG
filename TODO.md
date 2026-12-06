@@ -19,11 +19,11 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0005](tasks/T-0005.md) · Source the working M31 parameters with their frames and versions · needs data · raised in 0.1.0
 - [T-0006](tasks/T-0006.md) · Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE · needs data · raised in 0.1.0
 - [T-0008](tasks/T-0008.md) · Measure the roofline of the reference workstation · needs data · raised in 0.1.0
-- [T-0013](tasks/T-0013.md) · Find the publications and releases of the M31 layers not yet recorded: PHAST, GALEX, spectroscopy of HII regions and stars · needs data · raised in 0.1.0
 - [T-0014](tasks/T-0014.md) · Install 3D-Barolo and record its version and a reference run, for the baseline of model M1 · needs data · raised in 0.1.0
 - [T-0015](tasks/T-0015.md) · Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty · needs data · raised in 0.2.0
 - [T-0016](tasks/T-0016.md) · Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty · needs data · raised in 0.2.0
 - [T-0017](tasks/T-0017.md) · Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005 · needs data · raised in 0.5.0
+- [T-0018](tasks/T-0018.md) · Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints · needs data · raised in 0.6.0
 
 ## Work that needs someone or something outside
 
@@ -35,4 +35,4 @@ Nothing.
 
 ## Closed
 
-1 done.
+2 done.

@@ -1,0 +1,141 @@
+{
+  "question": "Q-0004",
+  "iteration": "I-0006",
+  "frozen": "2026-12-06, before any code of the coverage computation",
+  "sol_region_diameter_arcsec": 81.2066,
+  "sol_region_note": "C-0003, at the working distance of C-0002",
+  "min_elements_across": 2.0,
+  "min_confirmed_gas_dust_uv_layers": 2,
+  "layers": {
+    "stars_PHAT": {
+      "kind": "stars",
+      "side": "NE",
+      "r_max_kpc": 20,
+      "resolution_arcsec": null,
+      "status": "to about 20 kpc along the northeast side, from the nucleus (a web search summary of the PHAT archive page and papers, secondary)",
+      "source": "S-0003, S-0013; MAST page of PHAT read 2026-12-06 (a third of the star-forming disc, northeast, 0.5 square degrees)"
+    },
+    "stars_PHAST": {
+      "kind": "stars",
+      "side": "SW",
+      "r_max_kpc": 13,
+      "resolution_arcsec": null,
+      "status": "to about 13 kpc along the southern major axis",
+      "source": "S-0021"
+    },
+    "HI_WSRT": {
+      "kind": "gas",
+      "side": "both",
+      "r_max_kpc": 47.5,
+      "resolution_arcsec": 30,
+      "status": "confirmed",
+      "source": "S-0005 (abstract of Braun 2009 read: 95 x 48 kpc; beams 18 x 15, 30, 60, 120 arcsec)"
+    },
+    "HI_DRAO": {
+      "kind": "gas",
+      "side": "both",
+      "r_max_kpc": 38,
+      "resolution_arcsec": 75,
+      "status": "confirmed",
+      "source": "S-0007 (beam about 60 x 90 arcsec)"
+    },
+    "dust_Draine": {
+      "kind": "dust",
+      "side": "both",
+      "r_max_kpc": 25,
+      "resolution_arcsec": 24.9,
+      "status": "confirmed",
+      "source": "S-0010 (FWHM 24.9 and 39 arcsec; disc to about 25 kpc)"
+    },
+    "UV_GALEX": {
+      "kind": "uv",
+      "side": "both",
+      "r_max_kpc": null,
+      "resolution_arcsec": 5,
+      "status": "unconfirmed",
+      "source": "S-0022 (summary only)"
+    },
+    "CO_IRAM": {
+      "kind": "gas",
+      "side": "unknown",
+      "r_max_kpc": null,
+      "resolution_arcsec": null,
+      "status": "not read",
+      "source": "S-0008"
+    },
+    "spectra_HII": {
+      "kind": "spectra",
+      "side": "both",
+      "r_max_kpc": 24.7,
+      "resolution_arcsec": null,
+      "status": "sparse: 85 HII regions between 3.9 and 24.7 kpc",
+      "source": "S-0023 (summary only)"
+    }
+  },
+  "regions": {
+    "ring 5 kpc": {
+      "r_kpc": [
+        4,
+        6
+      ],
+      "sides": [
+        "NE",
+        "SW"
+      ]
+    },
+    "between rings": {
+      "r_kpc": [
+        7,
+        8
+      ],
+      "sides": [
+        "NE",
+        "SW"
+      ]
+    },
+    "ring 10 kpc": {
+      "r_kpc": [
+        9,
+        11
+      ],
+      "sides": [
+        "NE",
+        "SW"
+      ]
+    },
+    "ring 15 kpc": {
+      "r_kpc": [
+        14,
+        16
+      ],
+      "sides": [
+        "NE",
+        "SW"
+      ]
+    },
+    "NGC 206": {
+      "r_kpc": null,
+      "sides": [
+        "NE"
+      ],
+      "note": "position not sourced in this repository"
+    },
+    "centre": {
+      "r_kpc": [
+        0,
+        1
+      ],
+      "sides": [
+        "NE",
+        "SW"
+      ],
+      "note": "crowded: PHAT depth in the bulge is F475W about 25 (50 percent completeness), PHAST about 26.0"
+    }
+  },
+  "rule": "a region-side is comparable if a stellar layer covers it, and at least min_confirmed_gas_dust_uv_layers confirmed layers of kind gas, dust or uv cover it with at least min_elements_across resolution elements across the SOL region; unknown extent of a stellar layer gives unknown; a crowded region is comparable with a caveat",
+  "after_first_run": {
+    "added_after": "the first run, whose table is analysis/results/q0004_first_run.csv, which gave unknown on the NE side because the radial reach of PHAT was not in the manifest",
+    "change": "stars_PHAT.r_max_kpc set to 20 from a search summary (secondary); odd bricks run along the major axis from the bulge to the edge of the star-forming disc and even bricks cover the ring (same summary)",
+    "rule_unchanged": true
+  }
+}

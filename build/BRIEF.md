@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.5.0** · a research programme, not peer reviewed
+**Version 0.6.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 27: 4 assumed, 2 reported, 19 computed, 2 derived |
-| Questions | 3 open or proposed, of 9 |
+| Claims | 32: 4 assumed, 5 reported, 21 computed, 2 derived |
+| Questions | 2 open or proposed, of 9 |
 | Decisions | 10 in force, 0 superseded |
-| Iterations | 5: 5 closed |
-| Sources | 20: 5 abstract, 15 not read |
+| Iterations | 6: 6 closed |
+| Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
 | Open tasks | 16, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 16 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 17 neutral |
 
 ## What has been overturned
 
@@ -49,12 +49,16 @@ Nothing yet.
 - [C-0025](../claims/C-0025.md) · theorem, derived · If Q(t) is positive and |d ln Q / dt| is at most 1/tau, then |Q(t + Delta t) / Q(t) - 1| is at most exp(Delta t / tau) - 1, which is Delta t / tau to first order for small ratios.
 - [C-0026](../claims/C-0026.md) · assumption, assumed · For the question of the light cone (Q-0006, I-0005), the characteristic time tau of change of the observables of the models is taken as: old stars (colours and magnitudes of the red giant branch) 1e9 years; the dust column 1e8; molecular clouds seen in CO 3e7…
 - [C-0027](../claims/C-0027.md) · computation, computed · On 2026-12-06, with the spread of emission epochs 2 R sin i / c of C-0004 (127 118 years for a radius of 20 kpc at 77 degrees, 974 years for 500 light-years) and the characteristic times of C-0026, the ratio epsilon is 0.00013 for old stars, 0.00127 for dust,…
+- [C-0028](../claims/C-0028.md) · observation, reported · Li et al. (2021) report a distance modulus to M31 of 24.407 +/- 0.032, corresponding to 761 +/- 11 kpc, from HST period-luminosity relations of 55 Cepheids, with a total uncertainty of 1.49 percent.
+- [C-0029](../claims/C-0029.md) · observation, reported · Table 1 of Chemin, Carignan and Foster (2009) lists for M31 a systemic velocity of -300 +/- 4 km/s (cited to de Vaucouleurs et al. 1991), an inclination of 77 degrees and a position angle of 35 degrees (cited to Walterbos and Kennicutt 1987) and a distance of…
+- [C-0030](../claims/C-0030.md) · observation, reported · Chemin, Carignan and Foster (2009) report from DRAO HI data a rotation curve with "two distinct flat parts at 264 km s−1 and 230 km s−1", an increase to 275 km/s in the outermost regions, and "the average disk inclination of 74°".
+- [C-0031](../claims/C-0031.md) · computation, computed · On 2026-12-06 the angular diameter of the SOL-500 sphere (C-0003) is 83.10 arcseconds at the Cepheid distance of C-0028 (761 kpc), 80.56 at 785 kpc (C-0029) and 81.18 at 779 kpc, so the sourced distances move the working value of 81.2 arcseconds by about -0.6…
+- [C-0032](../claims/C-0032.md) · computation, computed · On 2026-12-06, applying the rule of analysis/q0004/manifest.json (a stellar layer, and two confirmed gas, dust or ultraviolet layers with at least 2 resolution elements across the 81 arcseconds of a SOL-500 region), the rings at 5 and 10 kpc and the region be…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |
 
@@ -75,6 +79,6 @@ None.
 
 ## Latest released changes
 
-**0.5.0 (2026-12-06)**
+**0.6.0 (2026-12-06)**
 
-- [neutral] The light cone does not matter for the slow observables of the models: across the disc of M31 the spread of emission epochs is below 0.5 percent of the characteristic time of old stars, dust, molecular clouds and the HI pattern, 1 to 3 percent for young massive stars and HII regions, and 250 percent for visible supernova remnants (I-0005, C-0027); model M6 leaves the main chain (D-0009) and the light-cone line of inquiry has an answer at this precision. The first two theorems are derived (C-0024, C-0025), native work is deferred past 0.8 on measured run times (D-0010), and a consolidation review found and corrected one transcription error (reviews/2026-12-06-consolidation-0.5.md).
+- [neutral] A literature-level audit of the layers of M31 against the 81 arcseconds of a SOL-500 region finds the rings at 5 and 10 kpc and the region between them comparable on both sides of the disc, the ring at 15 kpc only on the northeast, the centre with a caveat of crowding, and NGC 206 unknown (I-0006, C-0032); the sourced values of the distance, the inclination and the rotation of M31 bracket the working ones (C-0028 to C-0031). Nothing was downloaded; the prediction was inconsistent with its own manifest (the radial reach of PHAT), recorded in the iteration. Five sources are raised from `not read` to the abstract or extract level and three new ones recorded.

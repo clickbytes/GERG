@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.6.0 | 2026-12-06 | [I-0006](iterations/I-0006.md) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | 1. | no | neutral | [v0.6.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.6.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-06 | [I-0005](iterations/I-0005.md) | Q-0006 Does light-cone synchronisation change any observable used here by more than its uncertainty? | 1. | no | neutral | [v0.5.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.5.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-06 | [I-0004](iterations/I-0004.md) | Q-0008 Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? | 1. | no | neutral | [v0.4.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.4.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.4.0) |
 | 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0007 How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? | 1. | no | neutral | [v0.3.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.3.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.3.0) |

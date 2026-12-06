@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.5.0** · a research programme, not peer reviewed
+**Version 0.6.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -70,6 +70,11 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0025](../claims/C-0025.md) | A quantity whose logarithm changes at most at the rate 1 over tau changes by at most exp(Delta t over tau) minus 1, in relative terms, between epochs Delta t apart | theorem | derived | unknown | not compared |
 | [C-0026](../claims/C-0026.md) | Working characteristic times of the observables of the models: old stars 1e9 years, dust 1e8, molecular clouds 3e7, young massive stars 1e7, HII regions 5e6, visible supernova remnants 5e4, the HI kinematic pattern 2.46e8 | assumption | assumed | unknown | not compared |
 | [C-0027](../claims/C-0027.md) | Across the disc of M31 the spread of emission epochs is below 1 percent of the characteristic time of old stars, dust, molecular clouds and the HI pattern, 1 to 3 percent for young massive stars and HII regions, and 254 percent for visible supernova remnants; across a SOL-500 sphere it is below 2 percent of every one | computation | computed | unknown | not compared |
+| [C-0028](../claims/C-0028.md) | Li et al. report a Cepheid distance to M31 of 761 +/- 11 kpc | observation | reported | known | found |
+| [C-0029](../claims/C-0029.md) | Chemin et al. adopt for M31 a systemic velocity of -300 +/- 4 km/s, an inclination of 77 degrees, a position angle of 35 degrees and a distance of 785 +/- 25 kpc, each from the literature | observation | reported | known | found in part |
+| [C-0030](../claims/C-0030.md) | Chemin et al. report a rotation curve of M31 with two flat parts at 264 and 230 km/s, a rise to 275 km/s in the outermost regions and an average disc inclination of 74 degrees | observation | reported | known | found |
+| [C-0031](../claims/C-0031.md) | At 761 kpc and 785 kpc the sphere of 500 light-years subtends 83.1 and 80.6 arcseconds, against 81.2 at the working distance | computation | computed | unknown | not compared |
+| [C-0032](../claims/C-0032.md) | From the layers audited at the level of documentation, the rings at 5 and 10 kpc and the region between them are comparable with SOL-R on both sides of the disc, the ring at 15 kpc only on the northeast side, and NGC 206 is unknown | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -77,6 +82,5 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |

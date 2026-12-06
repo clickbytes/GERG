@@ -1,0 +1,12 @@
+region,side,stellar_layer,confirmed_gas_dust_uv_layers,verdict
+ring 5 kpc,NE,unknown,2,unknown
+ring 5 kpc,SW,yes,2,comparable
+between rings,NE,unknown,2,unknown
+between rings,SW,yes,2,comparable
+ring 10 kpc,NE,unknown,2,unknown
+ring 10 kpc,SW,yes,2,comparable
+ring 15 kpc,NE,unknown,2,unknown
+ring 15 kpc,SW,no,2,not covered
+NGC 206,NE,unknown,0,unknown
+centre,NE,unknown,2,unknown
+centre,SW,yes,2,comparable with a caveat
