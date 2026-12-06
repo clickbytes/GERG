@@ -2,7 +2,7 @@
 
 **Status: proposal.** Twelve stages, each with a deliverable and a gate. Each stage weighs 1/12. Implementation and validation are counted apart: a stage is *implemented* when its code and tests exist, and *validated* when its gate passed on frozen data with its negative controls. A plan, a document or a test of another repository counts for neither. Stages say *what* must exist; the iterations that build them, one question each, are ordered in [PLAN.md](PLAN.md).
 
-On 2026-12-06: **0/12 implemented, 0/12 validated.** A00 is under way: the repository exists locally from the template, without a commit and without CI.
+On 2026-12-06: **0/12 implemented, 0/12 validated**, counted by the rule above. Toy-scale pieces exist (the operator with its adjoint and the generators of I-0001, I-0003 and I-0004; models M0 to M4 in toy form; the proofs of C-0024 and C-0025), but none passes its gate: A00 has local commits and a CI file that has not run and no fixed address (T-0002); A03 lacks the comparison with 3D-Barolo and FAT (T-0014); A04 lacks several bands and masks of missing data; A07 is closed by decision (D-0009), not built, and counts as neither.
 
 | Stage | Deliverable | Gate | Records |
 | --- | --- | --- | --- |

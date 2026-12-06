@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 23: 3 assumed, 2 reported, 18 computed |
-| Questions | 4 open or proposed, of 9 |
-| Decisions | 8 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Claims | 27: 4 assumed, 2 reported, 19 computed, 2 derived |
+| Questions | 3 open or proposed, of 9 |
+| Decisions | 10 in force, 0 superseded |
+| Iterations | 5: 5 closed |
 | Sources | 20: 5 abstract, 15 not read |
-| Open tasks | 15, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 15 neutral |
+| Open tasks | 16, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 16 neutral |
 
 ## What has been overturned
 
@@ -45,6 +45,10 @@ Nothing yet.
 - [C-0021](../claims/C-0021.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 k…
 - [C-0022](../claims/C-0022.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 k…
 - [C-0023](../claims/C-0023.md) · assumption, assumed · In the models of the extinction of resolved stars (I-0004), the height of the dust that reddens the stars is taken to be the height of the gas cloud whose depth is wanted: gas and dust are one sheet. It is an input, not a result. The offset control of C-0022…
+- [C-0024](../claims/C-0024.md) · theorem, derived · For emitters with fixed sky positions, velocities and amplitudes, observed without attenuation and with a state that does not change with the time of emission, the PPV image, after convolution with point and line spread functions that act on position and velo…
+- [C-0025](../claims/C-0025.md) · theorem, derived · If Q(t) is positive and |d ln Q / dt| is at most 1/tau, then |Q(t + Delta t) / Q(t) - 1| is at most exp(Delta t / tau) - 1, which is Delta t / tau to first order for small ratios.
+- [C-0026](../claims/C-0026.md) · assumption, assumed · For the question of the light cone (Q-0006, I-0005), the characteristic time tau of change of the observables of the models is taken as: old stars (colours and magnitudes of the red giant branch) 1e9 years; the dust column 1e8; molecular clouds seen in CO 3e7…
+- [C-0027](../claims/C-0027.md) · computation, computed · On 2026-12-06, with the spread of emission epochs 2 R sin i / c of C-0004 (127 118 years for a radius of 20 kpc at 77 degrees, 974 years for 500 light-years) and the characteristic times of C-0026, the ratio epsilon is 0.00013 for old stars, 0.00127 for dust,…
 
 ## Open questions
 
@@ -52,7 +56,6 @@ Nothing yet.
 | --- | --- | --- | --- | --- |
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
-| [Q-0006](../questions/Q-0006.md) | Does light-cone synchronisation change any observable used here by more than its uncertainty? | proposed | data | For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |
 
 ## Iterations under way
@@ -72,6 +75,6 @@ None.
 
 ## Latest released changes
 
-**0.4.0 (2026-12-06)**
+**0.5.0 (2026-12-06)**
 
-- [neutral] In a toy line of sight, the colours of resolved stars locate a dust sheet, and gas tied to it, to 0.26, 0.14, 0.084 and 0.047 of the prior thickness for 30, 100, 300 and 1000 stars, at any inclination; with 100 stars or more this beats rotation at 77 degrees, and an uncertain stellar scale height (10 percent) sets a floor of about 0.07 (I-0004, C-0017 to C-0023). The prediction's bound on the effect of the stellar height was overturned (1.8 to 1.9 against 1.5). Toy only; the dust-gas tie is an assumption (C-0023).
+- [neutral] The light cone does not matter for the slow observables of the models: across the disc of M31 the spread of emission epochs is below 0.5 percent of the characteristic time of old stars, dust, molecular clouds and the HI pattern, 1 to 3 percent for young massive stars and HII regions, and 250 percent for visible supernova remnants (I-0005, C-0027); model M6 leaves the main chain (D-0009) and the light-cone line of inquiry has an answer at this precision. The first two theorems are derived (C-0024, C-0025), native work is deferred past 0.8 on measured run times (D-0010), and a consolidation review found and corrected one transcription error (reviews/2026-12-06-consolidation-0.5.md).

@@ -1,0 +1,22 @@
+region,spread_yr,observable,tau_yr,ratio,bound_relative_change,class,class_if_tau_10x_shorter,class_if_tau_10x_longer
+SOL-500 sphere,974.4,old stars (red giant branch colours and magnitudes),1e+09,9.74e-07,9.74e-07,negligible,negligible,negligible
+SOL-500 sphere,974.4,dust column,1e+08,9.74e-06,9.74e-06,negligible,negligible,negligible
+SOL-500 sphere,974.4,molecular clouds (CO),3e+07,3.25e-05,3.25e-05,negligible,negligible,negligible
+SOL-500 sphere,974.4,young massive stars (O and B),1e+07,9.74e-05,9.74e-05,negligible,negligible,negligible
+SOL-500 sphere,974.4,"HII regions (H-alpha, [O III])",5e+06,0.000195,0.000195,negligible,negligible,negligible
+SOL-500 sphere,974.4,supernova remnants in their visible phase,50000,0.0195,0.0197,marginal,needed,negligible
+SOL-500 sphere,974.4,"HI kinematic pattern (orbital time at 10 kpc, 250 km/s)",2.46e+08,3.96e-06,3.96e-06,negligible,negligible,negligible
+cell of 1000 ly,974.4,old stars (red giant branch colours and magnitudes),1e+09,9.74e-07,9.74e-07,negligible,negligible,negligible
+cell of 1000 ly,974.4,dust column,1e+08,9.74e-06,9.74e-06,negligible,negligible,negligible
+cell of 1000 ly,974.4,molecular clouds (CO),3e+07,3.25e-05,3.25e-05,negligible,negligible,negligible
+cell of 1000 ly,974.4,young massive stars (O and B),1e+07,9.74e-05,9.74e-05,negligible,negligible,negligible
+cell of 1000 ly,974.4,"HII regions (H-alpha, [O III])",5e+06,0.000195,0.000195,negligible,negligible,negligible
+cell of 1000 ly,974.4,supernova remnants in their visible phase,50000,0.0195,0.0197,marginal,needed,negligible
+cell of 1000 ly,974.4,"HI kinematic pattern (orbital time at 10 kpc, 250 km/s)",2.46e+08,3.96e-06,3.96e-06,negligible,negligible,negligible
+"M31 disc, radius 20 kpc",127118.4,old stars (red giant branch colours and magnitudes),1e+09,0.000127,0.000127,negligible,negligible,negligible
+"M31 disc, radius 20 kpc",127118.4,dust column,1e+08,0.00127,0.00127,negligible,marginal,negligible
+"M31 disc, radius 20 kpc",127118.4,molecular clouds (CO),3e+07,0.00424,0.00425,negligible,marginal,negligible
+"M31 disc, radius 20 kpc",127118.4,young massive stars (O and B),1e+07,0.0127,0.0128,marginal,needed,negligible
+"M31 disc, radius 20 kpc",127118.4,"HII regions (H-alpha, [O III])",5e+06,0.0254,0.0257,marginal,needed,negligible
+"M31 disc, radius 20 kpc",127118.4,supernova remnants in their visible phase,50000,2.54,11.7,needed,needed,needed
+"M31 disc, radius 20 kpc",127118.4,"HI kinematic pattern (orbital time at 10 kpc, 250 km/s)",2.46e+08,0.000517,0.000517,negligible,negligible,negligible
