@@ -4,11 +4,7 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-## Q-0010 · What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on?
-
-**Status:** proposed · **Needs:** author · [record](questions/Q-0010.md)
-
-**What would close it.** A review in reviews/ that compares every number typed in the claims of 0.6 to 0.8 with its table, lists the assumptions in force with the claim or iteration that tests each, and a decision on the lines of inquiry and the next iteration, with the outcome stated before the check.
+No question is open.
 
 ## Settled
 
@@ -21,3 +17,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0007](questions/Q-0007.md) · How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? · answered by I-0003, D-0008
 - [Q-0008](questions/Q-0008.md) · Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? · answered by I-0004
 - [Q-0009](questions/Q-0009.md) · What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? · answered by I-0008
+- [Q-0010](questions/Q-0010.md) · What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? · answered by I-0009
