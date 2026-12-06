@@ -9,7 +9,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 42: 5 assumed, 5 reported, 30 computed, 2 derived |
-| Questions | 0 open or proposed, of 9 |
+| Questions | 1 open or proposed, of 10 |
 | Decisions | 11 in force, 0 superseded |
 | Iterations | 8: 8 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
@@ -69,7 +69,7 @@ Nothing yet.
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| | No question is open. | | | |
+| [Q-0010](../questions/Q-0010.md) | What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? | proposed | author | A review in reviews/ that compares every number typed in the claims of 0.6 to 0.8 with its table, lists the assumptions in force with the claim or iteration that tests each, and a decision on the lines of inquiry and th… |
 
 ## Iterations under way
 

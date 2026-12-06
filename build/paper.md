@@ -93,4 +93,4 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| | No question is open. | | | |
+| [Q-0010](../questions/Q-0010.md) | What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? | proposed | author | A review in reviews/ that compares every number typed in the claims of 0.6 to 0.8 with its table, lists the assumptions in force with the claim or iteration that tests each, and a decision on the lines of inquiry and th… |

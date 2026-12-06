@@ -4,7 +4,11 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-No question is open.
+## Q-0010 · What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on?
+
+**Status:** proposed · **Needs:** author · [record](questions/Q-0010.md)
+
+**What would close it.** A review in reviews/ that compares every number typed in the claims of 0.6 to 0.8 with its table, lists the assumptions in force with the claim or iteration that tests each, and a decision on the lines of inquiry and the next iteration, with the outcome stated before the check.
 
 ## Settled
 
