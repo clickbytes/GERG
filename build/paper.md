@@ -75,6 +75,9 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0030](../claims/C-0030.md) | Chemin et al. report a rotation curve of M31 with two flat parts at 264 and 230 km/s, a rise to 275 km/s in the outermost regions and an average disc inclination of 74 degrees | observation | reported | known | found |
 | [C-0031](../claims/C-0031.md) | At 761 kpc and 785 kpc the sphere of 500 light-years subtends 83.1 and 80.6 arcseconds, against 81.2 at the working distance | computation | computed | unknown | not compared |
 | [C-0032](../claims/C-0032.md) | From the layers audited at the level of documentation, the rings at 5 and 10 kpc and the region between them are comparable with SOL-R on both sides of the disc, the ring at 15 kpc only on the northeast side, and NGC 206 is unknown | computation | computed | unknown | not compared |
+| [C-0033](../claims/C-0033.md) | From Gaia DR3 the 500 light-year sphere around the Sun holds 217,965 stars with M_G below 8 and parallax over error above 10, a density of 0.01444 per cubic parsec, with velocity dispersions of 36.2, 26.8 and 19.1 km/s | observation | computed | unknown | not compared |
+| [C-0034](../claims/C-0034.md) | A second sphere of 500 light-years centred 350 pc toward the Galactic anticentre has a density 0.77, luminosity function bins 0.64 to 0.76 and dispersions 0.93 to 0.98 of the Sun's sphere, and a median extinction 4.3 times higher | computation | computed | unknown | not compared |
+| [C-0035](../claims/C-0035.md) | From Gaia DR3 alone four of the eight layers of SOL-R can be filled for a sphere of 500 light-years, two as measured and two as inferred, and four stay unknown | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -82,5 +85,4 @@ The questions this work has not settled, each with what would close it and what 
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |

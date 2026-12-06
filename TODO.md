@@ -24,6 +24,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0016](tasks/T-0016.md) · Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty · needs data · raised in 0.2.0
 - [T-0017](tasks/T-0017.md) · Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005 · needs data · raised in 0.5.0
 - [T-0018](tasks/T-0018.md) · Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints · needs data · raised in 0.6.0
+- [T-0019](tasks/T-0019.md) · Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values · needs data · raised in 0.7.0
 
 ## Work that needs someone or something outside
 

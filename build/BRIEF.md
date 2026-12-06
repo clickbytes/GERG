@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 32: 4 assumed, 5 reported, 21 computed, 2 derived |
-| Questions | 2 open or proposed, of 9 |
+| Claims | 35: 4 assumed, 5 reported, 24 computed, 2 derived |
+| Questions | 1 open or proposed, of 9 |
 | Decisions | 10 in force, 0 superseded |
-| Iterations | 7: 1 running, 6 closed |
+| Iterations | 7: 7 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
-| Open tasks | 16, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 17 neutral |
+| Open tasks | 17, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 18 neutral |
 
 ## What has been overturned
 
@@ -54,17 +54,19 @@ Nothing yet.
 - [C-0030](../claims/C-0030.md) · observation, reported · Chemin, Carignan and Foster (2009) report from DRAO HI data a rotation curve with "two distinct flat parts at 264 km s−1 and 230 km s−1", an increase to 275 km/s in the outermost regions, and "the average disk inclination of 74°".
 - [C-0031](../claims/C-0031.md) · computation, computed · On 2026-12-06 the angular diameter of the SOL-500 sphere (C-0003) is 83.10 arcseconds at the Cepheid distance of C-0028 (761 kpc), 80.56 at 785 kpc (C-0029) and 81.18 at 779 kpc, so the sourced distances move the working value of 81.2 arcseconds by about -0.6…
 - [C-0032](../claims/C-0032.md) · computation, computed · On 2026-12-06, applying the rule of analysis/q0004/manifest.json (a stellar layer, and two confirmed gas, dust or ultraviolet layers with at least 2 resolution elements across the 81 arcseconds of a SOL-500 region), the rings at 5 and 10 kpc and the region be…
+- [C-0033](../claims/C-0033.md) · observation, computed · On 2026-12-06 a query of Gaia DR3 (gaiadr3.gaia_source, ESA TAP, cuts in analysis/q0005/manifest.json) returned 217,965 stars inside 153.3 pc with absolute magnitude M_G below 8 (no extinction correction) and parallax over error above 10, a density of 0.01444…
+- [C-0034](../claims/C-0034.md) · computation, computed · On 2026-12-06, with the same query and cuts, the holdout sphere (centre (-350, 0, 0) pc Galactic, radius 153.3 pc, fixed in the manifest before it was looked at) holds 167,065 stars with M_G below 8, a density of 0.011070 per cubic parsec, 0.77 of the referen…
+- [C-0035](../claims/C-0035.md) · computation, computed · The vector of analysis/results/q0005.csv has, for each sphere, the stars and kinematics layers with status measured (with the selection of C-0033), the dust (GSP-Phot A_G) and chemistry (GSP-Phot [M/H]) layers with status inferred, model dependent, and the hi…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |
 
 ## Iterations under way
 
-- [I-0007](../iterations/I-0007.md) · running · How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? · on Q-0005
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -79,6 +81,6 @@ Nothing yet.
 
 ## Latest released changes
 
-**0.6.0 (2026-12-06)**
+**0.7.0 (2026-12-06)**
 
-- [neutral] A literature-level audit of the layers of M31 against the 81 arcseconds of a SOL-500 region finds the rings at 5 and 10 kpc and the region between them comparable on both sides of the disc, the ring at 15 kpc only on the northeast, the centre with a caveat of crowding, and NGC 206 unknown (I-0006, C-0032); the sourced values of the distance, the inclination and the rotation of M31 bracket the working ones (C-0028 to C-0031). Nothing was downloaded; the prediction was inconsistent with its own manifest (the radial reach of PHAT), recorded in the iteration. Five sources are raised from `not read` to the abstract or extract level and three new ones recorded.
+- [neutral] The sphere of 500 light-years around the Sun is written as a vector from Gaia DR3 (217,965 stars with M_G below 8; density 0.0144 per cubic parsec; dispersions 36, 27 and 19 km/s), with four layers filled (two measured, two inferred) and four unknown, and a holdout sphere that resembles it within the thresholds fixed before (I-0007, C-0033 to C-0035). The first Gaia fetches were truncated at 50,000 rows and discarded. Nothing was compared with a published local value yet (T-0019).

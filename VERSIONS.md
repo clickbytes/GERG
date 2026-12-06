@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | 1. | no | neutral | [v0.7.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.7.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.7.0) |
 | 0.6.0 | 2026-12-06 | [I-0006](iterations/I-0006.md) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | 1. | no | neutral | [v0.6.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.6.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-06 | [I-0005](iterations/I-0005.md) | Q-0006 Does light-cone synchronisation change any observable used here by more than its uncertainty? | 1. | no | neutral | [v0.5.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.5.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-06 | [I-0004](iterations/I-0004.md) | Q-0008 Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? | 1. | no | neutral | [v0.4.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.4.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.4.0) |
@@ -13,4 +14,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0003 Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | 1. | no | neutral | [v0.2.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.2.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0002 Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | 1. | yes | neutral | [v0.1.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.1.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.1.0) |
 
-In progress: version 0.7.0, on the branch `version/0.7`; not released.
+No version is in progress.

@@ -1,0 +1,41 @@
+sphere,layer,feature,value,uncertainty,n,status,note
+reference,stars,density M_G<8 (stars per pc3),0.0144432,3.09e-05,217965,measured,Poisson; parallax over error above 10 removes stars: a lower limit on the density
+reference,stars,"luminosity function, M_G -2 to -1 (stars per pc3)",1.37166e-05,9.53e-07,207,measured,Poisson
+reference,stars,"luminosity function, M_G -1 to 0 (stars per pc3)",4.26739e-05,1.68e-06,644,measured,Poisson
+reference,stars,"luminosity function, M_G 0 to 1 (stars per pc3)",0.000169635,3.35e-06,2560,measured,Poisson
+reference,stars,"luminosity function, M_G 1 to 2 (stars per pc3)",0.000256971,4.13e-06,3878,measured,Poisson
+reference,stars,"luminosity function, M_G 2 to 3 (stars per pc3)",0.00065515,6.59e-06,9887,measured,Poisson
+reference,stars,"luminosity function, M_G 3 to 4 (stars per pc3)",0.00152075,1e-05,22950,measured,Poisson
+reference,stars,"luminosity function, M_G 4 to 5 (stars per pc3)",0.00224157,1.22e-05,33828,measured,Poisson
+reference,stars,"luminosity function, M_G 5 to 6 (stars per pc3)",0.00282237,1.37e-05,42593,measured,Poisson
+reference,stars,"luminosity function, M_G 6 to 7 (stars per pc3)",0.00311957,1.44e-05,47078,measured,Poisson
+reference,stars,"luminosity function, M_G 7 to 8 (stars per pc3)",0.0035972,1.54e-05,54286,measured,Poisson
+reference,kinematics,velocity dispersion U (km/s),36.1748,0.0898,203829,measured,"stars with a Gaia radial velocity only; a bright-star subset; heliocentric, so the asymmetric drift is not removed"
+reference,kinematics,velocity dispersion V (km/s),26.8352,0.136,203829,measured,"stars with a Gaia radial velocity only; a bright-star subset; heliocentric, so the asymmetric drift is not removed"
+reference,kinematics,velocity dispersion W (km/s),19.0731,0.0529,203829,measured,"stars with a Gaia radial velocity only; a bright-star subset; heliocentric, so the asymmetric drift is not removed"
+reference,dust,median extinction A_G (mag),0.0712,0.000279,177383,inferred,"GSP-Phot, model dependent; the fraction of stars with a value is 0.81"
+reference,chemistry,median [M/H] (dex),-0.0956,0.000842,177383,inferred,"GSP-Phot, model dependent; the fraction of stars with a value is 0.81"
+reference,history,star formation history,,,0,unknown,no data fetched or no method in this iteration
+reference,gas,"HI, H2, ionised gas, hot plasma",,,0,unknown,no data fetched or no method in this iteration
+reference,fields,"magnetic field, UV, X-ray",,,0,unknown,no data fetched or no method in this iteration
+reference,structure,spatial organisation,,,0,unknown,no data fetched or no method in this iteration
+holdout,stars,density M_G<8 (stars per pc3),0.0110704,2.71e-05,167065,measured,Poisson; parallax over error above 10 removes stars: a lower limit on the density
+holdout,stars,"luminosity function, M_G -2 to -1 (stars per pc3)",9.01188e-06,7.73e-07,136,measured,Poisson
+holdout,stars,"luminosity function, M_G -1 to 0 (stars per pc3)",2.63067e-05,1.32e-06,397,measured,Poisson
+holdout,stars,"luminosity function, M_G 0 to 1 (stars per pc3)",0.000109137,2.69e-06,1647,measured,Poisson
+holdout,stars,"luminosity function, M_G 1 to 2 (stars per pc3)",0.0001754,3.41e-06,2647,measured,Poisson
+holdout,stars,"luminosity function, M_G 2 to 3 (stars per pc3)",0.000448739,5.45e-06,6772,measured,Poisson
+holdout,stars,"luminosity function, M_G 3 to 4 (stars per pc3)",0.00103478,8.28e-06,15616,measured,Poisson
+holdout,stars,"luminosity function, M_G 4 to 5 (stars per pc3)",0.00169576,1.06e-05,25591,measured,Poisson
+holdout,stars,"luminosity function, M_G 5 to 6 (stars per pc3)",0.00218816,1.2e-05,33022,measured,Poisson
+holdout,stars,"luminosity function, M_G 6 to 7 (stars per pc3)",0.0025336,1.3e-05,38235,measured,Poisson
+holdout,stars,"luminosity function, M_G 7 to 8 (stars per pc3)",0.00284683,1.37e-05,42962,measured,Poisson
+holdout,kinematics,velocity dispersion U (km/s),35.3228,0.122,138603,measured,"stars with a Gaia radial velocity only; a bright-star subset; heliocentric, so the asymmetric drift is not removed"
+holdout,kinematics,velocity dispersion V (km/s),24.9975,0.146,138603,measured,"stars with a Gaia radial velocity only; a bright-star subset; heliocentric, so the asymmetric drift is not removed"
+holdout,kinematics,velocity dispersion W (km/s),18.1893,0.0675,138603,measured,"stars with a Gaia radial velocity only; a bright-star subset; heliocentric, so the asymmetric drift is not removed"
+holdout,dust,median extinction A_G (mag),0.3075,0.00139,144257,inferred,"GSP-Phot, model dependent; the fraction of stars with a value is 0.86"
+holdout,chemistry,median [M/H] (dex),-0.1801,0.00128,144257,inferred,"GSP-Phot, model dependent; the fraction of stars with a value is 0.86"
+holdout,history,star formation history,,,0,unknown,no data fetched or no method in this iteration
+holdout,gas,"HI, H2, ionised gas, hot plasma",,,0,unknown,no data fetched or no method in this iteration
+holdout,fields,"magnetic field, UV, X-ray",,,0,unknown,no data fetched or no method in this iteration
+holdout,structure,spatial organisation,,,0,unknown,no data fetched or no method in this iteration

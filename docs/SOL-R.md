@@ -51,3 +51,15 @@ Rules:
 ## 4. Regions of M31
 
 The candidate regions of M31 and their coverage by data are in [M31.md](M31.md).
+
+## 5. The first vector (iteration 0.7)
+
+From Gaia DR3, by `analysis/q0005/vector.py`, for the Sun's sphere of 500 ly and a holdout sphere (C-0033 to C-0035). Four of the eight layers are filled; the table is analysis/results/q0005.csv.
+
+| Layer | Status | Value in the Sun's sphere |
+| --- | --- | --- |
+| stars | measured | 0.0144 stars per pc3 with M_G below 8 (a lower limit); luminosity function in 1 mag bins |
+| kinematics | measured | heliocentric dispersions 36.2, 26.8, 19.1 km/s (bright subset) |
+| dust | inferred | median A_G 0.071 mag (GSP-Phot, model dependent) |
+| chemistry | inferred | median [M/H] -0.096 dex (GSP-Phot, model dependent) |
+| history, gas, fields, structure | unknown | none fetched (T-0019) |
