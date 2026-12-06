@@ -21,7 +21,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.9.0**, released 2026-12-07.
+**Version 0.10.0**, in progress, draft: this is not a release. The last released version is 0.9.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -29,9 +29,8 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0010](questions/Q-0010.md) What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on?
   - Decision: 1.
   - Direction of its changes: neutral
-- Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
-  - Needs: data
-  - To be worked on the branch `version/0.10`
+- Under way: [I-0010](iterations/I-0010.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? · running · on the branch `version/0.10`
+- No question is open to be taken next.
 
 ## What has been overturned
 

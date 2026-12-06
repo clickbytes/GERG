@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.9.0** · a research programme, not peer reviewed
+**Version 0.10.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 43: 5 assumed, 5 reported, 31 computed, 2 derived |
 | Questions | 1 open or proposed, of 11 |
 | Decisions | 12 in force, 1 superseded |
-| Iterations | 9: 9 closed |
+| Iterations | 10: 1 running, 9 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
 | Open tasks | 18, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 21 neutral |
@@ -74,7 +74,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0010](../iterations/I-0010.md) · running · Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? · on Q-0011
 
 ## What waits for a decision or for someone outside
 
