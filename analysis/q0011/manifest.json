@@ -33,5 +33,12 @@
     "the dust density along the path",
     "the HI cubes",
     "the scale height"
-  ]
+  ],
+  "amendment_before_any_count": {
+    "why": "the PHAT readme carries no brick centres; the centres were estimated from 24000 rows read by range requests from each star catalogue (analysis/q0011/bricks.py), the deprojected radius computed with centre (10.6847, 41.2688), position angle 38, inclination 77, distance 779 kpc",
+    "result": "brick 15 is nearest to 10 kpc (10.57 kpc); brick 13 is at 8.67; bricks 2 to 23: see the log of the script",
+    "rule_unchanged": true,
+    "file": "hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_f275w-f336w-f475w-f814w-f110w-f160w_v2_st.fits",
+    "catalogue": "the star catalogue (_st), version 2 (Williams et al. 2014), not the good-star catalogue: every detected star, so that the counts are not cut by the quality flags"
+  }
 }
