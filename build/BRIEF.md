@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 10: 2 assumed, 2 reported, 6 computed |
-| Questions | 6 open or proposed, of 9 |
-| Decisions | 7 in force, 0 superseded |
-| Iterations | 2: 2 closed |
+| Claims | 16: 2 assumed, 2 reported, 12 computed |
+| Questions | 5 open or proposed, of 9 |
+| Decisions | 8 in force, 0 superseded |
+| Iterations | 3: 3 closed |
 | Sources | 20: 5 abstract, 15 not read |
 | Open tasks | 15, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 13 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 14 neutral |
 
 ## What has been overturned
 
@@ -32,6 +32,12 @@ Nothing yet.
 - [C-0008](../claims/C-0008.md) · computation, computed · On 2026-12-06, in the toy of I-0001, over optical depth in H-alpha in {0.25, 0.5, 1, 2} and peak signal to noise in {5, 10, 20, 50}, the fraction of 200 realisations in which the posterior with both lines gives a Bayes factor above 100 toward the true side fo…
 - [C-0009](../claims/C-0009.md) · observation, reported · Dalcanton et al. (2023, PHAT XX) report a stellar scale height of about 770 +/- 80 pc for the disc of M31, measured from the fraction of reddened red giant branch stars, which departs from 50 percent on one side of the major axis when the disc is thick and th…
 - [C-0010](../claims/C-0010.md) · observation, reported · Kamphuis et al. (2015) present FAT, an automated 3D tilted-ring fitter of HI cubes, and report that for galaxies about eight beams across the major axis and at inclinations of 20 to 90 degrees it models them without priors on the inclination, and that velocit…
+- [C-0011](../claims/C-0011.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), the 90 percen…
+- [C-0012](../claims/C-0012.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), the median ra…
+- [C-0013](../claims/C-0013.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), at an inclina…
+- [C-0014](../claims/C-0014.md) · computation, computed · On 2026-12-06, in the toy of I-0003 with true and prior scale heights set equal to 0.1, 0.3 and 0.77 kpc, at an inclination of 77 degrees, the median ratio for clouds within 10 degrees of the major axis is 0.982, 0.776 and 0.439 (200 clouds each); at 30 to 60…
+- [C-0015](../claims/C-0015.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), using a prior…
+- [C-0016](../claims/C-0016.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), with Gaussian…
 
 ## Open questions
 
@@ -40,7 +46,6 @@ Nothing yet.
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0006](../questions/Q-0006.md) | Does light-cone synchronisation change any observable used here by more than its uncertainty? | proposed | data | For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the… |
-| [Q-0007](../questions/Q-0007.md) | How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? | proposed | data | Synthetic cubes of an inclined, rotating disc of known thickness, made by a generator independent of the solver; M1 (own tilted-ring fit) and M2 (depth posterior per voxel) run on them, with 3D-Barolo (S-0002, T-0014) a… |
 | [Q-0008](../questions/Q-0008.md) | Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? | proposed | data | Synthetic discs with dust layers at known depths and stars drawn through them, observed through a model of a PHAT-like instrument (depth limit, crowding, photometric errors); M2, M3 and M4 run on the same data as an abl… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |
 
@@ -61,6 +66,6 @@ None.
 
 ## Latest released changes
 
-**0.2.0 (2026-12-06)**
+**0.3.0 (2026-12-06)**
 
-- [neutral] Existing methods for depth from velocity data were searched (five queries, a shallow tool) and read at abstract level at best: two 3D tilted-ring fitters, Monte Carlo kinematic distances, a published use of the reddened fraction of stars to measure the thickness of M31's disc, and kinetic tomography for the Milky Way (docs/METHODS.md). The prediction that extinction of resolved stars would be unclaimed was overturned in part: PHAT XX already uses it, to measure thickness (I-0002, C-0009, C-0010, D-0007). Nothing is marked `known` or `new` yet; the searches are to be repeated deeper (T-0016).
+- [neutral] In a toy inclined disc, rotation and a prior on thickness narrow the height of a compact cloud to 0.37 of the prior at 77 degrees, 0.78 at 45 and not at all at 10 degrees; the posterior is calibrated over all azimuths (I-0003, C-0011 to C-0016). Two points of the prediction were overturned: coverage cannot be demanded inside sectors of a latent azimuth (D-0008), and the narrowing does not vanish near the axes when thickness times tan i approaches the radius. Toy only; no comparison with 3D-Barolo or FAT.

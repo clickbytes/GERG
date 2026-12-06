@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -33,6 +33,7 @@ Standard physics is the baseline throughout (C-0001). Work done to look around b
 | [D-0005](../decisions/D-0005.md) | The programme is stated as an aim to measure, not as a hypothesis; falsifiers are written per iteration | 2026-12-06 |
 | [D-0006](../decisions/D-0006.md) | Exploration is allowed without preregistration; it makes questions, never claims, and what it finds is confirmed on data it was not found in | 2026-12-06 |
 | [D-0007](../decisions/D-0007.md) | Baselines for the first models: 3D-Barolo and FAT for M1, the reddened-fraction method of PHAT XX for M3, and stated depth priors for M2 | 2026-12-06 |
+| [D-0008](../decisions/D-0008.md) | Calibration is checked on clouds drawn from the model's own prior over all azimuths; the model carries the population prior of the generator | 2026-12-06 |
 
 ## 2. Claims and their evidence
 
@@ -50,6 +51,12 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0008](../claims/C-0008.md) | In the toy line of sight with a known screen, gas behind the screen is separated by the H-alpha to H-beta ratio in at least 95 percent of 200 realisations at five of the sixteen combinations of optical depth and signal to noise tried | computation | computed | unknown | not compared |
 | [C-0009](../claims/C-0009.md) | Dalcanton et al. report that the asymmetry of the fraction of reddened red giant stars across the disc of M31 gives a stellar scale height of about 770 pc | observation | reported | known | found in part |
 | [C-0010](../claims/C-0010.md) | Kamphuis et al. report that FAT fits tilted rings to HI cubes without priors on inclination for galaxies about eight beams across the major axis, and cannot fix inclination from a velocity field alone for marginally resolved ones | observation | reported | known | found in part |
+| [C-0011](../claims/C-0011.md) | Over all azimuths, the posterior of the height of a cloud in the toy disc is calibrated: the 90 percent intervals contain the truth in 90.3 to 90.8 percent of 1000 clouds at inclinations 10, 45 and 77 degrees | computation | computed | unknown | not compared |
+| [C-0012](../claims/C-0012.md) | In the toy disc, inclination decides whether rotation narrows the height of a cloud: the median posterior width is 1.00 of the prior at 10 degrees, 0.78 at 45 degrees and 0.37 at 77 degrees, over all azimuths | computation | computed | unknown | not compared |
+| [C-0013](../claims/C-0013.md) | At 77 degrees in the toy disc, the narrowing of the height of a cloud does not vanish near the major axis (median ratio 0.45) or near the minor axis (0.44), against the expectation of none | computation | computed | unknown | not compared |
+| [C-0014](../claims/C-0014.md) | In the toy disc at 77 degrees, the narrowing near the major axis depends on the thickness: the median width ratio is 0.98 for a scale height of 0.1 kpc, 0.78 for 0.3 kpc and 0.44 for 0.77 kpc | computation | computed | unknown | not compared |
+| [C-0015](../claims/C-0015.md) | In the toy disc at 77 degrees, a wrong prior scale height of 0.2 kpc against a true 0.77 kpc lowers the 90 percent coverage of the height from 0.90 to 0.47 over all azimuths | computation | computed | unknown | not compared |
+| [C-0016](../claims/C-0016.md) | In the toy disc at 77 degrees, an uncertainty of 5 km/s in the rotation speed and 2 degrees in the inclination widens the median posterior of the height by a factor of 1.47 at 30 to 60 degrees and 1.11 over all azimuths | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -60,6 +67,5 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0006](../questions/Q-0006.md) | Does light-cone synchronisation change any observable used here by more than its uncertainty? | proposed | data | For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the… |
-| [Q-0007](../questions/Q-0007.md) | How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? | proposed | data | Synthetic cubes of an inclined, rotating disc of known thickness, made by a generator independent of the solver; M1 (own tilted-ring fit) and M2 (depth posterior per voxel) run on them, with 3D-Barolo (S-0002, T-0014) a… |
 | [Q-0008](../questions/Q-0008.md) | Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? | proposed | data | Synthetic discs with dust layers at known depths and stars drawn through them, observed through a model of a PHAT-like instrument (depth limit, crowding, photometric errors); M2, M3 and M4 run on the same data as an abl… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |
