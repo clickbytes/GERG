@@ -12,6 +12,7 @@ The design of ANDROMEDA, by subject. Start with [WORKFLOW.md](WORKFLOW.md) to wo
 | [SOL-R.md](SOL-R.md) | the template of an environment, its layers, and the working indices MCI, SSI, ESI | proposal |
 | [DATA.md](DATA.md) | the contract of a data record, formats, the queue of datasets to audit | proposal |
 | [NATIVE.md](NATIVE.md) | the native compute framework: machine, kernel contract, backends, determinism, the gate for assembly | proposal; T-0003, T-0004 open |
+| [METHODS.md](METHODS.md) | existing methods that recover depth or 3D structure from velocity data, with their stated limits (output of Q-0003) | current |
 | [LITERATURE.md](LITERATURE.md) | how searches and sources are recorded, the reading list, the searches still owed | current |
 | [UPSTREAM.md](UPSTREAM.md) | the author's other repositories: audit of 2026-12-06, role of each, test cases queued, when each may become a submodule | current (D-0003) |
 | [PLAN.md](PLAN.md) | the iterations 0.1 to 0.8 in order, with the steps of each, the work between them, and what would change the order | proposal |

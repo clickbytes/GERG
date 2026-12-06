@@ -24,7 +24,7 @@ import records as R  # noqa: E402
 PROSE = ["HYPOTHESIS.md", "CHANGELOG.md", "analysis/README.md", "AGENTS.md",
          "docs/README.md", "docs/ARCHITECTURE.md", "docs/MODELS.md", "docs/VALIDATION.md", "docs/SOL-R.md",
          "docs/DATA.md", "docs/NATIVE.md", "docs/UPSTREAM.md", "docs/ROADMAP.md", "docs/origin/README.md",
-         "docs/WORKFLOW.md", "docs/LITERATURE.md", "docs/M31.md", "docs/GLOSSARY.md", "docs/PLAN.md"]
+         "docs/WORKFLOW.md", "docs/LITERATURE.md", "docs/M31.md", "docs/GLOSSARY.md", "docs/PLAN.md", "docs/METHODS.md"]
 
 # An identifier of another repository is written qualified by its name, `MATTER:C-0028` (D-0003): it names
 # a record there, not here, and the `ids` check passes it by. An unqualified identifier is always local.

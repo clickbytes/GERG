@@ -21,6 +21,8 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0008](tasks/T-0008.md) · Measure the roofline of the reference workstation · needs data · raised in 0.1.0
 - [T-0013](tasks/T-0013.md) · Find the publications and releases of the M31 layers not yet recorded: PHAST, GALEX, spectroscopy of HII regions and stars · needs data · raised in 0.1.0
 - [T-0014](tasks/T-0014.md) · Install 3D-Barolo and record its version and a reference run, for the baseline of model M1 · needs data · raised in 0.1.0
+- [T-0015](tasks/T-0015.md) · Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty · needs data · raised in 0.2.0
+- [T-0016](tasks/T-0016.md) · Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 

@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 8: 2 assumed, 6 computed |
-| Questions | 7 open or proposed, of 9 |
-| Decisions | 6 in force, 0 superseded |
-| Iterations | 1: 1 closed |
-| Sources | 18: 18 not read |
-| Open tasks | 13, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 12 neutral |
+| Claims | 10: 2 assumed, 2 reported, 6 computed |
+| Questions | 6 open or proposed, of 9 |
+| Decisions | 7 in force, 0 superseded |
+| Iterations | 2: 2 closed |
+| Sources | 20: 5 abstract, 15 not read |
+| Open tasks | 15, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 13 neutral |
 
 ## What has been overturned
 
@@ -30,12 +30,13 @@ Nothing yet.
 - [C-0006](../claims/C-0006.md) · computation, computed · On 2026-12-06, in the toy of I-0001 with a known screen in cell 4 of optical depth 1 in H-alpha, a depth posterior from the H-alpha line alone has a Bayes factor between the cells in front and those behind inside [1/3, 3] in all 200 realisations (seeds 0 to 1…
 - [C-0007](../claims/C-0007.md) · computation, computed · On 2026-12-06, in the toy of I-0001 with a screen in cell 4 of optical depth 1 in H-alpha and 1.4 in H-beta, an intrinsic H-alpha to H-beta ratio of 2.86 taken as known, and the same Gaussian noise per channel in both lines (peak signal to noise 20 in unatten…
 - [C-0008](../claims/C-0008.md) · computation, computed · On 2026-12-06, in the toy of I-0001, over optical depth in H-alpha in {0.25, 0.5, 1, 2} and peak signal to noise in {5, 10, 20, 50}, the fraction of 200 realisations in which the posterior with both lines gives a Bayes factor above 100 toward the true side fo…
+- [C-0009](../claims/C-0009.md) · observation, reported · Dalcanton et al. (2023, PHAT XX) report a stellar scale height of about 770 +/- 80 pc for the disc of M31, measured from the fraction of reddened red giant branch stars, which departs from 50 percent on one side of the major axis when the disc is thick and th…
+- [C-0010](../claims/C-0010.md) · observation, reported · Kamphuis et al. (2015) present FAT, an automated 3D tilted-ring fitter of HI cubes, and report that for galaxies about eight beams across the major axis and at inclinations of 20 to 90 degrees it models them without priors on the inclination, and that velocit…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0003](../questions/Q-0003.md) | Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | proposed | data | A recorded literature search (queries, databases, date, hits), each relevant work entered as a source with its reading level, and a short table of methods: what each recovers, from which data, under which prior, and wha… |
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0006](../questions/Q-0006.md) | Does light-cone synchronisation change any observable used here by more than its uncertainty? | proposed | data | For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the… |
@@ -60,17 +61,6 @@ None.
 
 ## Latest released changes
 
-**0.1.0 (2026-12-06)**
+**0.2.0 (2026-12-06)**
 
-- [neutral] ANDROMEDA starts from research-boilerplate at 46b32b1. Its scope, first target (M31) and first template (SOL-500) are fixed by the author, their numbers kept as parameters (D-0002); the founding documents are kept verbatim in docs/origin/.
-- [neutral] The founding plan of eight submodules from the start is overturned: an audit found every candidate repository between 0 and 7 days old and none an importable package, so repositories receive test cases first and become submodules only with the first import of their code (D-0003).
-- [neutral] MATTER's role is narrowed from "core of the data model" to the semantics of the status of a value: its runtime core holds 32 entities (docs/UPSTREAM.md).
-- [neutral] A dated journal is kept beside the records, with a check that every thread a session leaves open is a task or a question (D-0004); identifiers of other repositories are written qualified, `MATTER:C-0028`, and the check of identifiers passes them by.
-- [neutral] The programme is stated as an aim to measure, not as a hypothesis (D-0005, answering Q-0001): the five sub-hypotheses of the founding documents become lines of inquiry without falsifiers, and falsifiers are written per iteration. Two assumptions (C-0001, C-0002) and two computations of the working geometry (C-0003, C-0004) are recorded.
-- [neutral] Exploration is allowed without preregistration; it makes questions, never claims, and what it finds is confirmed on data it was not found in (D-0006).
-- [neutral] Fourteen sources are recorded for the layers of M31, its distance and geometry, the Local Bubble and the recovery of 3D structure from PPV data (S-0005 to S-0018), all at `not read`; PHAST, GALEX and spectroscopy are not yet found (T-0013).
-- [neutral] A self-review before the first commit corrected three errors and three overclaims, among them estimates labelled as specifications in docs/NATIVE.md and an acceptance by the author stated more strongly than the author's words in D-0003 (reviews/2026-12-06-self-review.md).
-- [neutral] The work is ordered in eight iterations with their steps (docs/PLAN.md); three questions fill the gaps between the toy limit and the central test (Q-0007, Q-0008, Q-0009), and the first iteration is planned with its prediction written before any code (I-0001).
-- [neutral] At toy scale (one line of sight, eight cells, a known dust screen), PPV alone carries no depth and an H-alpha to H-beta ratio adds it only relative to the dust, and asymmetrically: gas in front of the screen is separated in 99.5 percent of 200 realisations, gas behind it in 25.5 percent at optical depth 1 and signal to noise 20 (I-0001, C-0005 to C-0008). The prediction expected both to separate; it was overturned for gas behind the screen. A toy cannot move a line of inquiry, hence neutral.
-- [neutral] The reference workstation has 10 cores and 16 threads, not 16 cores as the founding document says, and no AVX-512 (docs/NATIVE.md).
-- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [neutral] Existing methods for depth from velocity data were searched (five queries, a shallow tool) and read at abstract level at best: two 3D tilted-ring fitters, Monte Carlo kinematic distances, a published use of the reddened fraction of stars to measure the thickness of M31's disc, and kinetic tomography for the Milky Way (docs/METHODS.md). The prediction that extinction of resolved stars would be unclaimed was overturned in part: PHAT XX already uses it, to measure thickness (I-0002, C-0009, C-0010, D-0007). Nothing is marked `known` or `new` yet; the searches are to be repeated deeper (T-0016).

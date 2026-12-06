@@ -4,12 +4,6 @@
 
 Generated from the question records in `questions/`: where the thinking forks, what would close each fork, and what it needs.
 
-## Q-0003 · Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0003.md)
-
-**What would close it.** A recorded literature search (queries, databases, date, hits), each relevant work entered as a source with its reading level, and a short table of methods: what each recovers, from which data, under which prior, and what it says it cannot recover. Strong baselines named for M1 and M2 (docs/MODELS.md).
-
 ## Q-0004 · Which M31 datasets cover the candidate regions, at what resolution, and under what licence?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
@@ -56,3 +50,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
 - [Q-0002](questions/Q-0002.md) · Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · answered by I-0001, C-0005, C-0006, C-0007, C-0008
+- [Q-0003](questions/Q-0003.md) · Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? · answered by I-0002, D-0007
