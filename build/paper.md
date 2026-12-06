@@ -34,6 +34,8 @@ Standard physics is the baseline throughout (C-0001). Work done to look around b
 | [D-0006](../decisions/D-0006.md) | Exploration is allowed without preregistration; it makes questions, never claims, and what it finds is confirmed on data it was not found in | 2026-12-06 |
 | [D-0007](../decisions/D-0007.md) | Baselines for the first models: 3D-Barolo and FAT for M1, the reddened-fraction method of PHAT XX for M3, and stated depth priors for M2 | 2026-12-06 |
 | [D-0008](../decisions/D-0008.md) | Calibration is checked on clouds drawn from the model's own prior over all azimuths; the model carries the population prior of the generator | 2026-12-06 |
+| [D-0009](../decisions/D-0009.md) | The light cone is not part of the main chain of models: M6 stays optional, for HII regions and young stars across the disc, and visible supernova remnants are not used across it | 2026-12-06 |
+| [D-0010](../decisions/D-0010.md) | Native work is deferred past iteration 0.8: the runs so far are single-thread Python of seconds to two minutes | 2026-12-06 |
 
 ## 2. Claims and their evidence
 
@@ -64,6 +66,10 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0021](../claims/C-0021.md) | In the toy of the extinction of resolved stars, an uncertain stellar scale height (0.77 +/- 0.08 kpc) sets a floor of about 0.07 of the prior width on the dust height, so that beyond 300 stars more stars narrow it little | computation | computed | unknown | not compared |
 | [C-0022](../claims/C-0022.md) | In the toy of the extinction of resolved stars, three negative controls break the calibration: stars of another cloud, dust offset by 0.3 kpc from the gas, and stars thicker than assumed give 90 percent coverage of 0.03 to 0.09, 0.01 to 0.08 and 0.24 to 0.54 | computation | computed | unknown | not compared |
 | [C-0023](../claims/C-0023.md) | Working assumption of the extinction models: the dust sheet that reddens stars lies at the height of the gas cloud it is tied to | assumption | assumed | unknown | not compared |
+| [C-0024](../claims/C-0024.md) | Without attenuation and for a static state, the position-position-velocity image is the same for every depth of the emitters along the line of sight | theorem | derived | unknown | not compared |
+| [C-0025](../claims/C-0025.md) | A quantity whose logarithm changes at most at the rate 1 over tau changes by at most exp(Delta t over tau) minus 1, in relative terms, between epochs Delta t apart | theorem | derived | unknown | not compared |
+| [C-0026](../claims/C-0026.md) | Working characteristic times of the observables of the models: old stars 1e9 years, dust 1e8, molecular clouds 3e7, young massive stars 1e7, HII regions 5e6, visible supernova remnants 5e4, the HI kinematic pattern 2.46e8 | assumption | assumed | unknown | not compared |
+| [C-0027](../claims/C-0027.md) | Across the disc of M31 the spread of emission epochs is below 1 percent of the characteristic time of old stars, dust, molecular clouds and the HI pattern, 1 to 3 percent for young massive stars and HII regions, and 254 percent for visible supernova remnants; across a SOL-500 sphere it is below 2 percent of every one | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -73,5 +79,4 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
-| [Q-0006](../questions/Q-0006.md) | Does light-cone synchronisation change any observable used here by more than its uncertainty? | proposed | data | For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |

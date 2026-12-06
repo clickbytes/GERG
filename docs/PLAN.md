@@ -4,11 +4,24 @@
 
 The order can change. A change of order is a line in the journal and an edit here naming the reason; a change of an iteration's question is recorded in the question.
 
+## Progress
+
+Counted by iterations released locally (merge commits on `main`, nothing pushed, no tag; T-0002), updated at each release.
+
+| Iteration | State | Records |
+| --- | --- | --- |
+| 0.1 | released locally | I-0001, C-0005 to C-0008 |
+| 0.2 | released locally | I-0002, D-0007, C-0009, C-0010 |
+| 0.3 | released locally | I-0003, D-0008, C-0011 to C-0016 |
+| 0.4 | released locally | I-0004, C-0017 to C-0023 |
+| 0.5 | released locally | I-0005, D-0009, D-0010, C-0024 to C-0027 |
+| 0.6 to 0.9 | not started | |
+
 ## 1. Overview
 
 | Iteration | Question | Stage (ROADMAP.md) | Kind | Needs before it |
 | --- | --- | --- | --- | --- |
-| 0.1 | Q-0002: the limit of PPV on depth, at toy scale | A01, A02 | computation | T-0002, T-0012 |
+| 0.1 (released locally) | Q-0002: the limit of PPV on depth, at toy scale | A01, A02 | computation | T-0002, T-0012 |
 | 0.2 | Q-0003: what existing methods already do | supports A03 | reading | — |
 | 0.3 | Q-0007: depth from rotation and thickness in an inclined disc | A03 | computation | T-0005 (in part), T-0014 |
 | 0.4 | Q-0008: depth from the extinction of resolved stars | A04 | computation | — |

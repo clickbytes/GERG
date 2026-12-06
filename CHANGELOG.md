@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.5.0 (2026-12-06)
+
+- [neutral] The light cone does not matter for the slow observables of the models: across the disc of M31 the spread of emission epochs is below 0.5 percent of the characteristic time of old stars, dust, molecular clouds and the HI pattern, 1 to 3 percent for young massive stars and HII regions, and 250 percent for visible supernova remnants (I-0005, C-0027); model M6 leaves the main chain (D-0009) and the light-cone line of inquiry has an answer at this precision. The first two theorems are derived (C-0024, C-0025), native work is deferred past 0.8 on measured run times (D-0010), and a consolidation review found and corrected one transcription error (reviews/2026-12-06-consolidation-0.5.md).
 ## 0.4.0 (2026-12-06)
 
 - [neutral] In a toy line of sight, the colours of resolved stars locate a dust sheet, and gas tied to it, to 0.26, 0.14, 0.084 and 0.047 of the prior thickness for 30, 100, 300 and 1000 stars, at any inclination; with 100 stars or more this beats rotation at 77 degrees, and an uncertain stellar scale height (10 percent) sets a floor of about 0.07 (I-0004, C-0017 to C-0023). The prediction's bound on the effect of the stellar height was overturned (1.8 to 1.9 against 1.5). Toy only; the dust-gas tie is an assumption (C-0023).

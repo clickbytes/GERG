@@ -38,7 +38,7 @@ Observables that may break the degeneracy, each only where it is measurable: ext
 | M3 | extinction and absorption along the line of sight | M2; the reddened-fraction method of S-0015 where both apply (D-0007) |
 | M4 | several bands and chemistry: line ratios, populations | M3 |
 | M5 | hierarchical spatial inference over neighbouring regions | M4 |
-| M6 | the light cone, and propagation to a common epoch | M5 (Q-0006 may show it is unneeded) |
+| M6 | the light cone, and propagation to a common epoch | M5; optional, not in the main chain (D-0009, C-0027) |
 | M7 | physical evolution of the state (standard physics; later BABE) | M6 |
 | M8 | adaptive selection among the models above, at a fixed error contract | the best single model, at equal cost |
 
