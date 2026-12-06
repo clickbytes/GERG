@@ -19,7 +19,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.6.0**, released 2026-12-06.
+**Version 0.7.0**, in progress, draft: this is not a release. The last released version is 0.6.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -27,9 +27,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0004](questions/Q-0004.md) Which M31 datasets cover the candidate regions, at what resolution, and under what licence?
   - Decision: 1.
   - Direction of its changes: neutral
-- Recommended next: [Q-0005](questions/Q-0005.md) How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?
+- Under way: [I-0007](iterations/I-0007.md) How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? · running · on the branch `version/0.7`
+- Recommended next: [Q-0009](questions/Q-0009.md) What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?
   - Needs: data
-  - To be worked on the branch `version/0.7`
+  - To be worked on the branch `version/0.8`
 
 ## What has been overturned
 

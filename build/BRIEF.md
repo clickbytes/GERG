@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 32: 4 assumed, 5 reported, 21 computed, 2 derived |
 | Questions | 2 open or proposed, of 9 |
 | Decisions | 10 in force, 0 superseded |
-| Iterations | 6: 6 closed |
+| Iterations | 7: 1 running, 6 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
 | Open tasks | 16, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 17 neutral |
@@ -64,7 +64,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0007](../iterations/I-0007.md) · running · How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? · on Q-0005
 
 ## What waits for a decision or for someone outside
 
