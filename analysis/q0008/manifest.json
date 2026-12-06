@@ -1,0 +1,33 @@
+{
+  "question": "Q-0008",
+  "iteration": "I-0004",
+  "frozen": "2026-12-06, before any code of the experiment",
+  "scene": "a dust sheet tied to a gas cloud at height z_d (positive toward the observer); resolved stars of a disc of scale height h_star along the same line of sight; a star lower than z_d lies behind the dust and is reddened",
+  "star_scale_height_kpc": 0.77,
+  "star_scale_height_note": "the stellar scale height of C-0009 (S-0015, abstract level); here the model knows it, in part B it is uncertain",
+  "dust_height_prior_sigma_kpc": 0.77,
+  "reddening_shift_mag": 0.4,
+  "intrinsic_colour_scatter_mag": 0.1,
+  "photometric_error_mag": 0.05,
+  "stars_per_region": [30, 100, 300, 1000],
+  "inclinations_deg": [10, 77],
+  "trials_per_condition": 300,
+  "seed_base": 9000,
+  "z_grid": {"half_range_in_prior_sigmas": 4, "points": 801},
+  "part_B_star_height_sigma_kpc": 0.08,
+  "part_B_grid": 5,
+  "control_offset_dust_from_gas_kpc": 0.3,
+  "control_thicker_stars_kpc": 0.95,
+  "thresholds": {
+    "ratio_bands_M3_alone": {"30": [0.2, 0.45], "100": [0.1, 0.25], "300": [0.06, 0.15], "1000": [0.03, 0.08]},
+    "coverage90_band": [0.85, 0.95],
+    "inclination_independence_max_difference": 0.04,
+    "combination_vs_quadrature_band": [0.8, 1.25],
+    "shuffled_stars_coverage90_max": 0.5,
+    "offset_coverage90_max": 0.8,
+    "thicker_stars_coverage90_max": 0.8,
+    "part_B_ratio_inflation_max": 1.5
+  },
+  "ratio_definition": "standard deviation of the posterior of z_d divided by the standard deviation of the prior of z_d on the same grid",
+  "kinematic_posterior": "the cloud posterior of I-0003 (src/andromeda/tomography/disc.py, with the population prior of D-0008), for a cloud whose height is the height of the dust"
+}

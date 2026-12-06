@@ -19,17 +19,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.3.0**, released 2026-12-06.
+**Version 0.4.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0003](iterations/I-0003.md) How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?
-  - Question: [Q-0007](questions/Q-0007.md) How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?
+- Last closed iteration: [I-0004](iterations/I-0004.md) Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?
+  - Question: [Q-0008](questions/Q-0008.md) Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?
   - Decision: 1.
   - Direction of its changes: neutral
-- Recommended next: [Q-0008](questions/Q-0008.md) Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?
+- Recommended next: [Q-0006](questions/Q-0006.md) Does light-cone synchronisation change any observable used here by more than its uncertainty?
   - Needs: data
-  - To be worked on the branch `version/0.4`
+  - To be worked on the branch `version/0.5`
 
 ## What has been overturned
 
@@ -37,7 +37,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-16 claims stand: 2 assumed, 2 reported, 12 computed.
+23 claims stand: 3 assumed, 2 reported, 18 computed.
 
 No claim is derived yet.
 
@@ -57,18 +57,26 @@ No claim is derived yet.
 - [C-0014](claims/C-0014.md) · computation, computed · On 2026-12-06, in the toy of I-0003 with true and prior scale heights set equal to 0.1, 0.3 and 0.77 kpc, at an inclination of 77 degrees, the median ratio for clouds within 10 degrees of the major axis is 0.982, 0.776 and 0.439 (200 cloud…
 - [C-0015](claims/C-0015.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to nois…
 - [C-0016](claims/C-0016.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to nois…
+- [C-0017](claims/C-0017.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaus…
+- [C-0018](claims/C-0018.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaus…
+- [C-0019](claims/C-0019.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaus…
+- [C-0020](claims/C-0020.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaus…
+- [C-0021](claims/C-0021.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaus…
+- [C-0022](claims/C-0022.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaus…
+- [C-0023](claims/C-0023.md) · assumption, assumed · In the models of the extinction of resolved stars (I-0004), the height of the dust that reddens the stars is taken to be the height of the gas cloud whose depth is wanted: gas and dust are one sheet.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence?<br>Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?<br>Q-0006 Does light-cone synchronisation change any observable used here by more than its uncertainty?<br>Q-0008 Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?<br>Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0013 Find the publications and releases of the M31 layers not yet recorded: PHAST, GALEX, spectroscopy of HII regions and stars<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty |
+| data (the project can do these unaided) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence?<br>Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?<br>Q-0006 Does light-cone synchronisation change any observable used here by more than its uncertainty?<br>Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0013 Find the publications and releases of the M31 layers not yet recorded: PHAST, GALEX, spectroscopy of HII regions and stars<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty |
 | author | T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0002 Confirm where the ANDROMEDA repository lives: clickbytes/ANDROMEDA, GERG, or local only<br>T-0003 Choose the ABI of hand-written assembly: System V through WSL2, or Win64<br>T-0004 Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE<br>T-0007 Decide whether the drafted test cases are opened as issues in MATTER and BABE<br>T-0009 Confirm that GENESIS is the predecessor of BABE and not a separate repository<br>T-0010 Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R<br>T-0011 Decide whether the journal check and qualified identifiers are offered to research-boilerplate |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.4.0 | 2026-12-06 | [I-0004](iterations/I-0004.md) | Q-0008 Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? | 1. | no | neutral | [v0.4.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.4.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.4.0) |
 | 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0007 How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? | 1. | no | neutral | [v0.3.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.3.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0003 Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | 1. | no | neutral | [v0.2.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.2.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0002 Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | 1. | yes | neutral | [v0.1.0](https://github.com/clickbytes/ANDROMEDA/tree/v0.1.0) | [notes](https://github.com/clickbytes/ANDROMEDA/releases/tag/v0.1.0) |

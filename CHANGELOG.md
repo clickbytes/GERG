@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.4.0 (2026-12-06)
+
+- [neutral] In a toy line of sight, the colours of resolved stars locate a dust sheet, and gas tied to it, to 0.26, 0.14, 0.084 and 0.047 of the prior thickness for 30, 100, 300 and 1000 stars, at any inclination; with 100 stars or more this beats rotation at 77 degrees, and an uncertain stellar scale height (10 percent) sets a floor of about 0.07 (I-0004, C-0017 to C-0023). The prediction's bound on the effect of the stellar height was overturned (1.8 to 1.9 against 1.5). Toy only; the dust-gas tie is an assumption (C-0023).
 ## 0.3.0 (2026-12-06)
 
 - [neutral] In a toy inclined disc, rotation and a prior on thickness narrow the height of a compact cloud to 0.37 of the prior at 77 degrees, 0.78 at 45 and not at all at 10 degrees; the posterior is calibrated over all azimuths (I-0003, C-0011 to C-0016). Two points of the prediction were overturned: coverage cannot be demanded inside sectors of a latent azimuth (D-0008), and the narrowing does not vanish near the axes when thickness times tan i approaches the radius. Toy only; no comparison with 3D-Barolo or FAT.

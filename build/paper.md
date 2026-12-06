@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.4.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -57,6 +57,13 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0014](../claims/C-0014.md) | In the toy disc at 77 degrees, the narrowing near the major axis depends on the thickness: the median width ratio is 0.98 for a scale height of 0.1 kpc, 0.78 for 0.3 kpc and 0.44 for 0.77 kpc | computation | computed | unknown | not compared |
 | [C-0015](../claims/C-0015.md) | In the toy disc at 77 degrees, a wrong prior scale height of 0.2 kpc against a true 0.77 kpc lowers the 90 percent coverage of the height from 0.90 to 0.47 over all azimuths | computation | computed | unknown | not compared |
 | [C-0016](../claims/C-0016.md) | In the toy disc at 77 degrees, an uncertainty of 5 km/s in the rotation speed and 2 degrees in the inclination widens the median posterior of the height by a factor of 1.47 at 30 to 60 degrees and 1.11 over all azimuths | computation | computed | unknown | not compared |
+| [C-0017](../claims/C-0017.md) | In the toy of the extinction of resolved stars, the 90 percent intervals of the dust height from stars, from rotation, from both, and from stars with an uncertain stellar height hold the truth in 85.7 to 92.7 percent of 300 trials in every condition | computation | computed | unknown | not compared |
+| [C-0018](../claims/C-0018.md) | In the toy of the extinction of resolved stars, the median width of the dust-height posterior, over its prior width, is 0.26, 0.14, 0.084 and 0.047 for 30, 100, 300 and 1000 stars, about 1.45 over the square root of the number of stars | computation | computed | unknown | not compared |
+| [C-0019](../claims/C-0019.md) | In the toy of the extinction of resolved stars, the width of the dust-height posterior from stars is the same at 10 and 77 degrees to within 0.003, while rotation gives 1.00 at 10 degrees and 0.35 to 0.37 at 77 degrees | computation | computed | unknown | not compared |
+| [C-0020](../claims/C-0020.md) | In the toy of the extinction of resolved stars, combining the rotation and the star posteriors as independent evidence gives a width within 0.85 to 1.03 of the quadrature of the two | computation | computed | unknown | not compared |
+| [C-0021](../claims/C-0021.md) | In the toy of the extinction of resolved stars, an uncertain stellar scale height (0.77 +/- 0.08 kpc) sets a floor of about 0.07 of the prior width on the dust height, so that beyond 300 stars more stars narrow it little | computation | computed | unknown | not compared |
+| [C-0022](../claims/C-0022.md) | In the toy of the extinction of resolved stars, three negative controls break the calibration: stars of another cloud, dust offset by 0.3 kpc from the gas, and stars thicker than assumed give 90 percent coverage of 0.03 to 0.09, 0.01 to 0.08 and 0.24 to 0.54 | computation | computed | unknown | not compared |
+| [C-0023](../claims/C-0023.md) | Working assumption of the extinction models: the dust sheet that reddens stars lies at the height of the gas cloud it is tied to | assumption | assumed | unknown | not compared |
 
 ## 3. What is open
 
@@ -67,5 +74,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0006](../questions/Q-0006.md) | Does light-cone synchronisation change any observable used here by more than its uncertainty? | proposed | data | For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the… |
-| [Q-0008](../questions/Q-0008.md) | Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? | proposed | data | Synthetic discs with dust layers at known depths and stars drawn through them, observed through a model of a PHAT-like instrument (depth limit, crowding, photometric errors); M2, M3 and M4 run on the same data as an abl… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |

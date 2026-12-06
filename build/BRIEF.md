@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.4.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 16: 2 assumed, 2 reported, 12 computed |
-| Questions | 5 open or proposed, of 9 |
+| Claims | 23: 3 assumed, 2 reported, 18 computed |
+| Questions | 4 open or proposed, of 9 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 3: 3 closed |
+| Iterations | 4: 4 closed |
 | Sources | 20: 5 abstract, 15 not read |
 | Open tasks | 15, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 14 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 15 neutral |
 
 ## What has been overturned
 
@@ -38,6 +38,13 @@ Nothing yet.
 - [C-0014](../claims/C-0014.md) · computation, computed · On 2026-12-06, in the toy of I-0003 with true and prior scale heights set equal to 0.1, 0.3 and 0.77 kpc, at an inclination of 77 degrees, the median ratio for clouds within 10 degrees of the major axis is 0.982, 0.776 and 0.439 (200 clouds each); at 30 to 60…
 - [C-0015](../claims/C-0015.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), using a prior…
 - [C-0016](../claims/C-0016.md) · computation, computed · On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), with Gaussian…
+- [C-0017](../claims/C-0017.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 k…
+- [C-0018](../claims/C-0018.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 k…
+- [C-0019](../claims/C-0019.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 k…
+- [C-0020](../claims/C-0020.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 k…
+- [C-0021](../claims/C-0021.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 k…
+- [C-0022](../claims/C-0022.md) · computation, computed · On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 k…
+- [C-0023](../claims/C-0023.md) · assumption, assumed · In the models of the extinction of resolved stars (I-0004), the height of the dust that reddens the stars is taken to be the height of the gas cloud whose depth is wanted: gas and dust are one sheet. It is an input, not a result. The offset control of C-0022…
 
 ## Open questions
 
@@ -46,7 +53,6 @@ Nothing yet.
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
 | [Q-0006](../questions/Q-0006.md) | Does light-cone synchronisation change any observable used here by more than its uncertainty? | proposed | data | For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the… |
-| [Q-0008](../questions/Q-0008.md) | Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? | proposed | data | Synthetic discs with dust layers at known depths and stars drawn through them, observed through a model of a PHAT-like instrument (depth limit, crowding, photometric errors); M2, M3 and M4 run on the same data as an abl… |
 | [Q-0009](../questions/Q-0009.md) | What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | proposed | data | For every feature of the SOL-500 vector: its recovered value and interval against the truth, over several inclinations and several noise realisations, with the coverage of the intervals and a flag of identifiability; an… |
 
 ## Iterations under way
@@ -66,6 +72,6 @@ None.
 
 ## Latest released changes
 
-**0.3.0 (2026-12-06)**
+**0.4.0 (2026-12-06)**
 
-- [neutral] In a toy inclined disc, rotation and a prior on thickness narrow the height of a compact cloud to 0.37 of the prior at 77 degrees, 0.78 at 45 and not at all at 10 degrees; the posterior is calibrated over all azimuths (I-0003, C-0011 to C-0016). Two points of the prediction were overturned: coverage cannot be demanded inside sectors of a latent azimuth (D-0008), and the narrowing does not vanish near the axes when thickness times tan i approaches the radius. Toy only; no comparison with 3D-Barolo or FAT.
+- [neutral] In a toy line of sight, the colours of resolved stars locate a dust sheet, and gas tied to it, to 0.26, 0.14, 0.084 and 0.047 of the prior thickness for 30, 100, 300 and 1000 stars, at any inclination; with 100 stars or more this beats rotation at 77 degrees, and an uncertain stellar scale height (10 percent) sets a floor of about 0.07 (I-0004, C-0017 to C-0023). The prediction's bound on the effect of the stellar height was overturned (1.8 to 1.9 against 1.5). Toy only; the dust-gas tie is an assumption (C-0023).
