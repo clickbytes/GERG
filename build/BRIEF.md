@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 4: 2 assumed, 2 computed |
+| Claims | 8: 2 assumed, 6 computed |
 | Questions | 8 open or proposed, of 9 |
 | Decisions | 6 in force, 0 superseded |
 | Iterations | 1: 1 running |
 | Sources | 18: 18 not read |
 | Open tasks | 13, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 11 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 12 neutral |
 
 ## What has been overturned
 
@@ -26,6 +26,10 @@ Nothing yet.
 - [C-0002](../claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocentric systemic velocit…
 - [C-0003](../claims/C-0003.md) · computation, computed · On 2026-12-06, with the distance of C-0002 (2.54 million light-years), the full angle subtended by a sphere of radius 500 light-years (the SOL-500 template, 153.3 pc) is 81.21 arcseconds, before any deprojection by the inclination of the disc. This is the siz…
 - [C-0004](../claims/C-0004.md) · computation, computed · On 2026-12-06, for a thin disc of radius 20 kpc inclined at 77 degrees (C-0002), the light that reaches us at one moment left the near and the far end of the minor axis 127 119 years apart (path difference 2 R sin i). An image of the disc is therefore not a p…
+- [C-0005](../claims/C-0005.md) · computation, computed · On 2026-12-06, in the toy of I-0001 (one line of sight, eight depth cells, one Gaussian H-alpha line, emissivity prior log-uniform over a factor of 10), with no dust, gas in cell 2 and gas in cell 6 give the same spectrum up to noise, and the posterior over t…
+- [C-0006](../claims/C-0006.md) · computation, computed · On 2026-12-06, in the toy of I-0001 with a known screen in cell 4 of optical depth 1 in H-alpha, a depth posterior from the H-alpha line alone has a Bayes factor between the cells in front and those behind inside [1/3, 3] in all 200 realisations (seeds 0 to 1…
+- [C-0007](../claims/C-0007.md) · computation, computed · On 2026-12-06, in the toy of I-0001 with a screen in cell 4 of optical depth 1 in H-alpha and 1.4 in H-beta, an intrinsic H-alpha to H-beta ratio of 2.86 taken as known, and the same Gaussian noise per channel in both lines (peak signal to noise 20 in unatten…
+- [C-0008](../claims/C-0008.md) · computation, computed · On 2026-12-06, in the toy of I-0001, over optical depth in H-alpha in {0.25, 0.5, 1, 2} and peak signal to noise in {5, 10, 20, 50}, the fraction of 200 realisations in which the posterior with both lines gives a Bayes factor above 100 toward the true side fo…
 
 ## Open questions
 

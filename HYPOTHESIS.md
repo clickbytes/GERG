@@ -51,7 +51,7 @@ A line of inquiry becomes a hypothesis with a falsifier only when an iteration g
 
 In the order of [docs/PLAN.md](docs/PLAN.md), one iteration each:
 
-1. Q-0002: the limit of PPV data on depth, at toy scale. First, because every later reconstruction in 3D rests on it and it needs no external data. Planned as I-0001, its prediction written.
+1. Q-0002: answered at toy scale by I-0001 (C-0005 to C-0008): PPV alone carries no depth, and a line ratio adds it relative to a known dust screen, asymmetrically. It is not yet answered for a disc: Q-0007 and Q-0008.
 2. Q-0003: what existing methods already do, before any novelty is claimed.
 3. Q-0007: how far rotation and the thickness of the disc narrow depth in an inclined disc.
 4. Q-0008: whether the extinction of resolved stars locates dust and gas in depth.

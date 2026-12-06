@@ -18,7 +18,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | Claim | Script | Inputs | Command | What a run verifies |
 | --- | --- | --- | --- | --- |
 | C-0003, C-0004 | [`geometry.py`](geometry.py) | the working values of C-0002 and the design parameters written in the script | `python analysis/geometry.py --write` | writes [`results/geometry.csv`](results/geometry.csv); `tests/test_geometry.py` regenerates it, compares it with the saved file and checks the two quoted values by a second construction |
-
+| C-0005, C-0006, C-0007, C-0008 | [`q0002/run.py`](q0002/run.py) | [`q0002/manifest.json`](q0002/manifest.json), frozen before the run; the generator `simulations/toy_los/generate.py` | `python analysis/q0002/run.py --write` | writes [`results/q0002.csv`](results/q0002.csv) and [`results/q0002_scan.csv`](results/q0002_scan.csv); `tests/test_q0002.py` regenerates both, checks the adjoint of the operator and the negative control. [`results/q0002_first_run.csv`](results/q0002_first_run.csv) is the failed first attempt, kept and not regenerated |
 
 ## Simulations
 

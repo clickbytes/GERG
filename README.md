@@ -25,7 +25,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 - No iteration has been closed yet.
 - Under way: [I-0001](iterations/I-0001.md) Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · running · on the branch `version/0.1`
-- Recommended next: [Q-0003](questions/Q-0003.md) Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme?
+- Recommended next: [Q-0007](questions/Q-0007.md) How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?
   - Needs: data
   - To be worked on the branch `version/0.2`
 
@@ -35,7 +35,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-4 claims stand: 2 assumed, 2 computed.
+8 claims stand: 2 assumed, 6 computed.
 
 No claim is derived yet.
 
@@ -43,6 +43,10 @@ No claim is derived yet.
 - [C-0002](claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocent…
 - [C-0003](claims/C-0003.md) · computation, computed · On 2026-12-06, with the distance of C-0002 (2.54 million light-years), the full angle subtended by a sphere of radius 500 light-years (the SOL-500 template, 153.3 pc) is 81.21 arcseconds, before any deprojection by the inclination of the d…
 - [C-0004](claims/C-0004.md) · computation, computed · On 2026-12-06, for a thin disc of radius 20 kpc inclined at 77 degrees (C-0002), the light that reaches us at one moment left the near and the far end of the minor axis 127 119 years apart (path difference 2 R sin i).
+- [C-0005](claims/C-0005.md) · computation, computed · On 2026-12-06, in the toy of I-0001 (one line of sight, eight depth cells, one Gaussian H-alpha line, emissivity prior log-uniform over a factor of 10), with no dust, gas in cell 2 and gas in cell 6 give the same spectrum up to noise, and…
+- [C-0006](claims/C-0006.md) · computation, computed · On 2026-12-06, in the toy of I-0001 with a known screen in cell 4 of optical depth 1 in H-alpha, a depth posterior from the H-alpha line alone has a Bayes factor between the cells in front and those behind inside [1/3, 3] in all 200 realis…
+- [C-0007](claims/C-0007.md) · computation, computed · On 2026-12-06, in the toy of I-0001 with a screen in cell 4 of optical depth 1 in H-alpha and 1.4 in H-beta, an intrinsic H-alpha to H-beta ratio of 2.86 taken as known, and the same Gaussian noise per channel in both lines (peak signal to…
+- [C-0008](claims/C-0008.md) · computation, computed · On 2026-12-06, in the toy of I-0001, over optical depth in H-alpha in {0.25, 0.5, 1, 2} and peak signal to noise in {5, 10, 20, 50}, the fraction of 200 realisations in which the posterior with both lines gives a Bayes factor above 100 tow…
 
 ## What is open, and who has to move it
 
