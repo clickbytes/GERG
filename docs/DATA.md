@@ -52,11 +52,11 @@ To audit for each: release, footprint, PSF and LSF, depth and completeness, unit
 | Milky Way stars | Gaia DR3 | SOL-R reference | S-0004 |
 | Milky Way dust | 3D dust map of Edenhofer et al. 2024 | SOL-R reference, extinction | S-0001 |
 | Milky Way structure | the Local Bubble | SOL-R history and geometry | S-0018 |
-| M31 stars | PHAT; PHAST for the southern disc | populations, ages, extinction | S-0003, S-0013, S-0014; PHAST not found (T-0013) |
+| M31 stars | PHAT (23 bricks, northeast, about 117 million stars, DOI 10.17909/T91S30); PHAST (13 bricks, south, over 90 million stars, DOI 10.17909/aa43-mt38, CC BY 4.0 stated on its page) | populations, ages, extinction | S-0003, S-0013, S-0014, S-0021 |
 | M31 atomic gas | HI 21 cm cubes | kinematics, gas | S-0005, S-0006, S-0007 |
 | M31 molecular gas | CO (IRAM, CARMA) | molecular phase | S-0008 |
 | M31 dust | HELGA (Herschel); dust models | dust column and temperature, extinction priors | S-0009, S-0010 |
-| M31 radiation | GALEX UV | young populations, radiation field | not found (T-0013) |
-| M31 spectra | spectroscopy of HII regions and stars | chemistry, kinematics | not found (T-0013) |
+| M31 radiation | GALEX UV, the whole of M31 | young populations, radiation field | S-0022 (summary only; archive route unconfirmed) |
+| M31 spectra | spectroscopy of HII regions (85 regions in the sample of S-0023, 3.9 to 24.7 kpc) and of stars | chemistry, kinematics | S-0023 (summary only); stellar spectroscopy not found |
 
 The optical lines [O III] and [O II] measure ionised oxygen in gas, not molecular oxygen of atmospheres; O2 and O3 of planets in M31 are not observable with this design.

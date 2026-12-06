@@ -27,6 +27,14 @@ class Geometry(unittest.TestCase):
         self.assertAlmostEqual(value, independent, places=9)
         self.assertTrue(81.0 < value < 81.5, value)
 
+    def test_angular_diameter_at_sourced_distances(self):
+        """C-0031: 83.1 arcsec at 761 kpc, 80.6 at 785 kpc, 81.2 at 779 kpc, against the tangent construction."""
+        for kpc, expect in ((761, 83.10), (785, 80.56), (779, 81.18)):
+            d = kpc * 1000 * G.LY_PER_PC
+            independent = 2.0 * math.atan2(G.SOL_RADIUS_LY, math.sqrt(d * d - G.SOL_RADIUS_LY ** 2)) * 180.0 / math.pi * 3600.0
+            self.assertAlmostEqual(G.angular_diameter_arcsec(G.SOL_RADIUS_LY, d), independent, delta=0.001)
+            self.assertAlmostEqual(independent, expect, delta=0.01)
+
     def test_emission_epoch_spread(self):
         """C-0004: about 127 thousand years. Second construction: rotate the two ends of the minor axis
         out of the sky plane by the inclination and take the difference of their line-of-sight coordinates."""
