@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import records as R  # noqa: E402
 
 # Prose in which a mention of a record's id must name a record that exists.
-# ANDROMEDA adds its own design documents (D-0003, D-0004); docs/FRAMEWORK.md and docs/origin/ are not
+# GERG adds its own design documents (D-0003, D-0004); docs/FRAMEWORK.md and docs/origin/ are not
 # its prose: the first quotes other projects' records, the second is kept verbatim.
 PROSE = ["HYPOTHESIS.md", "CHANGELOG.md", "analysis/README.md", "AGENTS.md",
          "docs/README.md", "docs/ARCHITECTURE.md", "docs/MODELS.md", "docs/VALIDATION.md", "docs/SOL-R.md",

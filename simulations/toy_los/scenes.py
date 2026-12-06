@@ -1,7 +1,7 @@
 """Generator of the toy scenes of I-0001 (Q-0002): one line of sight, eight depth cells.
 
 Written from analysis/q0002/manifest.json by direct summation over cells, with no code shared
-with src/andromeda (the observation operator and the models): the validation does not run
+with src/gerg (the observation operator and the models): the validation does not run
 the solver against its own forward model (docs/VALIDATION.md, inverse crime).
 """
 import json

@@ -7,7 +7,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Needs a decision
 
 - [T-0001](tasks/T-0001.md) · Write the first formulation of the hypothesis and choose the question of the first iteration · needs author · raised in 0.1.0
-- [T-0002](tasks/T-0002.md) · Confirm where the ANDROMEDA repository lives: clickbytes/ANDROMEDA, GERG, or local only · needs author · raised in 0.1.0
 - [T-0003](tasks/T-0003.md) · Choose the ABI of hand-written assembly: System V through WSL2, or Win64 · needs author · raised in 0.1.0
 - [T-0004](tasks/T-0004.md) · Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE · needs author · raised in 0.1.0
 - [T-0007](tasks/T-0007.md) · Decide whether the drafted test cases are opened as issues in MATTER and BABE · needs author · raised in 0.1.0
@@ -38,4 +37,4 @@ Nothing.
 
 ## Closed
 
-2 done.
+3 done.

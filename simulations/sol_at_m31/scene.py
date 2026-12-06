@@ -1,6 +1,6 @@
 """Generator of I-0008 (Q-0009): the disc world in which the luminosity function of the Sun's sphere is placed, and its observation.
 
-Written from the specification in analysis/q0009/manifest.json, not from the solver in src/andromeda/tomography/environment.py:
+Written from the specification in analysis/q0009/manifest.json, not from the solver in src/gerg/tomography/environment.py:
 it integrates on its own grid, splits each magnitude bin into ten, uses a wider completeness curve, and can add a radial
 gradient of density and a dust layer thinner than the stars (the 'mismatched' world).
 """

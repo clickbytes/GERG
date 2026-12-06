@@ -136,7 +136,7 @@ Any piece of work here may be coordinated and split into parts small enough that
 8. **Record the split.** A split that outlives the session is a task (or a plan file) naming the packets, their owners and their reviews, so that another session can resume it.
 9. **The author's part stays the author's.** A change of formulation, a release, or anything listed as the author's is decided by the author, or explicitly delegated, and the delegation is recorded.
 
-## ANDROMEDA
+## GERG
 
 What this repository adds to the framework above. The design is in [docs/](docs/README.md), and the practical path through these rules, with the commands, is [docs/WORKFLOW.md](docs/WORKFLOW.md); the founding documents, in Polish and frozen, are in [docs/origin/](docs/origin/README.md).
 

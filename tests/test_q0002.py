@@ -12,8 +12,8 @@ import numpy as np  # noqa: E402
 import importlib.util  # noqa: E402
 
 import scenes as generate  # noqa: E402
-from andromeda.observer.los import LineOfSight  # noqa: E402
-from andromeda.tomography import depth  # noqa: E402
+from gerg.observer.los import LineOfSight  # noqa: E402
+from gerg.tomography import depth  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("q0002_run", os.path.join(ROOT, "analysis", "q0002", "run.py"))
 q0002 = importlib.util.module_from_spec(_spec)
@@ -61,8 +61,8 @@ class Operator(unittest.TestCase):
     def test_the_generator_shares_no_code_with_the_solver(self):
         with open(os.path.join(ROOT, "simulations", "toy_los", "scenes.py"), encoding="utf-8") as f:
             text = f.read()
-        self.assertNotIn("import andromeda", text)
-        self.assertNotIn("from andromeda", text)
+        self.assertNotIn("import gerg", text)
+        self.assertNotIn("from gerg", text)
 
 
 class NegativeControl(unittest.TestCase):

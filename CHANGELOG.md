@@ -6,6 +6,7 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] The programme is renamed GERG, the Galactic Environment Reconstruction Gauge, at the repository clickbytes/GERG; the package is `gerg` (D-0013). Records of what was decided before keep the old name.
 ## 0.9.0 (2026-12-07)
 
 - [neutral] Consolidation at 0.9: three of 19 typed numbers corrected against their tables (C-0043); six assumptions listed as untested against real data; the next iteration will test the dust density before the hierarchical posterior (D-0012). Nothing new is claimed about M31 (I-0009, reviews/2026-12-07-consolidation-0.9.md).

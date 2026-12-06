@@ -16,8 +16,8 @@ sys.path.insert(0, os.path.join(ROOT, "simulations", "toy_los"))
 import numpy as np  # noqa: E402
 
 import scenes as generate  # noqa: E402
-from andromeda.observer.los import LineOfSight  # noqa: E402
-from andromeda.tomography import depth  # noqa: E402
+from gerg.observer.los import LineOfSight  # noqa: E402
+from gerg.tomography import depth  # noqa: E402
 
 RESULT = os.path.join(ROOT, "analysis", "results", "q0002.csv")
 SCAN = os.path.join(ROOT, "analysis", "results", "q0002_scan.csv")

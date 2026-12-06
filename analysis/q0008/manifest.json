@@ -29,5 +29,5 @@
     "part_B_ratio_inflation_max": 1.5
   },
   "ratio_definition": "standard deviation of the posterior of z_d divided by the standard deviation of the prior of z_d on the same grid",
-  "kinematic_posterior": "the cloud posterior of I-0003 (src/andromeda/tomography/disc.py, with the population prior of D-0008), for a cloud whose height is the height of the dust"
+  "kinematic_posterior": "the cloud posterior of I-0003 (src/gerg/tomography/disc.py, with the population prior of D-0008), for a cloud whose height is the height of the dust"
 }

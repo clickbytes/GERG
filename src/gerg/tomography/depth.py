@@ -5,7 +5,7 @@ depth cell, marginalised over a log-uniform emissivity, with a uniform prior ove
 """
 import numpy as np
 
-from andromeda.observer.los import LineOfSight
+from gerg.observer.los import LineOfSight
 
 
 def moments(velocities, spectrum):

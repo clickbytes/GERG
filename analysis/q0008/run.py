@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.join(ROOT, "src"))
 
 import numpy as np  # noqa: E402
 
-from andromeda.tomography import disc, stars  # noqa: E402
+from gerg.tomography import disc, stars  # noqa: E402
 
 
 def _load(name, rel):
