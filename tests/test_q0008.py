@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.join(ROOT, "src"))
 
 import numpy as np  # noqa: E402
 
-from andromeda.tomography import stars  # noqa: E402
+from gerg.tomography import stars  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("q0008_run", os.path.join(ROOT, "analysis", "q0008", "run.py"))
 q0008 = importlib.util.module_from_spec(_spec)

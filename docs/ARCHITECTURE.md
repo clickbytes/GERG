@@ -1,11 +1,11 @@
 # Architecture
 
-How the repository is laid out, what each layer of the software does, and where each kind of file goes. The research framework (records, validator, generated views, versions) comes from research-boilerplate at commit 46b32b1 and is explained in [FRAMEWORK.md](FRAMEWORK.md); this document adds what ANDROMEDA puts on top of it.
+How the repository is laid out, what each layer of the software does, and where each kind of file goes. The research framework (records, validator, generated views, versions) comes from research-boilerplate at commit 46b32b1 and is explained in [FRAMEWORK.md](FRAMEWORK.md); this document adds what GERG puts on top of it.
 
 ## 1. The repository
 
 ```text
-ANDROMEDA/
+GERG/
   README.md  TODO.md  OPEN_QUESTIONS.md  VERSIONS.md     generated from the records; never edited by hand
   HYPOTHESIS.md                                          the aim of the programme and its lines of inquiry (D-0005)
   AGENTS.md  CLAUDE.md                                   how to work here; read before any change
@@ -19,7 +19,7 @@ ANDROMEDA/
     explore/                                             exploratory scripts; no claim rests on them (D-0006)
     results/                                             tables written by scripts, checked by tests
   simulations/                                           generators of synthetic scenes and observations
-  src/andromeda/                                         the Python package (from stage A01)
+  src/gerg/                                         the Python package (from stage A01)
   native/                                                the native compute framework (from stage A05; NATIVE.md)
   modules/                                               submodules, only under D-0003; empty until then
   tests/                                                 framework tests, domain tests, oracles, negative controls
@@ -38,7 +38,7 @@ ANDROMEDA/
 | fixes a prediction before a result | the iteration record, section *Prediction* | the framework's rule; the record is committed before the run |
 | freezes the inputs and cases of a run | `analysis/<question-id>/manifest.json` | as MATTER does; the manifest is committed before the run |
 | computes a number that a record quotes | `analysis/*.py`, with a row in `analysis/README.md` | every number has one script |
-| is a reusable piece of the pipeline | `src/andromeda/` | analyses import it; it is tested on its own |
+| is a reusable piece of the pipeline | `src/gerg/` | analyses import it; it is tested on its own |
 | is a hot kernel | `native/` | NATIVE.md |
 | is a case for another repository | `tests/upstream/<repository>/` | D-0003 |
 | describes a design | `docs/` | this folder |
@@ -47,14 +47,14 @@ ANDROMEDA/
 
 ### Against the structure proposed in the founding documents
 
-The specification (docs/origin/, section 10) proposed `experiments/`, `results/` and `adapters/` as top-level folders. They are folded into what the framework already has: preregistration is the iteration record, a frozen configuration is an analysis manifest, results are written by scripts under `analysis/results/`, and an adapter to another repository lives beside the code that uses it, in `src/andromeda/adapters/`, once there is such code.
+The specification (docs/origin/, section 10) proposed `experiments/`, `results/` and `adapters/` as top-level folders. They are folded into what the framework already has: preregistration is the iteration record, a frozen configuration is an analysis manifest, results are written by scripts under `analysis/results/`, and an adapter to another repository lives beside the code that uses it, in `src/gerg/adapters/`, once there is such code.
 
 ## 2. The layers of the software
 
 ```text
   experiments, iterations          python: analysis/<question-id>/*.py, one command per number
         |
-  pipeline                          python: src/andromeda/
+  pipeline                          python: src/gerg/
         |   spectral      line profiles, calibration, Doppler and frames
         |   observer      the forward operator H: projection, light cone, PSF/LSF, masks, noise, selection
         |   tomography    PPV -> ensemble of PPP; the models M1, M2

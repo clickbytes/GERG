@@ -1,15 +1,15 @@
 # The author's other repositories
 
-**Status: current (D-0003).** What ANDROMEDA expects of each of the author's repositories, what it offers each, and when each may become a submodule. Identifiers of their records are written qualified, `MATTER:C-0028`; an unqualified identifier here is a record of ANDROMEDA.
+**Status: current (D-0003).** What GERG expects of each of the author's repositories, what it offers each, and when each may become a submodule. Identifiers of their records are written qualified, `MATTER:C-0028`; an unqualified identifier here is a record of GERG.
 
 ## 1. Policy (D-0003, in short)
 
 1. Each repository is developed independently, by its own rules.
-2. ANDROMEDA first offers **test cases**: a fixture, an independent oracle, a tolerance fixed before the run, a negative control; as an issue, which the repository may take or not. The same case lives here under `tests/upstream/<repository>/`.
+2. GERG first offers **test cases**: a fixture, an independent oracle, a tolerance fixed before the run, a negative control; as an issue, which the repository may take or not. The same case lives here under `tests/upstream/<repository>/`.
 3. A repository becomes a **submodule** under `modules/<name>` in the commit that first imports its code, with an integration test, pinned to a commit. The pin moves only after the tests pass.
 4. A claim of another repository is never restated here as a fact of this programme.
 
-The flow of work, when a gap is found: ANDROMEDA experiment, gap identified, issue upstream, branch and test there, merge by that repository's rules, integration test here, pin moved, release with the evidence.
+The flow of work, when a gap is found: GERG experiment, gap identified, issue upstream, branch and test there, merge by that repository's rules, integration test here, pin moved, release with the evidence.
 
 ## 2. Audit of 2026-12-06
 
@@ -32,13 +32,13 @@ Read with `gh` and clones on 2026-12-06 (journal/2026-12-06.md). Nothing was bui
 
 **Licences.** Every repository above except lifeform-wannabies carries `LICENSES/MIT.txt` (code) and `LICENSES/CC-BY-4.0.txt` (text). GitHub reports "no licence" because it does not read a `LICENSES/` folder; a `license` field in `pyproject.toml` (as time-matters has) or a top-level `LICENSE` would make it visible.
 
-**Names that do not resolve** on 2026-12-06: clickbytes/ANDROMEDA, clickbytes/PARSEC, clickbytes/GENESIS. GENESIS is most likely the predecessor of BABE: BABE:T-0002 imports "the historical GENESIS source" of versions 1.0 to 1.7 (to confirm, T-0009). clickbytes/GERG exists, is empty and has no description (T-0002).
+**Names that do not resolve** on 2026-12-06: clickbytes/GERG, clickbytes/PARSEC, clickbytes/GENESIS. GENESIS is most likely the predecessor of BABE: BABE:T-0002 imports "the historical GENESIS source" of versions 1.0 to 1.7 (to confirm, T-0009). clickbytes/GERG exists, is empty and has no description (T-0002).
 
 **Outside GitHub.** `D:/Git/local-bubble-ledger`, not a git repository, holds a supernova ledger for Sco-Cen and the Local Bubble (T-0010).
 
 ## 3. Role, test cases, and when
 
-| Repository | What ANDROMEDA offers it | What ANDROMEDA may take from it | Submodule expected |
+| Repository | What GERG offers it | What GERG may take from it | Submodule expected |
 | --- | --- | --- | --- |
 | **MATTER** | the reduction PPP to PPV as a lossy reduction with a witness; Doppler-shifted H-alpha (its line 2-3, MATTER:C-0044) with frames that must not be added without a transformation; a record of a SOL-R feature vector with unknown, absent, inapplicable and contradictory values | the semantics of the status of a value (DATA.md), as a contract cited at a commit | when a stage imports its code; possibly never for runtime |
 | **BABE** | Sedov-Taylor blast (its open question BABE:Q-0003 needs a shock that carries momentum); a rotating disc in a fixed potential with an analytic rotation curve; a snapshot contract checked against PPV moments; a shared null model for the correlation dimension (BABE:C-0005, BABE:Q-0006), which MCI needs too | an independent generator of evolved scenes for the Synthetic Observer; later the evolution step of M7 | A05 to A08, importing `engine/` only, never its cosmological claims |
@@ -56,4 +56,4 @@ The first two cases are drafted by T-0006; whether they are opened as issues is 
 
 ## 4. One process, one NOVA
 
-MATTER pins NOVA as `vendor/NOVA` at 5e6eeb9; NOVA-X carries another snapshot (bed7ee6). If both ever enter ANDROMEDA, they must not be loaded into one process, and NOVA is never added a third time.
+MATTER pins NOVA as `vendor/NOVA` at 5e6eeb9; NOVA-X carries another snapshot (bed7ee6). If both ever enter GERG, they must not be loaded into one process, and NOVA is never added a third time.

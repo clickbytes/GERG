@@ -10,15 +10,15 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- |
 | Claims | 43: 5 assumed, 5 reported, 31 computed, 2 derived |
 | Questions | 0 open or proposed, of 10 |
-| Decisions | 12 in force, 0 superseded |
+| Decisions | 12 in force, 1 superseded |
 | Iterations | 9: 9 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
-| Open tasks | 19, of which 9 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 20 neutral |
+| Open tasks | 18, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 21 neutral |
 
 ## What has been overturned
 
-Nothing yet.
+- [D-0002](../decisions/D-0002.md) · superseded by D-0013 · The programme's scope, target and first template are fixed; their numbers stay parameters
 
 ## What stands
 
@@ -79,7 +79,6 @@ None.
 ## What waits for a decision or for someone outside
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
-- [T-0002](../tasks/T-0002.md) · decide · needs author · Confirm where the ANDROMEDA repository lives: clickbytes/ANDROMEDA, GERG, or local only
 - [T-0003](../tasks/T-0003.md) · decide · needs author · Choose the ABI of hand-written assembly: System V through WSL2, or Win64
 - [T-0004](../tasks/T-0004.md) · decide · needs author · Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE
 - [T-0007](../tasks/T-0007.md) · decide · needs author · Decide whether the drafted test cases are opened as issues in MATTER and BABE

@@ -30,7 +30,7 @@ Read on 2026-12-06 (journal/2026-12-06.md). Figures marked *spec* are from vendo
 
 ```text
 native/
-  include/andromeda/ak.h        the C ABI: context, arguments, kernel descriptor, errors
+  include/gerg/ak.h        the C ABI: context, arguments, kernel descriptor, errors
   runtime/
     pool.c                      thread pool; chunks taken from one atomic counter
     arena.c                     aligned (64 B) allocation, structure of arrays, no allocation in hot loops
@@ -93,7 +93,7 @@ A backend that misses the gate is kept as a recorded negative result (a claim wi
 
 ## 8. Order of work
 
-1. **A00 to A04: no native code.** The kernel contract (forward, adjoint, dot-product test, tolerance) is defined in Python first, in `src/andromeda/`, so that the same tests later check the native backends.
+1. **A00 to A04: no native code.** The kernel contract (forward, adjoint, dot-product test, tolerance) is defined in Python first, in `src/gerg/`, so that the same tests later check the native backends.
 2. **T-0008: the roofline of the machine.** STREAM triad on performance cores, efficiency cores and all threads; peak FMA in FP32 and FP64 per kind of core; GPU bandwidth and throughput; PCIe in both directions, pageable and pinned. A peak-FMA microbenchmark is the first assembly that has a purpose: it measures the ceiling every later claim of speed is compared with.
 3. **From A05: profile, then `ref.c`, `avx2.c` and `cuda.cu`** for the kernels that the profile shows to dominate.
 4. **Then assembly**, kernel by kernel, through the gate; the Voigt profile first.
@@ -111,4 +111,4 @@ A backend that misses the gate is kept as a recorded negative result (a claim wi
 
 ## 10. Shared with other repositories
 
-The framework starts inside ANDROMEDA. It becomes a repository of its own only when a second user appears: BABE's GPU backend (BABE:T-0005) or NOVA-X's frozen benchmark suite (stage X10 of its roadmap). ANDROMEDA's kernels may be offered to NOVA-X as benchmark rows with their strong baselines (docs/UPSTREAM.md).
+The framework starts inside GERG. It becomes a repository of its own only when a second user appears: BABE's GPU backend (BABE:T-0005) or NOVA-X's frozen benchmark suite (stage X10 of its roadmap). GERG's kernels may be offered to NOVA-X as benchmark rows with their strong baselines (docs/UPSTREAM.md).

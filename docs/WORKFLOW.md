@@ -5,8 +5,8 @@
 ## 1. Setting up a machine
 
 ```sh
-git clone https://github.com/clickbytes/ANDROMEDA.git      # address pending (T-0002)
-cd ANDROMEDA
+git clone https://github.com/clickbytes/GERG.git      # address pending (T-0002)
+cd GERG
 git config --global --add safe.directory "$(pwd)"           # on a disk that does not record ownership (D: here)
 python init.py                                              # installs the commit gate and validates
 python build.py --test                                      # every suite, before trusting the clone

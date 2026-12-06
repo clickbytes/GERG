@@ -1,4 +1,4 @@
-# ANDROMEDA: the aim of the programme
+# GERG: the aim of the programme
 
 **Version:** 0.9.0
 
@@ -8,7 +8,7 @@ The file keeps the name HYPOTHESIS.md because the tools of the framework read it
 
 ## Statement
 
-ANDROMEDA asks how much of the spatial, chemical, dynamical and temporal state of matter in another galaxy can be recovered from the light that reaches us, and by which methods. It proposes no answer in advance. The first galaxy is M31; the first yardstick is the neighbourhood of the Sun of radius 500 light-years (SOL-500), with the radius as a parameter.
+GERG (Galactic Environment Reconstruction Gauge) asks how much of the spatial, chemical, dynamical and temporal state of matter in another galaxy can be recovered from the light that reaches us, and by which methods. It proposes no answer in advance. The first galaxy is M31; the first yardstick is the neighbourhood of the Sun of radius 500 light-years (SOL-500), with the radius as a parameter.
 
 The programme follows five lines of inquiry. Each is a question, not a prediction; each may be taken up, narrowed or dropped without changing the aim.
 

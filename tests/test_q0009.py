@@ -13,7 +13,7 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
-from andromeda.tomography import environment as E  # noqa: E402
+from gerg.tomography import environment as E  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("q0009_run", os.path.join(ROOT, "analysis", "q0009", "run.py"))
 run = importlib.util.module_from_spec(_spec)

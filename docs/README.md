@@ -1,6 +1,6 @@
 # Documents
 
-The design of ANDROMEDA, by subject. Start with [WORKFLOW.md](WORKFLOW.md) to work here, and with [HYPOTHESIS.md](../HYPOTHESIS.md) for the aim. These documents describe *how* the programme intends to work; what it *knows* is in the records (`claims/`, `questions/`, `decisions/`, `tasks/`, `sources/`, `iterations/`), and what was done day by day is in [`journal/`](../journal/README.md). A design document never states a result: where it needs a number, it names the record or the script that holds it.
+The design of GERG, by subject. Start with [WORKFLOW.md](WORKFLOW.md) to work here, and with [HYPOTHESIS.md](../HYPOTHESIS.md) for the aim. These documents describe *how* the programme intends to work; what it *knows* is in the records (`claims/`, `questions/`, `decisions/`, `tasks/`, `sources/`, `iterations/`), and what was done day by day is in [`journal/`](../journal/README.md). A design document never states a result: where it needs a number, it names the record or the script that holds it.
 
 | Document | What it holds | Status |
 | --- | --- | --- |

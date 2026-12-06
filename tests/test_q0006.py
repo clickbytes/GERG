@@ -43,7 +43,7 @@ class Invariance(unittest.TestCase):
         # cells: the image is identical. The proof (proofs/C-0024.md) is the evidence; this checks the code against it.
         import sys
         sys.path.insert(0, os.path.join(ROOT, "src"))
-        from andromeda.observer.los import LineOfSight
+        from gerg.observer.los import LineOfSight
         h = LineOfSight(np.arange(-60, 61, 2.0), 10.0, 8)
         rng = np.random.default_rng(12)
         e = rng.uniform(0.5, 2.0, 2)

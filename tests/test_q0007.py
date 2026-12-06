@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.join(ROOT, "simulations", "toy_disc"))
 
 import numpy as np  # noqa: E402
 
-from andromeda.tomography import disc  # noqa: E402
+from gerg.tomography import disc  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("toy_disc_scenes", os.path.join(ROOT, "simulations", "toy_disc", "disc_scenes.py"))
 scenes = importlib.util.module_from_spec(_spec)

@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.join(ROOT, "simulations", "toy_disc"))
 import numpy as np  # noqa: E402
 
 import disc_scenes as scenes  # noqa: E402
-from andromeda.tomography import disc  # noqa: E402
+from gerg.tomography import disc  # noqa: E402
 
 RESULT = os.path.join(ROOT, "analysis", "results", "q0007.csv")
 SCAN = os.path.join(ROOT, "analysis", "results", "q0007_thickness.csv")

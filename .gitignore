@@ -9,7 +9,7 @@ external/
 build/*.html
 build/*.pdf
 build/hello.md
-# ANDROMEDA: native builds and large data never enter git (docs/DATA.md, docs/NATIVE.md)
+# GERG: native builds and large data never enter git (docs/DATA.md, docs/NATIVE.md)
 native/build*/
 *.o
 *.obj
