@@ -7,7 +7,7 @@ packages = ["src/andromeda"]
 
 [project]
 name = "andromeda"
-version = "0.2.0"
+version = "0.3.0"
 description = "ANDROMEDA: how much of the state of matter in another galaxy can be recovered from its light. A research compendium of records and the code that checks them."
 license = "MIT"
 license-files = ["LICENSES/MIT.txt"]

@@ -19,7 +19,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.2.0**, released 2026-12-06.
+**Version 0.3.0**, in progress, draft: this is not a release. The last released version is 0.2.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -27,9 +27,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0003](questions/Q-0003.md) Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme?
   - Decision: 1.
   - Direction of its changes: neutral
-- Recommended next: [Q-0007](questions/Q-0007.md) How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?
+- Under way: [I-0003](iterations/I-0003.md) How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? · running · on the branch `version/0.3`
+- Recommended next: [Q-0008](questions/Q-0008.md) Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?
   - Needs: data
-  - To be worked on the branch `version/0.3`
+  - To be worked on the branch `version/0.4`
 
 ## What has been overturned
 

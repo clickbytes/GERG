@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 10: 2 assumed, 2 reported, 6 computed |
 | Questions | 6 open or proposed, of 9 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 2: 2 closed |
+| Iterations | 3: 1 running, 2 closed |
 | Sources | 20: 5 abstract, 15 not read |
 | Open tasks | 15, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 13 neutral |
@@ -46,7 +46,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0003](../iterations/I-0003.md) · running · How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? · on Q-0007
 
 ## What waits for a decision or for someone outside
 
