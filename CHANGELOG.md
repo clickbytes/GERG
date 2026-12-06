@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.3.0 (2026-12-06)
+
+- [neutral] In a toy inclined disc, rotation and a prior on thickness narrow the height of a compact cloud to 0.37 of the prior at 77 degrees, 0.78 at 45 and not at all at 10 degrees; the posterior is calibrated over all azimuths (I-0003, C-0011 to C-0016). Two points of the prediction were overturned: coverage cannot be demanded inside sectors of a latent azimuth (D-0008), and the narrowing does not vanish near the axes when thickness times tan i approaches the radius. Toy only; no comparison with 3D-Barolo or FAT.
 ## 0.2.0 (2026-12-06)
 
 - [neutral] Existing methods for depth from velocity data were searched (five queries, a shallow tool) and read at abstract level at best: two 3D tilted-ring fitters, Monte Carlo kinematic distances, a published use of the reddened fraction of stars to measure the thickness of M31's disc, and kinetic tomography for the Milky Way (docs/METHODS.md). The prediction that extinction of resolved stars would be unclaimed was overturned in part: PHAT XX already uses it, to measure thickness (I-0002, C-0009, C-0010, D-0007). Nothing is marked `known` or `new` yet; the searches are to be repeated deeper (T-0016).

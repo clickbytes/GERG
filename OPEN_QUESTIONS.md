@@ -26,12 +26,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the ratio is not small, a test of M6 against M5 on synthetic data with an evolving truth.
 
-## Q-0007 · How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0007.md)
-
-**What would close it.** Synthetic cubes of an inclined, rotating disc of known thickness, made by a generator independent of the solver; M1 (own tilted-ring fit) and M2 (depth posterior per voxel) run on them, with 3D-Barolo (S-0002, T-0014) as the independent baseline for the rotation curve. Measured: the width of the depth posterior against the thickness, as a function of inclination and position in the disc; coverage of its intervals. Negative controls: a face-on disc, where kinematics carry no depth; a wrong prior on inclination, which must show up as a misfit or a shifted posterior.
-
 ## Q-0008 · Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0008.md)
@@ -51,3 +45,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
 - [Q-0002](questions/Q-0002.md) · Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · answered by I-0001, C-0005, C-0006, C-0007, C-0008
 - [Q-0003](questions/Q-0003.md) · Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? · answered by I-0002, D-0007
+- [Q-0007](questions/Q-0007.md) · How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? · answered by I-0003, D-0008

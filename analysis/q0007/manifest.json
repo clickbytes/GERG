@@ -4,30 +4,83 @@
   "frozen": "2026-12-06, before any code of the experiment",
   "scene": "one compact gas cloud in a flat-rotation disc, at galactocentric radius R, azimuth phi from the major axis and height z above the plane; the cloud's sky position and line-of-sight velocity are observed",
   "rotation_speed_kms": 250,
-  "inclinations_deg": [10, 45, 77],
-  "azimuth_sectors_deg_from_major_axis": [[0, 10], [10, 30], [30, 60], [60, 80], [80, 90]],
-  "radius_kpc_range": [6, 12],
+  "inclinations_deg": [
+    10,
+    45,
+    77
+  ],
+  "azimuth_sectors_deg_from_major_axis": [
+    [
+      0,
+      10
+    ],
+    [
+      10,
+      30
+    ],
+    [
+      30,
+      60
+    ],
+    [
+      60,
+      80
+    ],
+    [
+      80,
+      90
+    ]
+  ],
+  "radius_kpc_range": [
+    6,
+    12
+  ],
   "scale_height_true_kpc": 0.77,
   "scale_height_true_note": "the stellar scale height of C-0009, used for the gas as an assumption; the gas of a real disc is probably thinner",
   "scale_height_prior_kpc": 0.77,
   "scale_height_wrong_prior_kpc": 0.2,
   "cloud_random_velocity_sigma_kms": 8,
   "line_sigma_kms": 8,
-  "channels_kms": {"min": -400, "max": 400, "step": 2},
+  "channels_kms": {
+    "min": -400,
+    "max": 400,
+    "step": 2
+  },
   "peak_snr": 20,
   "amplitude_true": 1.0,
   "clouds_per_condition": 200,
   "seed_base": 7000,
-  "z_grid": {"half_range_in_prior_sigmas": 4, "points": 801},
-  "part_B_uncertainty": {"rotation_speed_sigma_kms": 5, "inclination_sigma_deg": 2, "grid": 5},
+  "z_grid": {
+    "half_range_in_prior_sigmas": 4,
+    "points": 801
+  },
+  "part_B_uncertainty": {
+    "rotation_speed_sigma_kms": 5,
+    "inclination_sigma_deg": 2,
+    "grid": 5
+  },
   "thresholds": {
     "ratio_informative_max": 0.3,
     "ratio_uninformative_min": 0.8,
-    "coverage90_band": [0.85, 0.95],
+    "coverage90_band": [
+      0.85,
+      0.95
+    ],
     "wrong_prior_coverage90_max": 0.8,
     "part_B_ratio_inflation_max": 1.5,
     "identifiable_kl_min_nats": 0.5
   },
   "ratio_definition": "standard deviation of the posterior of z divided by the standard deviation of the prior of z on the same grid",
-  "adjoint_note": "the observation operator is nonlinear in z; its derivative with respect to z is checked against finite differences instead"
+  "adjoint_note": "the observation operator is nonlinear in z; its derivative with respect to z is checked against finite differences instead",
+  "after_first_run": {
+    "decision": "D-0008",
+    "added_after": "the first run, whose table is analysis/results/q0007_first_run.csv",
+    "plane_prior": "density proportional to 1/R for R in radius_kpc_range, zero outside",
+    "calibration_sample": {
+      "sector": "all",
+      "clouds_per_inclination": 1000,
+      "azimuth": "uniform over the circle"
+    },
+    "extra_negative_control": "the sky coordinate y exchanged between clouds of the same condition, A model with the plane prior"
+  }
 }
