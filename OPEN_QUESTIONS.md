@@ -26,12 +26,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** For each observable used by M0 to M5, its characteristic time of change from standard stellar and interstellar physics, set against the spread of emission epochs over the region it is used in. Then, for those where the ratio is not small, a test of M6 against M5 on synthetic data with an evolving truth.
 
-## Q-0008 · Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0008.md)
-
-**What would close it.** Synthetic discs with dust layers at known depths and stars drawn through them, observed through a model of a PHAT-like instrument (depth limit, crowding, photometric errors); M2, M3 and M4 run on the same data as an ablation, with masks for missing bands. Measured: the error and coverage of the recovered depth of the dust layer, and of the gas tied to it, against M2. Negative control: a region without dust, where M3 and M4 must give what M2 gives.
-
 ## Q-0009 · What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0009.md)
@@ -46,3 +40,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0002](questions/Q-0002.md) · Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · answered by I-0001, C-0005, C-0006, C-0007, C-0008
 - [Q-0003](questions/Q-0003.md) · Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? · answered by I-0002, D-0007
 - [Q-0007](questions/Q-0007.md) · How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc? · answered by I-0003, D-0008
+- [Q-0008](questions/Q-0008.md) · Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? · answered by I-0004

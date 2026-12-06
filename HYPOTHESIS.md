@@ -54,7 +54,7 @@ In the order of [docs/PLAN.md](docs/PLAN.md), one iteration each:
 1. Q-0002: answered at toy scale by I-0001 (C-0005 to C-0008): PPV alone carries no depth, and a line ratio adds it relative to a known dust screen, asymmetrically. It is not yet answered for a disc: Q-0007 and Q-0008.
 2. Q-0003: what existing methods already do, before any novelty is claimed.
 3. Q-0007: answered at toy scale by I-0003 (C-0011 to C-0016): the height of a compact cloud narrows to 0.37 of its prior at 77 degrees, 0.78 at 45, not at 10; it depends on thickness times tan i against radius. Not yet for smooth gas, and not against 3D-Barolo or FAT.
-4. Q-0008: whether the extinction of resolved stars locates dust and gas in depth.
+4. Q-0008: answered at toy scale by I-0004 (C-0017 to C-0023): stars locate the dust at any inclination, beating rotation at 77 degrees from 100 stars; the stellar scale height sets a floor; dust tied to gas is an assumption (C-0023).
 5. Q-0006: whether light-cone synchronisation matters for any observable used.
 6. Q-0004: which M31 data cover which regions.
 7. Q-0005: SOL-R as a feature vector from Milky Way data.
