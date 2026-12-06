@@ -1,0 +1,7 @@
+quantity,value,unit,what
+sol_radius_pc,153.301,pc,SOL-500 radius 500 ly in parsecs
+sol_volume_ly3,5.23599e+08,ly^3,volume of the SOL-500 sphere
+sol_angular_diameter_arcsec,81.2066,arcsec,"SOL-500 diameter seen at the working M31 distance, before deprojection (C-0003)"
+emission_epoch_spread_yr,127119,yr,near minus far end of the minor axis of a 20 kpc disc at 77 degrees (C-0004)
+sol_light_crossing_yr,1000,yr,largest light-path difference inside SOL-500
+disc_cells,13367.9,cells,square cells of side 1000 ly covering a face-on disc of radius 20 kpc

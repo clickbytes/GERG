@@ -1,0 +1,20 @@
+# Changelog
+
+What changed in what a reader is given, by version. Every entry says which way it cut for the hypothesis: `[for]`, `[against]` or `[neutral]`. A reader is told to weigh the authors' judgement by that ratio, and `python research.py stat` counts it. An entry says what was overturned, not only what was added.
+
+Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. Whether the formulation in HYPOTHESIS.md changed is not in the number: a decision record says so, and [VERSIONS.md](VERSIONS.md) shows it. `1.0.0` is reserved for the first formulation with explicit assumptions, its core claims derived, and at least one falsifiable prediction that was not put in by hand. Tooling and rules take no number. A version is in progress until this file has a section for it.
+
+## Unreleased
+
+
+- [neutral] ANDROMEDA starts from research-boilerplate at 46b32b1. Its scope, first target (M31) and first template (SOL-500) are fixed by the author, their numbers kept as parameters (D-0002); the founding documents are kept verbatim in docs/origin/.
+- [neutral] The founding plan of eight submodules from the start is overturned: an audit found every candidate repository between 0 and 7 days old and none an importable package, so repositories receive test cases first and become submodules only with the first import of their code (D-0003).
+- [neutral] MATTER's role is narrowed from "core of the data model" to the semantics of the status of a value: its runtime core holds 32 entities (docs/UPSTREAM.md).
+- [neutral] A dated journal is kept beside the records, with a check that every thread a session leaves open is a task or a question (D-0004); identifiers of other repositories are written qualified, `MATTER:C-0028`, and the check of identifiers passes them by.
+- [neutral] The programme is stated as an aim to measure, not as a hypothesis (D-0005, answering Q-0001): the five sub-hypotheses of the founding documents become lines of inquiry without falsifiers, and falsifiers are written per iteration. Two assumptions (C-0001, C-0002) and two computations of the working geometry (C-0003, C-0004) are recorded.
+- [neutral] Exploration is allowed without preregistration; it makes questions, never claims, and what it finds is confirmed on data it was not found in (D-0006).
+- [neutral] Fourteen sources are recorded for the layers of M31, its distance and geometry, the Local Bubble and the recovery of 3D structure from PPV data (S-0005 to S-0018), all at `not read`; PHAST, GALEX and spectroscopy are not yet found (T-0013).
+- [neutral] A self-review before the first commit corrected three errors and three overclaims, among them estimates labelled as specifications in docs/NATIVE.md and an acceptance by the author stated more strongly than the author's words in D-0003 (reviews/2026-12-06-self-review.md).
+- [neutral] The work is ordered in eight iterations with their steps (docs/PLAN.md); three questions fill the gaps between the toy limit and the central test (Q-0007, Q-0008, Q-0009), and the first iteration is planned with its prediction written before any code (I-0001).
+- [neutral] The reference workstation has 10 cores and 16 threads, not 16 cores as the founding document says, and no AVX-512 (docs/NATIVE.md).
+- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.

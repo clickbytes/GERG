@@ -1,0 +1,61 @@
+# ANDROMEDA: the aim of the programme
+
+**Version:** 0.1.0
+
+**Status:** a research programme stated as an aim, not as a hypothesis (D-0005). Unpublished and not peer reviewed.
+
+The file keeps the name HYPOTHESIS.md because the tools of the framework read it. It holds the current formulation and nothing else: no number that a record holds, no history. A change to the statement below is a decision with `formulation: changed`.
+
+## Statement
+
+ANDROMEDA asks how much of the spatial, chemical, dynamical and temporal state of matter in another galaxy can be recovered from the light that reaches us, and by which methods. It proposes no answer in advance. The first galaxy is M31; the first yardstick is the neighbourhood of the Sun of radius 500 light-years (SOL-500), with the radius as a parameter.
+
+The programme follows five lines of inquiry. Each is a question, not a prediction; each may be taken up, narrowed or dropped without changing the aim.
+
+- **H1.** Does combining kinematics, photometry, spectra and extinction recover more than the Doppler shift alone, and for which observables?
+- **H2.** Can the statistical similarity of an M31 region to SOL-R be recovered through the selection function of real instruments, without resolving every star?
+- **H3.** Does reconstructing on the observed light cone, then propagating to a common epoch, change anything that matters, and for which kinds of object?
+- **H4.** Can choosing among models adaptively lower the cost of computation at the same error?
+- **H5.** What, if anything, do the features of an environment say about conditions for chemical organisation? Never read as evidence of life.
+
+## When the aim is met
+
+For the features and regions chosen, each carries either a reconstruction with a calibrated uncertainty or a stated limit beyond which these data cannot decide it. A negative answer meets the aim as fully as a positive one: "not recoverable from these data" is a result.
+
+## Where the rigour is
+
+Nothing is refuted at this level, because an aim to measure has no falsifier. The rigour sits one level down and is not loosened (D-0005):
+
+- every iteration fixes, before its result, the prediction, the threshold, the baseline and the negative control;
+- every claim carries what would end it;
+- an absent value is not zero, synthetic data are labelled, and standard physics is the baseline (C-0001).
+
+A line of inquiry becomes a hypothesis with a falsifier only when an iteration gives a reason to predict its outcome, by a later decision.
+
+## What is assumed
+
+- C-0001: standard physics is the baseline; alternatives enter only as competing models.
+- C-0002: working M31 geometry (distance, inclination, systemic velocity), to be replaced by sourced values (T-0005).
+
+## What is meant by the words
+
+- **PPV / PPP.** Position-position-velocity (what a spectral cube measures) and position-position-position (three spatial coordinates). A PPV datum does not fix a PPP position.
+- **SOL-R.** The neighbourhood of the Sun of radius R, as a template of an environment: populations, gas phases, dust, radiation, kinematics, structure, chemistry. SOL-500 is R = 500 ly. In M31 its counterpart is a projection of unknown depth, not a sphere.
+- **Environment.** A region together with the features of SOL-R measured in it, each with uncertainty and mask. Not a single star, not a planet.
+- **Identifiable.** A feature is identifiable from a dataset when distinct values of it give distinguishable data under the observation operator; otherwise any value reported for it comes from the prior.
+- **Line of inquiry.** A question the programme follows (H1 to H5). The founding documents called them hypotheses; here they carry no prediction until a decision gives them one.
+- **MCI, SSI, ESI.** Working names of three families of measures (complexity, similarity to SOL-R, stability of conditions), defined in docs/SOL-R.md. They are proposals, not physical quantities, and are reported apart.
+- **Emission epoch / observation epoch / common epoch / age.** The time light left a region, the time it was recorded, a chosen time to which regions are propagated in a stated frame, and the age of a population. Never mixed.
+
+## What remains
+
+In the order of [docs/PLAN.md](docs/PLAN.md), one iteration each:
+
+1. Q-0002: the limit of PPV data on depth, at toy scale. First, because every later reconstruction in 3D rests on it and it needs no external data. Planned as I-0001, its prediction written.
+2. Q-0003: what existing methods already do, before any novelty is claimed.
+3. Q-0007: how far rotation and the thickness of the disc narrow depth in an inclined disc.
+4. Q-0008: whether the extinction of resolved stars locates dust and gas in depth.
+5. Q-0006: whether light-cone synchronisation matters for any observable used.
+6. Q-0004: which M31 data cover which regions.
+7. Q-0005: SOL-R as a feature vector from Milky Way data.
+8. Q-0009: what a Synthetic Observer recovers, feature by feature, of SOL-500 placed at the distance of M31.
