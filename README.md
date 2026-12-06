@@ -19,7 +19,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.8.0**, released 2026-12-07.
+**Version 0.9.0**, in progress, draft: this is not a release. The last released version is 0.8.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -27,9 +27,8 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0009](questions/Q-0009.md) What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?
   - Decision: 1.
   - Direction of its changes: neutral
-- Recommended next: [Q-0010](questions/Q-0010.md) What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on?
-  - Needs: author
-  - To be worked on the branch `version/0.9`
+- Under way: [I-0009](iterations/I-0009.md) What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? · running · on the branch `version/0.9`
+- No question is open to be taken next.
 
 ## What has been overturned
 

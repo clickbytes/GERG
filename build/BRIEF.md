@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.8.0** · a research programme, not peer reviewed
+**Version 0.9.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 42: 5 assumed, 5 reported, 30 computed, 2 derived |
 | Questions | 1 open or proposed, of 10 |
 | Decisions | 11 in force, 0 superseded |
-| Iterations | 8: 8 closed |
+| Iterations | 9: 1 running, 8 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
 | Open tasks | 18, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 19 neutral |
@@ -73,7 +73,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0009](../iterations/I-0009.md) · running · What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? · on Q-0010
 
 ## What waits for a decision or for someone outside
 
