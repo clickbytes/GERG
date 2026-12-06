@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 8: 2 assumed, 6 computed |
 | Questions | 7 open or proposed, of 9 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 1: 1 closed |
+| Iterations | 2: 1 running, 1 closed |
 | Sources | 18: 18 not read |
 | Open tasks | 13, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 12 neutral |
@@ -45,7 +45,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0002](../iterations/I-0002.md) · running · Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? · on Q-0003
 
 ## What waits for a decision or for someone outside
 

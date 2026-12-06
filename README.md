@@ -19,7 +19,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, released 2026-12-06.
+**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -27,9 +27,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0002](questions/Q-0002.md) Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0002](iterations/I-0002.md) Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? · running · on the branch `version/0.2`
 - Recommended next: [Q-0007](questions/Q-0007.md) How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?
   - Needs: data
-  - To be worked on the branch `version/0.2`
+  - To be worked on the branch `version/0.3`
 
 ## What has been overturned
 
