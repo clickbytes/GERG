@@ -24,7 +24,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What is happening now
 
 - No iteration has been closed yet.
-- Under way: [I-0001](iterations/I-0001.md) Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · planned · on the branch `version/0.1`
+- Under way: [I-0001](iterations/I-0001.md) Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · running · on the branch `version/0.1`
 - Recommended next: [Q-0003](questions/Q-0003.md) Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme?
   - Needs: data
   - To be worked on the branch `version/0.2`

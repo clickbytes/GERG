@@ -1,0 +1,39 @@
+{
+  "question": "Q-0002",
+  "iteration": "I-0001",
+  "frozen": "2026-12-06, before any code of the experiment",
+  "depth_cells": 8,
+  "screen_cell": 4,
+  "velocity_channels_kms": {"min": -60, "max": 60, "step": 2},
+  "line_sigma_kms": 10,
+  "line_velocity_kms": 0,
+  "tau_halpha": 1.0,
+  "tau_hbeta_over_tau_halpha": 1.4,
+  "intrinsic_halpha_over_hbeta": 2.86,
+  "emissivity_true": 1.0,
+  "emissivity_prior_log10_range": [-0.5, 0.5],
+  "emissivity_grid_points": 400,
+  "noise_sigma_per_channel": 0.05,
+  "noise_note": "peak signal to noise 20 in Halpha for unattenuated gas of emissivity 1; same sigma in Hbeta",
+  "seeds": {"first": 0, "last": 199},
+  "scenes": {
+    "A": {"gas_cell": 2, "screen": false},
+    "B": {"gas_cell": 6, "screen": false},
+    "C-front": {"gas_cell": 2, "screen": true},
+    "C-back": {"gas_cell": 6, "screen": true}
+  },
+  "thresholds": {
+    "kl_posterior_prior_nats_max": 0.01,
+    "bayes_factor_A_vs_B_band": [0.9090909, 1.1],
+    "halpha_only_bayes_factor_band": [0.3333333, 3.0],
+    "halpha_only_fraction_in_band_min": 0.95,
+    "ratio_bayes_factor_min": 100,
+    "ratio_fraction_min": 0.95,
+    "adjoint_relative_tolerance": 1e-12,
+    "adjoint_pairs": 100,
+    "adjoint_seed": 0,
+    "negative_control_posterior_change_max": 1e-9
+  },
+  "bayes_factor_definition": "posterior odds of 'gas in front of the screen' (cells 1-3) against 'behind' (cells 5-8) divided by the prior odds; for A and B without a screen: posterior odds of cells 1-4 against 5-8 divided by prior odds",
+  "scan_if_outcome_3": {"tau_halpha": [0.25, 0.5, 1, 2], "peak_snr": [5, 10, 20, 50]}
+}

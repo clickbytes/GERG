@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 4: 2 assumed, 2 computed |
 | Questions | 8 open or proposed, of 9 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 1: 1 planned |
+| Iterations | 1: 1 running |
 | Sources | 18: 18 not read |
 | Open tasks | 13, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 11 neutral |
@@ -42,7 +42,7 @@ Nothing yet.
 
 ## Iterations under way
 
-- [I-0001](../iterations/I-0001.md) · planned · Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · on Q-0002
+- [I-0001](../iterations/I-0001.md) · running · Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · on Q-0002
 
 ## What waits for a decision or for someone outside
 
