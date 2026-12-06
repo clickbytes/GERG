@@ -9,9 +9,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 8: 2 assumed, 6 computed |
-| Questions | 8 open or proposed, of 9 |
+| Questions | 7 open or proposed, of 9 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 1: 1 running |
+| Iterations | 1: 1 closed |
 | Sources | 18: 18 not read |
 | Open tasks | 13, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 12 neutral |
@@ -35,7 +35,6 @@ Nothing yet.
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0002](../questions/Q-0002.md) | Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | proposed | data | The first experiment of the founding documents (section 12), at toy scale, with a prediction fixed before it is run: 1. Scene A: emitting gas at depth d1 with radial velocity v. Scene B: the same gas at depth d2 with th… |
 | [Q-0003](../questions/Q-0003.md) | Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | proposed | data | A recorded literature search (queries, databases, date, hits), each relevant work entered as a source with its reading level, and a short table of methods: what each recovers, from which data, under which prior, and wha… |
 | [Q-0004](../questions/Q-0004.md) | Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | proposed | data | For each candidate dataset: the release and its locator, footprint, angular resolution or PSF, spectral resolution or LSF, depth and completeness, units, frame, licence and size; recorded as sources and as rows of data/… |
 | [Q-0005](../questions/Q-0005.md) | How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | proposed | data | A first SOL-R vector for R = 500 ly from named data releases, by a script, with each feature marked measured, inferred, simulated or unknown, and a second vector for the same region degraded to the resolution and select… |
@@ -46,7 +45,7 @@ Nothing yet.
 
 ## Iterations under way
 
-- [I-0001](../iterations/I-0001.md) · running · Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? · on Q-0002
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -61,4 +60,17 @@ Nothing yet.
 
 ## Latest released changes
 
-Nothing released yet.
+**0.1.0 (2026-12-06)**
+
+- [neutral] ANDROMEDA starts from research-boilerplate at 46b32b1. Its scope, first target (M31) and first template (SOL-500) are fixed by the author, their numbers kept as parameters (D-0002); the founding documents are kept verbatim in docs/origin/.
+- [neutral] The founding plan of eight submodules from the start is overturned: an audit found every candidate repository between 0 and 7 days old and none an importable package, so repositories receive test cases first and become submodules only with the first import of their code (D-0003).
+- [neutral] MATTER's role is narrowed from "core of the data model" to the semantics of the status of a value: its runtime core holds 32 entities (docs/UPSTREAM.md).
+- [neutral] A dated journal is kept beside the records, with a check that every thread a session leaves open is a task or a question (D-0004); identifiers of other repositories are written qualified, `MATTER:C-0028`, and the check of identifiers passes them by.
+- [neutral] The programme is stated as an aim to measure, not as a hypothesis (D-0005, answering Q-0001): the five sub-hypotheses of the founding documents become lines of inquiry without falsifiers, and falsifiers are written per iteration. Two assumptions (C-0001, C-0002) and two computations of the working geometry (C-0003, C-0004) are recorded.
+- [neutral] Exploration is allowed without preregistration; it makes questions, never claims, and what it finds is confirmed on data it was not found in (D-0006).
+- [neutral] Fourteen sources are recorded for the layers of M31, its distance and geometry, the Local Bubble and the recovery of 3D structure from PPV data (S-0005 to S-0018), all at `not read`; PHAST, GALEX and spectroscopy are not yet found (T-0013).
+- [neutral] A self-review before the first commit corrected three errors and three overclaims, among them estimates labelled as specifications in docs/NATIVE.md and an acceptance by the author stated more strongly than the author's words in D-0003 (reviews/2026-12-06-self-review.md).
+- [neutral] The work is ordered in eight iterations with their steps (docs/PLAN.md); three questions fill the gaps between the toy limit and the central test (Q-0007, Q-0008, Q-0009), and the first iteration is planned with its prediction written before any code (I-0001).
+- [neutral] At toy scale (one line of sight, eight cells, a known dust screen), PPV alone carries no depth and an H-alpha to H-beta ratio adds it only relative to the dust, and asymmetrically: gas in front of the screen is separated in 99.5 percent of 200 realisations, gas behind it in 25.5 percent at optical depth 1 and signal to noise 20 (I-0001, C-0005 to C-0008). The prediction expected both to separate; it was overturned for gas behind the screen. A toy cannot move a line of inquiry, hence neutral.
+- [neutral] The reference workstation has 10 cores and 16 threads, not 16 cores as the founding document says, and no AVX-512 (docs/NATIVE.md).
+- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.

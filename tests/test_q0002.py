@@ -9,10 +9,15 @@ for sub in ("src", os.path.join("simulations", "toy_los"), os.path.join("analysi
 
 import numpy as np  # noqa: E402
 
-import generate  # noqa: E402
-import run as q0002  # noqa: E402
+import importlib.util  # noqa: E402
+
+import scenes as generate  # noqa: E402
 from andromeda.observer.los import LineOfSight  # noqa: E402
 from andromeda.tomography import depth  # noqa: E402
+
+_spec = importlib.util.spec_from_file_location("q0002_run", os.path.join(ROOT, "analysis", "q0002", "run.py"))
+q0002 = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(q0002)
 
 M = generate.load_manifest()
 
@@ -54,7 +59,7 @@ class Operator(unittest.TestCase):
         self.assertTrue(np.allclose(got, want, atol=1e-9))
 
     def test_the_generator_shares_no_code_with_the_solver(self):
-        with open(os.path.join(ROOT, "simulations", "toy_los", "generate.py"), encoding="utf-8") as f:
+        with open(os.path.join(ROOT, "simulations", "toy_los", "scenes.py"), encoding="utf-8") as f:
             text = f.read()
         self.assertNotIn("import andromeda", text)
         self.assertNotIn("from andromeda", text)

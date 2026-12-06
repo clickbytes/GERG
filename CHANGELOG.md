@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.1.0 (2026-12-06)
+
 
 - [neutral] ANDROMEDA starts from research-boilerplate at 46b32b1. Its scope, first target (M31) and first template (SOL-500) are fixed by the author, their numbers kept as parameters (D-0002); the founding documents are kept verbatim in docs/origin/.
 - [neutral] The founding plan of eight submodules from the start is overturned: an audit found every candidate repository between 0 and 7 days old and none an importable package, so repositories receive test cases first and become submodules only with the first import of their code (D-0003).

@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.join(ROOT, "simulations", "toy_los"))
 
 import numpy as np  # noqa: E402
 
-import generate  # noqa: E402
+import scenes as generate  # noqa: E402
 from andromeda.observer.los import LineOfSight  # noqa: E402
 from andromeda.tomography import depth  # noqa: E402
 
