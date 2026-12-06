@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.5.0** · a research programme, not peer reviewed
+**Version 0.6.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,9 +11,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 27: 4 assumed, 2 reported, 19 computed, 2 derived |
 | Questions | 3 open or proposed, of 9 |
 | Decisions | 10 in force, 0 superseded |
-| Iterations | 5: 5 closed |
-| Sources | 20: 5 abstract, 15 not read |
-| Open tasks | 16, of which 8 wait for a decision or for someone outside |
+| Iterations | 6: 1 running, 5 closed |
+| Sources | 23: 5 abstract, 3 secondary, 15 not read |
+| Open tasks | 17, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 16 neutral |
 
 ## What has been overturned
@@ -60,7 +60,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0006](../iterations/I-0006.md) · running · Which M31 datasets cover the candidate regions, at what resolution, and under what licence? · on Q-0004
 
 ## What waits for a decision or for someone outside
 

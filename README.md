@@ -19,7 +19,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.5.0**, released 2026-12-06.
+**Version 0.6.0**, in progress, draft: this is not a release. The last released version is 0.5.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -27,9 +27,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0006](questions/Q-0006.md) Does light-cone synchronisation change any observable used here by more than its uncertainty?
   - Decision: 1.
   - Direction of its changes: neutral
-- Recommended next: [Q-0004](questions/Q-0004.md) Which M31 datasets cover the candidate regions, at what resolution, and under what licence?
+- Under way: [I-0006](iterations/I-0006.md) Which M31 datasets cover the candidate regions, at what resolution, and under what licence? · running · on the branch `version/0.6`
+- Recommended next: [Q-0005](questions/Q-0005.md) How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?
   - Needs: data
-  - To be worked on the branch `version/0.6`
+  - To be worked on the branch `version/0.7`
 
 ## What has been overturned
 
@@ -71,7 +72,7 @@ Nothing has been refuted yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence?<br>Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?<br>Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0013 Find the publications and releases of the M31 layers not yet recorded: PHAST, GALEX, spectroscopy of HII regions and stars<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005 |
+| data (the project can do these unaided) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence?<br>Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data?<br>Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0013 Find the publications and releases of the M31 layers not yet recorded: PHAST, GALEX, spectroscopy of HII regions and stars<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0018 Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints |
 | author | T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0002 Confirm where the ANDROMEDA repository lives: clickbytes/ANDROMEDA, GERG, or local only<br>T-0003 Choose the ABI of hand-written assembly: System V through WSL2, or Win64<br>T-0004 Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE<br>T-0007 Decide whether the drafted test cases are opened as issues in MATTER and BABE<br>T-0009 Confirm that GENESIS is the predecessor of BABE and not a separate repository<br>T-0010 Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R<br>T-0011 Decide whether the journal check and qualified identifiers are offered to research-boilerplate |
 
 ## Recent versions
