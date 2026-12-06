@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.4.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 16: 2 assumed, 2 reported, 12 computed |
 | Questions | 5 open or proposed, of 9 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 3: 3 closed |
+| Iterations | 4: 1 running, 3 closed |
 | Sources | 20: 5 abstract, 15 not read |
 | Open tasks | 15, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 14 neutral |
@@ -51,7 +51,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0004](../iterations/I-0004.md) · running · Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? · on Q-0008
 
 ## What waits for a decision or for someone outside
 

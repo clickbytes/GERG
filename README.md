@@ -19,7 +19,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.3.0**, released 2026-12-06.
+**Version 0.4.0**, in progress, draft: this is not a release. The last released version is 0.3.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -27,9 +27,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0007](questions/Q-0007.md) How far do a model of the disc's rotation and a prior on its thickness narrow the depth of gas in an inclined disc?
   - Decision: 1.
   - Direction of its changes: neutral
-- Recommended next: [Q-0008](questions/Q-0008.md) Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot?
+- Under way: [I-0004](iterations/I-0004.md) Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? · running · on the branch `version/0.4`
+- Recommended next: [Q-0006](questions/Q-0006.md) Does light-cone synchronisation change any observable used here by more than its uncertainty?
   - Needs: data
-  - To be worked on the branch `version/0.4`
+  - To be worked on the branch `version/0.5`
 
 ## What has been overturned
 
