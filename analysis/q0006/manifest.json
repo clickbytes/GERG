@@ -1,0 +1,25 @@
+{
+  "question": "Q-0006",
+  "iteration": "I-0005",
+  "frozen": "2026-12-06, before any code of the experiment",
+  "speed_of_light_ly_per_yr": 1.0,
+  "inclination_deg": 77,
+  "regions": {
+    "SOL-500 sphere": {"radius_ly": 500},
+    "cell of 1000 ly": {"radius_ly": 500},
+    "M31 disc, radius 20 kpc": {"radius_ly": 65231.0755}
+  },
+  "radius_note": "20 kpc in light-years is 20000 * 3.261563777 = 65231.08; the spread of emission epochs along the line of sight across a sphere or disc of radius R at inclination i is 2 R sin i / c (C-0004)",
+  "characteristic_times_yr": {
+    "old stars (red giant branch colours and magnitudes)": 1e9,
+    "dust column": 1e8,
+    "molecular clouds (CO)": 3e7,
+    "young massive stars (O and B)": 1e7,
+    "HII regions (H-alpha, [O III])": 5e6,
+    "supernova remnants in their visible phase": 5e4,
+    "HI kinematic pattern (orbital time at 10 kpc, 250 km/s)": 2.46e8
+  },
+  "times_note": "orders of magnitude from textbook astrophysics, not read from a source here; each is an assumption (a claim) and the result is stated for a factor of 10 either way",
+  "thresholds": {"negligible_below": 0.01, "needed_above": 0.1},
+  "ratio_definition": "the spread of emission epochs over the region divided by the characteristic time"
+}

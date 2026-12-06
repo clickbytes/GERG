@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 23: 3 assumed, 2 reported, 18 computed |
 | Questions | 4 open or proposed, of 9 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Iterations | 5: 1 running, 4 closed |
 | Sources | 20: 5 abstract, 15 not read |
 | Open tasks | 15, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 15 neutral |
@@ -57,7 +57,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0005](../iterations/I-0005.md) · running · Does light-cone synchronisation change any observable used here by more than its uncertainty? · on Q-0006
 
 ## What waits for a decision or for someone outside
 
