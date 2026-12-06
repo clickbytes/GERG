@@ -1,0 +1,95 @@
+{
+  "question": "Q-0009",
+  "iteration": "I-0008",
+  "frozen": "2026-12-06, before any code of the generator, the solver or the run",
+  "truth_vector": "analysis/results/q0005.csv, rows of the luminosity function (10 bins of 1 mag, M_G -2 to 8), sphere 'reference'; the holdout rows are used once, at the end, by --holdout",
+  "instrument": {
+    "name": "HST resolved stars as PHAT and PHAST (S-0021, C-0032)",
+    "distance_kpc": 779.0,
+    "aperture_arcsec": 81.2066,
+    "m50_outer_disc": 27.7,
+    "m50_crowded": 26.0,
+    "completeness_width_mag_generator": 0.4,
+    "completeness_width_mag_solver": 0.3,
+    "band_assumption": "Gaia G is used as the F475W magnitude (the colour term is ignored; recorded as an assumption)"
+  },
+  "disc_world": {
+    "R_c_kpc": 10.0,
+    "radial_scale_length_kpc": 5.5,
+    "stellar_scale_height_kpc": 0.77,
+    "los_horizontal_angle_deg": 45,
+    "dust_density_mag_per_pc_SOL": "median A_G of the reference sphere (0.0712) divided by the median distance of stars uniformly distributed in a sphere (0.794 R); it is the template assumption that the disc has the dust of the Sun's neighbourhood, scaled by kappa_ratio"
+  },
+  "scenarios": {
+    "inclination_deg": [
+      30,
+      60,
+      77
+    ],
+    "kappa_ratio": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "m50": [
+      27.7,
+      26.0
+    ],
+    "worlds": {
+      "matched": {
+        "h_kpc": 0.77,
+        "dust_height_over_star_height": 1.0,
+        "radial_gradient": false
+      },
+      "mismatched": {
+        "h_kpc": 0.95,
+        "dust_height_over_star_height": 0.5,
+        "radial_gradient": true
+      }
+    },
+    "realisations_per_cell": 30,
+    "seed": 20261206
+  },
+  "solver_priors": {
+    "h_kpc": {
+      "normal": [
+        0.77,
+        0.08
+      ]
+    },
+    "inclination_sigma_deg": 3.0,
+    "kappa_ratio": "log-uniform 0.1 to 10 (variant 'marginalised') or the true value (variant 'known')",
+    "density": "log-uniform over 6 decades about the truth vector"
+  },
+  "rule": {
+    "identifiable": "posterior sd of log10 density at most 0.3 dex, the median over realisations of the matched world",
+    "calibrated": "coverage of the 90 percent interval between 0.80 and 0.98 over the realisations of the matched world",
+    "biased": "absolute median of log10(median posterior over truth) above 0.1 dex in the mismatched world",
+    "bins_bright": [
+      -2,
+      -1,
+      0,
+      1
+    ],
+    "bins_faint": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "bins_edge": [
+      2
+    ]
+  },
+  "not_tested": [
+    "kinematics (no stellar velocities at 81 arcsec in the layers of C-0032: HI is gas, spectroscopy is sparse)",
+    "chemistry",
+    "dust column as a feature of its own",
+    "history, gas, fields, structure (unknown in C-0035)"
+  ],
+  "negative_controls": [
+    "a world with zero stars in every bin: no bin may be reported identifiable with a value above its prior floor",
+    "kappa marginalised: the posterior of the bright bins must not be narrower than with kappa known"
+  ]
+}
