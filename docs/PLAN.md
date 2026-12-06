@@ -18,7 +18,7 @@ Counted by iterations released locally (merge commits on `main`, nothing pushed,
 | 0.6 | released locally | I-0006, C-0028 to C-0032 |
 | 0.7 | released locally | I-0007, C-0033 to C-0035 |
 | 0.8 | released locally | I-0008, D-0011, C-0036 to C-0042 |
-| 0.9 | not started | |
+| 0.9 | released locally | I-0009, D-0012, C-0043 |
 
 ## 1. Overview
 

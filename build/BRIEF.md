@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 42: 5 assumed, 5 reported, 30 computed, 2 derived |
-| Questions | 1 open or proposed, of 10 |
-| Decisions | 11 in force, 0 superseded |
-| Iterations | 9: 1 running, 8 closed |
+| Claims | 43: 5 assumed, 5 reported, 31 computed, 2 derived |
+| Questions | 0 open or proposed, of 10 |
+| Decisions | 12 in force, 0 superseded |
+| Iterations | 9: 9 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
-| Open tasks | 18, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 19 neutral |
+| Open tasks | 19, of which 9 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 20 neutral |
 
 ## What has been overturned
 
@@ -61,19 +61,20 @@ Nothing yet.
 - [C-0037](../claims/C-0037.md) · computation, computed · In the matched world of I-0008 (nuisance drawn from the solver's priors) with the dust density known, over inclinations 30, 60 and 77 degrees, three dust densities and two completeness limits (180 realisations per cell), the bins M_G -2 to -1, -1 to 0, 0 to 1…
 - [C-0038](../claims/C-0038.md) · computation, computed · In the same experiment with a log-uniform prior on the dust density from 0.1 to 10 times that of the template (seven points), the median posterior sd of log10 density is 0.158, 0.206, 0.277 and 0.395 dex for the bins M_G -2 to 2 at 30 degrees, 0.248 to 0.485…
 - [C-0039](../claims/C-0039.md) · computation, computed · In the first run of I-0008 (analysis/results/q0009_first_run.csv), with the dust density known and a world that matched the solver's geometry, the bins M_G 2 to 5 had a posterior sd of 0.014 to 0.027 dex, a median bias of 0.255 to 0.885 dex at 30 degrees (0.2…
-- [C-0040](../claims/C-0040.md) · computation, computed · In the matched world of the third run the bins M_G 3 to 4 up to 7 to 8 have a median posterior sd of log10 density of 0.53 to 1.50 dex with the dust density known and 0.65 to 1.47 dex unknown at 30 degrees (all above 0.3 dex at every inclination), by the rule…
+- [C-0040](../claims/C-0040.md) · computation, computed · In the matched world of the third run the bins M_G 3 to 4 up to 7 to 8 have a median posterior sd of log10 density of 0.46 to 1.50 dex with the dust density known and 0.65 to 1.47 dex unknown at 30 degrees (all above 0.3 dex at every inclination), by the rule…
 - [C-0041](../claims/C-0041.md) · computation, computed · In the mismatched world of I-0008 (scale height 0.95 kpc, dust layer 0.5 times the height of the stars, radial scale length 5.5 kpc along a line of sight at 45 degrees to the radius), the solver with the dust density known has for the bins M_G -2 to 2 a media…
 - [C-0042](../claims/C-0042.md) · computation, computed · With the luminosity function of the holdout sphere of C-0034 as the truth and everything else as in the third run, run once: matched world with the dust known, bright bins sd 0.041 to 0.148 dex, bias at most 0.015 dex, coverage 0.811 to 0.894; with the dust u…
+- [C-0043](../claims/C-0043.md) · computation, computed · On 2026-12-07 a script (analysis/q0010/check.py) recomputed 19 numbers typed in the statements of claims from the saved tables of I-0007 and I-0008; 16 were the same and 3 differed: the median extinction of the holdout (0.3075 rounded up), the range of the ra…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0010](../questions/Q-0010.md) | What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? | proposed | author | A review in reviews/ that compares every number typed in the claims of 0.6 to 0.8 with its table, lists the assumptions in force with the claim or iteration that tests each, and a decision on the lines of inquiry and th… |
+| | No question is open. | | | |
 
 ## Iterations under way
 
-- [I-0009](../iterations/I-0009.md) · running · What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? · on Q-0010
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -85,9 +86,10 @@ Nothing yet.
 - [T-0009](../tasks/T-0009.md) · work · needs author · Confirm that GENESIS is the predecessor of BABE and not a separate repository
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
+- [T-0021](../tasks/T-0021.md) · work · needs author · Rename the project to GERG with an acronym that refers to the galaxy, and make the first push to the public repository clickbytes/GERG
 
 ## Latest released changes
 
-**0.8.0 (2026-12-07)**
+**0.9.0 (2026-12-07)**
 
-- [neutral] First measured limit of the aim, at the level of the luminosity function of resolved stars: with the dust density known and the disc model right, the bright bins of SOL-500 (M_G below 2) are read to 0.04 to 0.15 dex from an aperture at M31; with the dust unknown to a factor 10 none is identifiable at 77 degrees; the faint bins are not identifiable; a scale height 23 percent off biases the answer by 0.1 dex at any inclination (I-0008, C-0036 to C-0042, D-0011). A first run with a solver exact about geometry and approximate about the instrument was sharp and wrong; it is kept. The holdout sphere repeats the pattern.
+- [neutral] Consolidation at 0.9: three of 19 typed numbers corrected against their tables (C-0043); six assumptions listed as untested against real data; the next iteration will test the dust density before the hierarchical posterior (D-0012). Nothing new is claimed about M31 (I-0009, reviews/2026-12-07-consolidation-0.9.md).

@@ -30,6 +30,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Work that needs someone or something outside
 
 - [T-0009](tasks/T-0009.md) · Confirm that GENESIS is the predecessor of BABE and not a separate repository · needs author · raised in 0.1.0
+- [T-0021](tasks/T-0021.md) · Rename the project to GERG with an acronym that refers to the galaxy, and make the first push to the public repository clickbytes/GERG · needs author · raised in 0.9.0
 
 ## Blocked
 
