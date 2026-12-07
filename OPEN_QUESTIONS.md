@@ -16,12 +16,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
-## Q-0016 · In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable?
-
-**Status:** proposed · **Needs:** access · [record](questions/Q-0016.md)
-
-**What would close it.** A table of the 23 bricks with deprojected radius, azimuth, and the width of the posterior from the velocity and from the stars, predicted before it is computed; and a recorded attempt to reach the cube, with what was found at each address.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
@@ -37,3 +31,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0013](questions/Q-0013.md) · Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? · answered by I-0012
 - [Q-0014](questions/Q-0014.md) · Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires? · answered by I-0013
 - [Q-0015](questions/Q-0015.md) · On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable? · answered by I-0014
+- [Q-0016](questions/Q-0016.md) · In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable? · answered by I-0015

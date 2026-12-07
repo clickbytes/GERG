@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 53: 5 assumed, 8 reported, 38 computed, 2 derived |
-| Questions | 3 open or proposed, of 16 |
+| Claims | 54: 5 assumed, 8 reported, 39 computed, 2 derived |
+| Questions | 2 open or proposed, of 16 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 15: 1 running, 14 closed |
+| Iterations | 15: 15 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
-| Open tasks | 20, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 26 neutral |
+| Open tasks | 20, of which 9 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 27 neutral |
 
 ## What has been overturned
 
@@ -75,6 +75,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0051](../claims/C-0051.md) · observation, computed · On 2026-12-07, with 300 truths per cell drawn from the priors (z_g, thickness, rotation amplitude) in 42 cells of a disc at 77 degrees (radius 4 to 14 kpc, azimuth 0 to 90 degrees), the 90 percent interval of the posterior of z_g held the truth in 0.80 to 0.9…
 - [C-0052](../claims/C-0052.md) · observation, computed · On 2026-12-07 in 42 cells (analysis/results/q0015.csv), with a prior of 0.3 kpc and the width as the median posterior sd over 300 draws: the velocity alone gave 0.999 of the prior on the minor axis (azimuth 90, where the velocity is zero whatever the height),…
 - [C-0053](../claims/C-0053.md) · observation, computed · On 2026-12-07, in the same 42 cells with the dust screen placed at z_g plus a random offset of standard deviation 0.15 kpc (control N1, seed 1), the mean coverage of the 90 percent interval was 0.362 for the stars alone, 0.367 for both and 0.888 for the veloc…
+- [C-0054](../claims/C-0054.md) · observation, computed · On 2026-12-07 the solver of I-0014 (300 truths per brick, seed 0) gave, at the sky position of each of the 23 PHAT bricks (centres from the median of rows of the star catalogues; deprojected with a position angle of 37.7 degrees, 77 degrees and 776 kpc), a wi…
 
 ## Open questions
 
@@ -82,11 +83,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0016](../questions/Q-0016.md) | In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable? | proposed | access | A table of the 23 bricks with deprojected radius, azimuth, and the width of the posterior from the velocity and from the stars, predicted before it is computed; and a recorded attempt to reach the cube, with what was fo… |
 
 ## Iterations under way
 
-- [I-0015](../iterations/I-0015.md) · running · In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable? · on Q-0016
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -97,10 +97,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [T-0009](../tasks/T-0009.md) · work · needs author · Confirm that GENESIS is the predecessor of BABE and not a separate repository
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
+- [T-0018](../tasks/T-0018.md) · work · needs access · Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints
 - [T-0022](../tasks/T-0022.md) · work · needs access · Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made
 
 ## Latest released changes
 
-**0.14.0 (2026-12-07)**
+**0.15.0 (2026-12-07)**
 
-- [neutral] H1 on a synthetic inclined disc (generator independent of the solver, 42 cells, calibrated): the extinction of 700 stars locates the vertical offset of the gas layer to 32 to 58 pc everywhere, the Doppler shift alone to 0.34 to 0.82 of a 0.3 kpc prior between azimuths of 30 and 75 degrees and not at all on the minor axis, and the two together are at most 5 percent narrower than the stars; the Doppler shift is a check of the dust-gas coupling (dust 0.15 kpc off the gas breaks the stellar posterior, coverage 0.36, not the velocity one). The velocity result is optimistic: the rotation curve and the non-circular motions are given to the solver (I-0014, C-0051 to C-0053).
+- [neutral] Where the Doppler shift has leverage among the 23 PHAT bricks: 6 of 23 are below 0.7 of the prior (the best 0.64), all on the far side; bricks 13 and 15, used so far, have 0.90 and 0.81. The LGLBS cube of M31 was not reached (503 and 404 from the data centre; the address is from a summary of a paper), which is recorded as a block of access (I-0015, C-0054, T-0018).
