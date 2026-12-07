@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.14.0 (2026-12-07)
+
+- [neutral] H1 on a synthetic inclined disc (generator independent of the solver, 42 cells, calibrated): the extinction of 700 stars locates the vertical offset of the gas layer to 32 to 58 pc everywhere, the Doppler shift alone to 0.34 to 0.82 of a 0.3 kpc prior between azimuths of 30 and 75 degrees and not at all on the minor axis, and the two together are at most 5 percent narrower than the stars; the Doppler shift is a check of the dust-gas coupling (dust 0.15 kpc off the gas breaks the stellar posterior, coverage 0.36, not the velocity one). The velocity result is optimistic: the rotation curve and the non-circular motions are given to the solver (I-0014, C-0051 to C-0053).
 ## 0.13.0 (2026-12-07)
 
 - [neutral] Gate A3 of the depth line passed in a weak form: a two-component fit of the colour of red giants in 147 cells of PHAT brick 15 gives a reddened fraction that follows the geometry of a thick disc at 77 degrees within 0.12 in the 36 cells with enough reddening; the brick lies on the major axis, where the model varies little, so the test has little leverage (I-0013, C-0050).

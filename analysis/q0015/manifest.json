@@ -1,0 +1,75 @@
+{
+  "question": "Q-0015",
+  "iteration": "I-0014",
+  "frozen": "2026-12-07, before any code of the generator, the solver or the run was written",
+  "geometry": {
+    "inclination_deg": 77.0,
+    "los": "the line of sight crosses the disc plane at (x0, y0) = (R cos theta, R sin theta) kpc, y0 positive towards the near side; s > 0 towards the observer; z = s cos i; y' = y0 + s sin i"
+  },
+  "truth_priors": {
+    "z_g_kpc": "N(0, 0.3)",
+    "h_z_kpc": "N(0.77, 0.077)",
+    "rotation_amplitude_factor": "N(1, 0.03)",
+    "dust_follows_gas": "main run: dust screen at z_g; negative control N1: at z_g + N(0, 0.15)"
+  },
+  "generator": {
+    "rotation_curve": "V(R) = 250 tanh(R/2.0) km/s times the amplitude factor",
+    "gas": "density exp(-|z - z_g|/0.1) exp(-R/8.0) integrated numerically along the line of sight; the observed velocity is the density-weighted centroid",
+    "non_circular_km_s": 8.0,
+    "channel_noise_km_s": 1.0,
+    "stars": "700 stars drawn along the line of sight from exp(-|z|/h_z) exp(-R/5.5); a star is reddened if it lies behind the dust screen"
+  },
+  "solver": {
+    "rotation_curve": "V(R) = 250 (1 - exp(-R/1.5)) km/s times the amplitude factor (a different shape from the generator)",
+    "gas": "a thin layer at z_g",
+    "velocity_noise_km_s": "sqrt(8^2 + 1^2), non-circular motion treated as known noise",
+    "stars": "binomial likelihood of the number of reddened stars given the model fraction behind a thin dust screen at z_g and the exponential thickness h_z",
+    "marginalised": [
+      "h_z (5 points)",
+      "rotation amplitude factor (5 points)"
+    ],
+    "grid_z_g": "401 points between -1.2 and 1.2 kpc"
+  },
+  "map": {
+    "R_kpc": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "theta_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90
+    ],
+    "draws_per_cell": 300,
+    "seed": 0
+  },
+  "metrics": "posterior sd of z_g divided by the prior sd 0.3 (median over draws); coverage of the central 90 percent interval",
+  "variants": [
+    "velocity alone",
+    "stars alone",
+    "both"
+  ],
+  "outcomes": {
+    "1": "as predicted (see the iteration file)",
+    "2": "velocity alone identifiable more widely than predicted",
+    "3": "a posterior that is not calibrated (coverage outside 0.80 to 0.97 for the main condition) in the cells where the width is below 0.5 of the prior"
+  },
+  "controls": [
+    "N1: dust decoupled from the gas",
+    "N2: no data: 0 stars and the velocity noise taken as infinite: the posterior equals the prior"
+  ],
+  "not_done": [
+    "real data",
+    "warps and non-circular fields that are correlated between cells",
+    "a rotation curve fitted from the same cube",
+    "HI components at several velocities along one line of sight"
+  ]
+}

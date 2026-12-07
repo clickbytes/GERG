@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.13.0** · a research programme, not peer reviewed
+**Version 0.14.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -96,6 +96,9 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0048](../claims/C-0048.md) | No work was found that locates the HI velocity components of M31 in depth relative to its stars by stellar extinction, or that states where such a location is not identifiable | observation | reported | unknown | not found |
 | [C-0049](../claims/C-0049.md) | The reddened fraction f_red of Dalcanton et al. is the fraction of RGB stars behind the dust layer, runs from 20 to 80 percent across M31, and gives h_z/h_r = 0.14 and h_z = 770 pc under the assumption that each star is in front of or behind the dust | observation | reported | known | found in part |
 | [C-0050](../claims/C-0050.md) | In brick 15 a two-component fit of the colour of red giant stars gives a reddened fraction that agrees with the geometry of a thick disc of h_z = 770 pc at 77 degrees to within 0.12 in all 36 cells with a median reddening of 0.2 mag or more, with a mean difference of -0.001, but the test has little leverage | observation | computed | unknown | not compared |
+| [C-0051](../claims/C-0051.md) | On a synthetic inclined disc the posterior of the vertical offset of the gas layer is calibrated in all 42 cells for the velocity alone, the stars alone and both, with a generator that does not share code with the solver | observation | computed | unknown | not compared |
+| [C-0052](../claims/C-0052.md) | In the synthetic disc at 77 degrees the Doppler shift alone narrows the vertical offset of the gas to 0.34 to 0.82 of its prior at azimuths of 30 to 75 degrees, and not at all on the minor axis, while the extinction of 700 stars narrows it to 0.11 to 0.19 everywhere, and both add at most 5 percent to the stars | observation | computed | unknown | not compared |
+| [C-0053](../claims/C-0053.md) | When the dust is decoupled from the gas by 0.15 kpc the stellar posterior of the gas offset is wrong (coverage 0.36) while the velocity posterior is not (0.89); with no data the posterior returns the prior | observation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -105,4 +108,3 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0015](../questions/Q-0015.md) | On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable? | proposed | data | A prediction fixed before the run; a map of the width of each posterior over radius and azimuth; coverage on truths drawn from the priors; negative controls (dust decoupled from the gas; no data), with the first run kep… |
