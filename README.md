@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.20.0**, released 2026-12-07.
+**Version 0.21.0**, in progress, draft: this is not a release. The last released version is 0.20.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0021](questions/Q-0021.md) Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0021](iterations/I-0021.md) Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics? · running · on the branch `version/0.21`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.21`
+  - To be worked on the branch `version/0.22`
 
 ## What has been overturned
 

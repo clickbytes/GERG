@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.20.0** · a research programme, not peer reviewed
+**Version 0.21.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 59: 5 assumed, 11 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 22 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 20: 20 closed |
+| Iterations | 21: 1 running, 20 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 21, of which 10 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 32 neutral |
@@ -92,7 +92,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0021](../iterations/I-0021.md) · running · Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics? · on Q-0022
 
 ## What waits for a decision or for someone outside
 
