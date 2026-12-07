@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.10.0** · a research programme, not peer reviewed
+**Version 0.11.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 45: 5 assumed, 5 reported, 33 computed, 2 derived |
 | Questions | 2 open or proposed, of 12 |
 | Decisions | 12 in force, 1 superseded |
-| Iterations | 10: 10 closed |
+| Iterations | 11: 1 running, 10 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
 | Open tasks | 17, of which 7 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 22 neutral |
@@ -77,7 +77,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0011](../iterations/I-0011.md) · running · Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? · on Q-0012
 
 ## What waits for a decision or for someone outside
 

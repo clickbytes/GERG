@@ -1,0 +1,37 @@
+{
+  "question": "Q-0012",
+  "iteration": "I-0011",
+  "frozen": "2026-12-07, before brick 13 was fetched and before any grid aperture was counted",
+  "bricks": {
+    "15": "already fetched (I-0010)",
+    "13": "the next nearest to 10 kpc deprojected after brick 15 (8.67 kpc), chosen in I-0010 before this iteration"
+  },
+  "apertures": {
+    "diameter_arcsec": 81.2066,
+    "grid": "3 by 3 on each brick: centres at the median position of the brick plus -0.08, 0, +0.08 degrees in RA (times 1/cos Dec) and -0.04, 0, +0.04 degrees in Dec",
+    "kept": "an aperture is kept if it holds at least 3000 stars of any magnitude (it lies inside the footprint)"
+  },
+  "observable": "stars with F475W 22 to 27 (Vega) in the aperture; the ratio to the frame of I-0008 (analysis/q0011/compare.py frame(), unchanged: one prediction for every aperture)",
+  "criteria": {
+    "per_aperture_ratio_band": [
+      0.15,
+      0.6
+    ],
+    "share_inside_band_min": 0.75,
+    "median_ratio_band": [
+      0.25,
+      0.5
+    ],
+    "brick_median_ratio_of_ratios_max": 1.5
+  },
+  "outcomes": {
+    "1": "in both bricks at least 75 percent of the kept apertures have a ratio inside 0.15 to 0.6, each brick's median is inside 0.25 to 0.5, and the two medians differ by less than a factor 1.5: the deficit of the frame repeats at about 0.4",
+    "2": "the two brick medians differ by more than a factor 1.5: the deficit is a property of the place, not a constant of the frame",
+    "3": "a brick median outside 0.25 to 0.5 with the medians within a factor 1.5: the deficit repeats but at another level"
+  },
+  "not_done": [
+    "dust, thickness or population separated",
+    "completeness measured",
+    "the limit of I-0008 restated"
+  ]
+}
