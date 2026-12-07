@@ -16,6 +16,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
+## Q-0021 · Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests?
+
+**Status:** proposed · **Needs:** person · [record](questions/Q-0021.md)
+
+**What would close it.** The two sections read in full, with their sentences quoted in the source records, and the novelty claim C-0048 restated with what the full reading changes; NASA ADS (T-0016) remains outside this iteration.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
