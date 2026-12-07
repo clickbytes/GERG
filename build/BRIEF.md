@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.25.0** · a research programme, not peer reviewed
+**Version 0.26.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 67: 5 assumed, 19 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 27 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 25: 25 closed |
+| Iterations | 26: 1 running, 25 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 37 neutral |
@@ -100,7 +100,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0026](../iterations/I-0026.md) · running · After a one- or two-Gaussian decomposition of the aperture spectra of the 45 footprint cells, does the velocity of the disc component still disagree with the offset from the stars in the patch of brick 15, and does the leverage of brick 14 survive? · on Q-0027
 
 ## What waits for a decision or for someone outside
 
