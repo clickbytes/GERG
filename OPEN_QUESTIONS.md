@@ -16,12 +16,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
-## Q-0028 · Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities?
-
-**Status:** proposed · **Needs:** person · [record](questions/Q-0028.md)
-
-**What would close it.** The abstracts quoted in a file of sources/searches, each judged against D-0014, and C-0065 and the summary restated.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
@@ -49,3 +43,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0025](questions/Q-0025.md) · Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable? · answered by I-0024
 - [Q-0026](questions/Q-0026.md) · Do the line profiles in the LGLBS cube of M31 show, in the five cells of the patch of PHAT brick 15 at 10 to 11 kpc where the velocity disagrees with the stars (C-0064), a second component or a shifted peak that the other 40 footprint cells do not show? · answered by I-0025
 - [Q-0027](questions/Q-0027.md) · After a one- or two-Gaussian decomposition of the aperture spectra of the 45 footprint cells, does the velocity of the disc component still disagree with the offset from the stars in the patch of brick 15, and does the leverage of brick 14 survive? · answered by I-0026
+- [Q-0028](questions/Q-0028.md) · Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? · answered by I-0027

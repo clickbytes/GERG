@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.27.0 (2026-12-07)
+
+- [neutral] The abstracts of the five works nearest to the programme were read on NASA ADS: none places the HI gas in depth from extinction with velocities; an AAS abstract announces M31 and 3-D structure (I-0027, C-0070, T-0031).
 ## 0.26.0 (2026-12-07)
 
 - [neutral] A two-Gaussian decomposition of the HI spectra of the footprint cells: with the component nearer to the model as the disc 43 of 45 cells agree with the stars, with the strongest component 34 of 45 and none of brick 14; which line is the disc there is open (I-0026, C-0068, C-0069).

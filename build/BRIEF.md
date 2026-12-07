@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 69: 5 assumed, 21 reported, 41 computed, 2 derived |
-| Questions | 3 open or proposed, of 28 |
+| Claims | 70: 5 assumed, 22 reported, 41 computed, 2 derived |
+| Questions | 2 open or proposed, of 28 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 27: 1 running, 26 closed |
+| Iterations | 27: 27 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 38 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 39 neutral |
 
 ## What has been overturned
 
@@ -91,6 +91,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0067](../claims/C-0067.md) · observation, reported · On 2026-12-07, post hoc, after the first run of I-0025 had been kept and with the same detector (analysis/q0026/run.py, second_component_at; analysis/results/q0026_components.csv): of the 45 cells 18 have a second component; 9 of them, all in brick 15 and inc…
 - [C-0068](../claims/C-0068.md) · observation, reported · On 2026-12-07, first run of analysis/q0027/run.py (the aperture spectra of C-0066; one or two Gaussians by least squares and Nelder-Mead; two chosen if BIC_B < BIC_A - 10; the disc component the one whose centre is nearer to the tilted-ring model velocity of…
 - [C-0069](../claims/C-0069.md) · observation, reported · On 2026-12-07, post hoc, with the same decomposition as C-0068 (analysis/q0027/run.py --rule strongest, analysis/results/q0027_strongest.csv): the share of cells consistent with the stars was 0.756 (34 of 45); the patch still had 3 of 5 consistent; the other…
+- [C-0070](../claims/C-0070.md) · observation, reported · On 2026-12-07 the abstracts of 2025ApJ...982...33L, 2026ApJ..1004...17L, 2025ApJ...978..144Y, 2026ApJ..1000...50R and 2023AAS...24126908Y were fetched from NASA ADS and read: Scylla IV and the SMIDGE catalogue compare extinction with the HI column density wit…
 
 ## Open questions
 
@@ -98,11 +99,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0028](../questions/Q-0028.md) | Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? | proposed | person | The abstracts quoted in a file of sources/searches, each judged against D-0014, and C-0065 and the summary restated. |
 
 ## Iterations under way
 
-- [I-0027](../iterations/I-0027.md) · running · Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? · on Q-0028
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -113,10 +113,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [T-0009](../tasks/T-0009.md) · work · needs author · Confirm that GENESIS is the predecessor of BABE and not a separate repository
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
-- [T-0022](../tasks/T-0022.md) · work · needs access · Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made
+- [T-0031](../tasks/T-0031.md) · work · needs person · Find the paper behind the AAS 241 abstract of Yanchulova Merica-Jones (2023, BEAST fits and 3-D structure of SMC, LMC, M31 and M33) and read whether it places the gas of M31 in depth
 
 ## Latest released changes
 
-**0.26.0 (2026-12-07)**
+**0.27.0 (2026-12-07)**
 
-- [neutral] A two-Gaussian decomposition of the HI spectra of the footprint cells: with the component nearer to the model as the disc 43 of 45 cells agree with the stars, with the strongest component 34 of 45 and none of brick 14; which line is the disc there is open (I-0026, C-0068, C-0069).
+- [neutral] The abstracts of the five works nearest to the programme were read on NASA ADS: none places the HI gas in depth from extinction with velocities; an AAS abstract announces M31 and 3-D structure (I-0027, C-0070, T-0031).

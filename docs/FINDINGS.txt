@@ -1,0 +1,18 @@
+# The claims shown in the README under "Findings so far", in order. A line is a claim id; the title comes from the record, so no number is typed twice.
+C-0051
+C-0052
+C-0053
+C-0050
+C-0054
+C-0061
+C-0062
+C-0063
+C-0064
+C-0067
+C-0068
+C-0069
+C-0060
+C-0065
+C-0070
+C-0057
+C-0058

@@ -19,6 +19,7 @@ A marker is a line of its own, never a string inside a sentence:
     <!-- standing -->           what stands: counts by status, and the claims
     <!-- open -->               open questions and tasks, by who has to move them
     <!-- versions -->           the newest rows of VERSIONS.md
+    <!-- findings -->           the claims listed in docs/FINDINGS.txt, with the titles of their records
     <!-- table: claims -->      every claim with its status
     <!-- table: questions -->   the questions that are not settled
     <!-- table: decisions -->   the decisions in force
@@ -35,7 +36,7 @@ NOTE = R.GENERATED_NOTE
 AWAY = ["access", "laboratory", "field", "author", "person"]
 
 MARKERS = ["version", "status", "latest", "statement", "state", "now", "overturned", "standing", "open",
-           "versions", "table: claims", "table: questions", "table: decisions"]
+           "versions", "findings", "table: claims", "table: questions", "table: decisions"]
 # Any marker-shaped line, known or not, so that the validator can name an unknown one.
 ANY_MARKER_RE = re.compile(r"^<!-- ([a-z]+(?:: [a-z]+)?) -->[ 	]*$", re.M)
 RECENT = 5
@@ -340,6 +341,17 @@ def versions_block_all(k):
     return VERSIONS_HEAD + rows if rows else ["No version has been released yet."]
 
 
+def findings_block(k, base=""):
+    """The claims named in docs/FINDINGS.txt, in that order, each with the title of its record (the numbers are the record's)."""
+    path = R.path("docs", "FINDINGS.txt")
+    if not os.path.exists(path):
+        return "No findings are listed yet."
+    ids = [x.strip() for x in R.read_text(path).split(chr(10)) if x.strip() and not x.startswith("#")]
+    by = {c["fields"].get("id"): c for c in k["claim"]}
+    lines = ["- %s · %s" % (_link(by[i], base), R.one_line(by[i]["fields"].get("title", ""))) for i in ids if i in by]
+    return chr(10).join(lines) if lines else "No findings are listed yet."
+
+
 def render(text, k, base=""):
     """Replace every marker line of a text by what it stands for."""
     def swap(m):
@@ -358,6 +370,8 @@ def render(text, k, base=""):
             return open_block(k, base)
         if name == "versions":
             return versions_block(k, base)
+        if name == "findings":
+            return findings_block(k, base)
         if name == "version":
             return version_line()
         if name == "status":
