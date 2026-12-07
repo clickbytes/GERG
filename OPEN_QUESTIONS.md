@@ -16,6 +16,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
+## Q-0026 · Do the line profiles in the LGLBS cube of M31 show, in the five cells of the patch of PHAT brick 15 at 10 to 11 kpc where the velocity disagrees with the stars (C-0064), a second component or a shifted peak that the other 40 footprint cells do not show?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0026.md)
+
+**What would close it.** The table of per-cell spectra statistics, the two groups compared by the manifest, and the outcome.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
