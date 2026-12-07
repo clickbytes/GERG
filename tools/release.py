@@ -265,7 +265,7 @@ def self_test():
         assert decide(repo) == "release v0.2.0", decide(repo)
 
         copy = os.path.join(tmp, "copy")
-        shutil.copytree(R.ROOT, copy, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache", ".venv"))
+        shutil.copytree(R.ROOT, copy, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache", ".venv", "external"))
         # The records the cycle needs are written here, so that the test holds in a project whose example is removed.
         R.write_text(os.path.join(copy, "questions", "Q-9001.md"), QUESTION_RECORD)
         R.write_text(os.path.join(copy, "iterations", "I-9001.md"), ITERATION_RECORD)

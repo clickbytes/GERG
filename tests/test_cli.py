@@ -27,7 +27,7 @@ class CommandLine(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="cli-test-")
         self.copy = os.path.join(self.tmp, "copy")
-        shutil.copytree(ROOT, self.copy, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache", ".venv"))
+        shutil.copytree(ROOT, self.copy, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache", ".venv", "external"))
 
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
