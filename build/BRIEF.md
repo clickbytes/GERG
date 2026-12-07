@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.22.0** · a research programme, not peer reviewed
+**Version 0.23.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 62: 5 assumed, 14 reported, 41 computed, 2 derived |
-| Questions | 3 open or proposed, of 24 |
+| Claims | 64: 5 assumed, 16 reported, 41 computed, 2 derived |
+| Questions | 2 open or proposed, of 24 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 22: 22 closed |
+| Iterations | 23: 23 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 34 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 35 neutral |
 
 ## What has been overturned
 
@@ -84,6 +84,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0060](../claims/C-0060.md) · observation, reported · Abstract of arXiv 2010.11181: the dust lies on the near side of the stars by 3.22 (+1.69, -1.44) kpc, with a reddened fraction of 73 percent and a stellar FWHM of about 11.3 kpc. Section 4: 'lines of constant fRED indicate that the closer the dust layer is to…
 - [C-0061](../claims/C-0061.md) · observation, reported · On 2026-12-07 the first run of analysis/q0023/run.py on the strict first-moment map of LGLBS v1.0 (native beam 24.1 arcsec, LSRK) fitted v = v_sys + c V(R) (x0/R) sin 77 degrees with V(R) = 250 (1 - exp(-R/1.5)) km/s and z_g = 0 in 5359 cells of 30 arcsec wit…
 - [C-0062](../claims/C-0062.md) · observation, reported · On 2026-12-07, first run of analysis/q0023/run.py with the calibration of C-0061 (sigma_v 13.8 km/s in quadrature with the error of the first moment) and a Gaussian likelihood of f_red with sd 0.06 around the model fraction: all 45 cells were usable (coverage…
+- [C-0063](../claims/C-0063.md) · observation, reported · On 2026-12-07, first run of analysis/q0024/run.py on the cells of the calibration set of C-0061 (5359 cells of 30 arcsec outside the footprint, the systemic velocity fixed at -310.45 km/s): a grid search of the position angle (20 to 60 degrees) and the inclin…
+- [C-0064](../claims/C-0064.md) · observation, reported · On 2026-12-07, first run of analysis/q0024/run.py (the model error 10.93 km/s; the rotation of each cell flat at its ring's value; the f_red likelihood Gaussian with sd 0.06): in the 45 usable cells the share whose 90 percent velocity interval contains the st…
 
 ## Open questions
 
@@ -91,7 +93,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0024](../questions/Q-0024.md) | Does a tilted-ring model of the ring at 8 to 14 kpc outside the footprint (free position angle, inclination and rotation per kiloparsec) lower the model error of 13.8 km/s of the real HI of M31, and does the leverage of the velocity on the offset of the gas layer in PHAT bricks 14 and 15 change? | proposed | data | The rings fitted, the new model error, the table per cell, the outcome against the manifest. |
 
 ## Iterations under way
 
@@ -110,6 +111,6 @@ None.
 
 ## Latest released changes
 
-**0.22.0 (2026-12-07)**
+**0.23.0 (2026-12-07)**
 
-- [neutral] The real HI of M31 (LGLBS v1.0 strict first-moment map) was reached and used: model error 13.8 km/s measured outside the footprint; in 45 cells of PHAT bricks 14 and 15 the velocity narrows the offset to 0.887 and 0.770 of the prior, the stars to 0.31 to 0.33, and the two agree in 45 of 45 cells (I-0022, C-0061, C-0062, S-0030).
+- [neutral] A tilted-ring model of the real HI of M31 (rings fitted outside the footprint) lowers the model error to 10.9 km/s and shows the velocity disagreeing with the stars in 6 of 45 cells in one patch of brick 15; the earlier agreement was model-dependent (I-0023, C-0063, C-0064).

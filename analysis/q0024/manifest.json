@@ -1,0 +1,27 @@
+{
+  "question": "Q-0024",
+  "iteration": "I-0023",
+  "frozen": "2026-12-07, after I-0022 and before any tilted-ring fit was made; the inputs, the calibration set and the footprint cells are those of analysis/q0023/manifest.json",
+  "inputs": "as analysis/q0023/manifest.json (strict first-moment, error and zeroth-moment maps; the cells of q0014.csv and q0017.csv with median_reddening >= 0.2; the calibration set of cells of 30 arcsec at a deprojected radius of 8 to 14 kpc and at least 600 arcsec from the footprint cells)",
+  "model": "rings are the fixed-geometry bins of 1 kpc in deprojected radius, 8-9 ... 13-14 (centre 10.6847, 41.2687; position angle 37.7; 77 degrees; 776 kpc); in a ring the velocity is v = v_sys + V sin(i) cos(theta) with cos(theta) = a / sqrt(a^2 + (b / cos i)^2), a and b the offsets from the centre along and across the position angle PA of the ring; v_sys fixed to the -310.45 km/s of C-0061; PA on a grid of 20 to 60 degrees in 1 degree steps and i on a grid of 60 to 90 degrees in 1 degree steps, V solved by least squares for each pair; the pair with the lowest sum of squares is the ring's",
+  "model_error": "1.4826 times the median absolute deviation of the residuals over all calibration cells, floored at 8 km/s; the residual of the footprint cells at z_g = 0 is reported as a check and does not enter",
+  "footprint": "each of the 45 cells takes the ring of its fixed-geometry radius; its plane position uses that ring's PA and i (x0 = major offset in kpc along PA, y0 = minor offset divided by cos i), the solver's inclination is that ring's i, the rotation is flat at that ring's V (the rotation_model of hi_depth is replaced by that constant for the cell); v is compared as (v_obs - v_sys) with amplitude 1 +/- 0.03; the f_red likelihood is as in I-0022 (Gaussian, sd 0.06) with the stellar model at the ring's inclination",
+  "quantities": "the model error sigma_v of the tilted rings and its ratio to 13.77 km/s; the fitted PA, i and V per ring; the median width of the velocity-alone posterior in brick 15 and in brick 14; the share of cells whose velocity 90 percent interval contains the stars-alone mean; the median of mom2 in the footprint cells and in the calibration cells",
+  "criteria": {
+    "sigma_ratio_lower": 0.8,
+    "consistent_min_share": 0.9,
+    "min_usable_cells": 20
+  },
+  "outcomes": {
+    "1": "the model error falls to below 0.8 of 13.77 km/s (below 11.0 km/s) and the velocity is consistent with the stars in at least 90 percent of the usable cells: a warp or a variable inclination explains a part of the error",
+    "2": "the model error is 0.8 of 13.77 or more and the velocity is consistent in at least 90 percent: the error is not a warp; it is local non-circular motion or the finite thickness",
+    "3": "the velocity interval misses the stars-alone mean in more than 10 percent of the cells: the tilted rings and the stars disagree there",
+    "4": "fewer than 20 usable cells"
+  },
+  "not_done": [
+    "the cube and the line profiles (a later question)",
+    "a radial velocity component (inflow, outflow)",
+    "a free centre",
+    "a bar or a spiral perturbation"
+  ]
+}

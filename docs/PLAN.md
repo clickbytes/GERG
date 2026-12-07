@@ -32,6 +32,7 @@ Counted by iterations released locally (merge commits on `main`, nothing pushed,
 | 0.20 | released | I-0020, C-0059: full reading of the precedents; the SMC offset study found |
 | 0.21 | released | I-0021, C-0060: the SMC offset study read; stellar-only part anticipated |
 | 0.22 | released | I-0022, C-0061, C-0062: the real HI of M31 in the footprint; the velocity checks, adds little |
+| 0.23 | released | I-0023, C-0063, C-0064: tilted rings; the agreement is model-dependent; a patch disagrees |
 
 ## 1. Overview
 
