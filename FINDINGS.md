@@ -35,3 +35,7 @@ Nothing is sent or published until the author decides. The agent prepares, the a
 1. Never write that the idea is new. Write that novelty is `unknown`, until C1 or T-0031 changes it.
 2. Never send, post or publish: C1 and C2 are the author's.
 3. A result in this file is a pointer to a claim; a new result is made as a claim first (skill `record`).
+
+## The overarching aim
+
+D-0015 (2026-12-07) sets the translation of what is seen above the single question of D-0014: [docs/PROGRAMME-WINDOW.md](docs/PROGRAMME-WINDOW.md), branches A to D (Q-0029 to Q-0032) and the cross-check tracks E to I (Q-0033 to Q-0037). Each opens with a literature search and a go or no-go (iteration 0.28); novelty is `unknown` for all of them. Branch D is a limit of detectability, never a search for life.
