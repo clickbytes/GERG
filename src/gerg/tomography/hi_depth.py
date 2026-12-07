@@ -89,3 +89,39 @@ def posterior(cell, v_obs, k, n, sigma_v=math.hypot(8.0, 1.0), variant="both", z
     if variant in ("stars", "both"):
         lp = lp + loglik_stars(cell, k, n)
     return summarise(lp)
+
+
+AMP_X = np.linspace(-4.0, 4.0, 9)
+AMP_LOGW = -0.5 * AMP_X ** 2
+
+
+def _lse(a, axis):
+    m = a.max(axis=axis, keepdims=True)
+    return (np.log(np.exp(a - m).sum(axis=axis, keepdims=True)) + m).squeeze(axis)
+
+
+def ring_posterior(radius, thetas_deg, v, k, n, sigma_v=math.hypot(8.0, 1.0), variant="both", amp_sd=0.03, incl_deg=77.0, z_g_sd=0.3):
+    """Posterior of z_g in each cell of a ring that shares one rotation amplitude, fitted from the cells.
+    v, k: arrays (cells, draws). Returns lists per cell of (mean, sd, q05, q95)."""
+    c_n, d_n = v.shape
+    cells = [Cell(radius * math.cos(math.radians(t)), radius * math.sin(math.radians(t)), incl_deg) for t in thetas_deg]
+    if variant == "stars":
+        return [posterior(cells[c], v[c], k[c], n, sigma_v, "stars", z_g_sd) for c in range(c_n)]
+    amps = 1.0 + amp_sd * AMP_X
+    lp_z = np.log(prior_z(z_g_sd))
+    lv = np.empty((c_n, d_n, len(ZG), len(amps)))
+    ls = np.zeros((c_n, d_n, len(ZG)))
+    for c, cell in enumerate(cells):
+        vm = np.stack([velocity_model(cell.x0, cell.y0, incl_deg, a) for a in amps], axis=1)
+        lv[c] = -0.5 * ((v[c][:, None, None] - vm[None]) / sigma_v) ** 2
+        if variant == "both":
+            ls[c] = loglik_stars(cell, k[c], n)
+    m = _lse(lp_z[None, None, :, None] + ls[..., None] + lv, axis=2)
+    total = m.sum(axis=0)
+    out = []
+    for c in range(c_n):
+        others = total - m[c]
+        lp = _lse(AMP_LOGW[None, None, :] + others[:, None, :] + lv[c], axis=2) + lp_z[None, :] + ls[c]
+        out.append(summarise(lp))
+    return out
+

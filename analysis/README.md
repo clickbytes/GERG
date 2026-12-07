@@ -31,6 +31,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | C-0051 to C-0053 | [`q0015/run.py`](q0015/run.py) | [`q0015/manifest.json`](q0015/manifest.json), frozen before any code | `python analysis/q0015/run.py --write` | writes [`results/q0015.csv`](results/q0015.csv), `q0015_n1.csv`, `q0015_n2.csv` (about 15 s); generator [`simulations/depth_disc/scene.py`](../simulations/depth_disc/scene.py), solver [`src/gerg/tomography/hi_depth.py`](../src/gerg/tomography/hi_depth.py); `tests/test_q0015.py` |
 | C-0054 | [`q0016/run.py`](q0016/run.py) | [`q0016/manifest.json`](q0016/manifest.json), frozen before the brick centres were fetched | `python analysis/q0016/run.py --write` (needs the network for the centres) | writes [`results/q0016.csv`](results/q0016.csv); `tests/test_q0016.py` |
 | C-0055 | [`q0014/run.py`](q0014/run.py) with `--out q0017.csv --manifest analysis/q0017/manifest.json` | [`q0017/manifest.json`](q0017/manifest.json), frozen before brick 14 was read | `python analysis/q0014/run.py 14 --write --out q0017.csv --manifest analysis/q0017/manifest.json` (about 30 minutes; the catalogue is in `external/`) | writes [`results/q0017.csv`](results/q0017.csv); `tests/test_q0017.py` |
+| C-0056 | [`q0018/run.py`](q0018/run.py) | [`q0018/manifest.json`](q0018/manifest.json), frozen before any code | `python analysis/q0018/run.py --write` | writes [`results/q0018_a.csv`](results/q0018_a.csv) and `q0018_b.csv` (about 20 s); `tests/test_q0018.py` |
 
 ## Simulations
 

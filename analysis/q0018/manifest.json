@@ -1,0 +1,83 @@
+{
+  "question": "Q-0018",
+  "iteration": "I-0017",
+  "frozen": "2026-12-07, before any code of the ring generator and the ring solver was written",
+  "geometry": {
+    "inclination_deg": 77.0,
+    "los": "the line of sight crosses the disc plane at (x0, y0) = (R cos theta, R sin theta) kpc, y0 positive towards the near side; s > 0 towards the observer; z = s cos i; y' = y0 + s sin i"
+  },
+  "truth_priors": {
+    "z_g_kpc": "N(0, 0.3)",
+    "h_z_kpc": "N(0.77, 0.077)",
+    "rotation_amplitude_factor": "N(1, 0.03)",
+    "dust_follows_gas": "main run: dust screen at z_g; negative control N1: at z_g + N(0, 0.15)"
+  },
+  "generator": {
+    "rotation_curve": "V(R) = 250 tanh(R/2.0) km/s times the amplitude factor",
+    "gas": "density exp(-|z - z_g|/0.1) exp(-R/8.0) integrated numerically along the line of sight; the observed velocity is the density-weighted centroid",
+    "non_circular_km_s": 8.0,
+    "channel_noise_km_s": 1.0,
+    "stars": "700 stars drawn along the line of sight from exp(-|z|/h_z) exp(-R/5.5); a star is reddened if it lies behind the dust screen"
+  },
+  "solver": "the solver of I-0014 for the stars and the cell likelihoods; the rotation amplitude is now one parameter per ring on a 9-point grid between -4 and +4 sigma of its prior, with the product of the cell likelihoods; z_g per cell is marginalised over it; the solver assumes independent non-circular noise of 8 km/s in both conditions",
+  "map": {
+    "R_kpc": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "theta_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90
+    ],
+    "draws_per_cell": 300,
+    "seed": 0
+  },
+  "metrics": "median posterior sd of z_g over the prior sd 0.3, and the coverage of the 90 percent interval, per cell, for velocity alone, stars alone and both; compared with q0015.csv (the cells of the same R and azimuth)",
+  "variants": [
+    "velocity alone",
+    "stars alone",
+    "both"
+  ],
+  "outcomes": {
+    "1": "as predicted in the iteration file",
+    "2": "coherent motion does not lower the mean velocity coverage by 0.01 or more relative to A",
+    "3": "the combined posterior has mean coverage under 0.85 in B, or the width of A rises by more than 15 percent in the cells with leverage"
+  },
+  "controls": [
+    "N1: dust decoupled from the gas",
+    "N2: no data: 0 stars and the velocity noise taken as infinite: the posterior equals the prior"
+  ],
+  "not_done": [
+    "warps",
+    "several HI components per line of sight",
+    "the projection of the streaming velocity on the line of sight as a function of position",
+    "real data"
+  ],
+  "design": "for each radius, the 7 cells of the azimuths 0, 15, ..., 90 degrees form one ring that shares one rotation amplitude factor (truth ~ N(1, 0.03)); each cell has its own z_g, thickness and stars as in I-0014; 300 draws of whole rings per radius; seed 0",
+  "conditions": {
+    "A": "non-circular motion independent between cells, rms 8 km/s as in I-0014",
+    "B": "non-circular motion coherent: v_nc = 8 sqrt(2) cos(2 phi + phase), phi the azimuth of the cell in the plane, phase uniform in 0 to 2 pi per draw of a ring, plus 1 km/s channel noise"
+  },
+  "criteria": {
+    "A_width_increase_max": 0.15,
+    "coverage_band": [
+      0.8,
+      0.97
+    ],
+    "B_velocity_mean_coverage_band": [
+      0.8,
+      0.9
+    ],
+    "B_both_mean_coverage_min": 0.85,
+    "B_below_A_by_at_least": 0.01
+  }
+}
