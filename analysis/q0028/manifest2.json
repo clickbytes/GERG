@@ -1,0 +1,52 @@
+{
+ "iteration": "I-0028",
+ "date": "2026-12-07",
+ "index": "NASA ADS, api.adsabs.harvard.edu, token kept outside the repository",
+ "rows_per_query": 10,
+ "fields": [
+  "bibcode",
+  "first_author",
+  "year",
+  "title",
+  "abstract",
+  "citation_count"
+ ],
+ "sort": "citation_count desc",
+ "queries": {
+  "A": [
+   "abs:\"M31\" abs:\"solar neighborhood\" year:2010-2026",
+   "abs:\"external galaxies\" abs:\"inclination\" abs:\"bias\" year:2010-2026"
+  ],
+  "B": [
+   "abs:\"inclination\" abs:\"dust\" abs:\"degeneracy\" abs:\"galaxies\" year:2010-2026",
+   "abs:\"observational effects\" abs:\"synthetic observations\" abs:\"galaxy\" abs:\"recover\" year:2010-2026"
+  ],
+  "C": [
+   "abs:\"synthetic observations\" abs:\"protoplanetary discs\" year:2010-2026",
+   "abs:\"inclination\" abs:\"substructures\" abs:\"disc\" abs:\"ALMA\" year:2010-2026"
+  ],
+  "E": [
+   "abs:\"shear calibration\" abs:\"image simulations\" year:2010-2026",
+   "abs:\"cosmic shear\" abs:\"blending\" year:2010-2026"
+  ],
+  "F": [
+   "abs:\"dust\" abs:\"foreground\" abs:\"B-mode\" abs:\"component separation\" year:2010-2026"
+  ],
+  "G": [
+   "abs:\"crowding\" abs:\"Cepheid\" year:2010-2026",
+   "abs:\"extinction\" abs:\"TRGB\" abs:\"systematic\" year:2010-2026"
+  ],
+  "H": [
+   "abs:\"Earth as an exoplanet\" year:2010-2026",
+   "abs:\"Earth\" abs:\"exoplanet\" abs:\"disk-integrated\" year:2010-2026"
+  ]
+ },
+ "classification": {
+  "covered": "at least one of the ten abstracts says that it measures the same thing: how much of a stated state survives a stated observational distortion, for the object of the track",
+  "partly": "abstracts treat the distortion or the object but not both, or only for a single effect",
+  "none": "no abstract of the ten does either"
+ },
+ "go_rule": "go for a branch whose result is partly or none; for covered, the branch is kept only as a cross-check of the method (tracks E to I) or is dropped as a branch (A to D) and the aim narrows (the reversal condition of D-0015)",
+ "note": "Second pass, written after the first pass returned 0 to 2 works for most branches (AND of four or five phrases was too narrow); the first pass is kept as run. Broader queries of two to three phrases.",
+ "pass": 2
+}
