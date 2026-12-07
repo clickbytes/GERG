@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.19.0**, released 2026-12-07.
+**Version 0.20.0**, in progress, draft: this is not a release. The last released version is 0.19.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0020](questions/Q-0020.md) Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0020](iterations/I-0020.md) Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests? · running · on the branch `version/0.20`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.20`
+  - To be worked on the branch `version/0.21`
 
 ## What has been overturned
 

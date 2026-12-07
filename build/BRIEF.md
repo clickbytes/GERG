@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.19.0** · a research programme, not peer reviewed
+**Version 0.20.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 58: 5 assumed, 10 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 21 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 19: 19 closed |
+| Iterations | 20: 1 running, 19 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 9 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 31 neutral |
@@ -91,7 +91,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0020](../iterations/I-0020.md) · running · Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests? · on Q-0021
 
 ## What waits for a decision or for someone outside
 
