@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.28.0 (2026-12-07)
+
+- [neutral] D-0015 sets the translation of what is seen above the question of D-0014; the literature of the nine branches was read in abstracts (I-0028, C-0071): the common scale of distortions (B) and the survival of similarity (A) were not found, the cross-checks in cosmology and astrobiology are covered.
 ## 0.27.0 (2026-12-07)
 
 - [neutral] The abstracts of the five works nearest to the programme were read on NASA ADS: none places the HI gas in depth from extinction with velocities; an AAS abstract announces M31 and 3-D structure (I-0027, C-0070, T-0031).

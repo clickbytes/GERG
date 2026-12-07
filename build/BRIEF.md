@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 70: 5 assumed, 22 reported, 41 computed, 2 derived |
+| Claims | 71: 5 assumed, 23 reported, 41 computed, 2 derived |
 | Questions | 11 open or proposed, of 37 |
 | Decisions | 14 in force, 1 superseded |
-| Iterations | 28: 1 running, 27 closed |
+| Iterations | 28: 28 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 39 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 40 neutral |
 
 ## What has been overturned
 
@@ -92,6 +92,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0068](../claims/C-0068.md) · observation, reported · On 2026-12-07, first run of analysis/q0027/run.py (the aperture spectra of C-0066; one or two Gaussians by least squares and Nelder-Mead; two chosen if BIC_B < BIC_A - 10; the disc component the one whose centre is nearer to the tilted-ring model velocity of…
 - [C-0069](../claims/C-0069.md) · observation, reported · On 2026-12-07, post hoc, with the same decomposition as C-0068 (analysis/q0027/run.py --rule strongest, analysis/results/q0027_strongest.csv): the share of cells consistent with the stars was 0.756 (34 of 45); the patch still had 3 of 5 consistent; the other…
 - [C-0070](../claims/C-0070.md) · observation, reported · On 2026-12-07 the abstracts of 2025ApJ...982...33L, 2026ApJ..1004...17L, 2025ApJ...978..144Y, 2026ApJ..1000...50R and 2023AAS...24126908Y were fetched from NASA ADS and read: Scylla IV and the SMIDGE catalogue compare extinction with the HI column density wit…
+- [C-0071](../claims/C-0071.md) · observation, reported · On 2026-12-07, with the manifests analysis/q0028/manifest.json (14 queries, first pass) and manifest2.json (13 broader queries, second pass, written after the first returned 0 to 2 works for most branches), the ten most cited works per query were read as abst…
 
 ## Open questions
 
@@ -111,7 +112,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0028](../iterations/I-0028.md) · running · A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)? · on Q-0029
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -126,6 +127,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.27.0 (2026-12-07)**
+**0.28.0 (2026-12-07)**
 
-- [neutral] The abstracts of the five works nearest to the programme were read on NASA ADS: none places the HI gas in depth from extinction with velocities; an AAS abstract announces M31 and 3-D structure (I-0027, C-0070, T-0031).
+- [neutral] D-0015 sets the translation of what is seen above the question of D-0014; the literature of the nine branches was read in abstracts (I-0028, C-0071): the common scale of distortions (B) and the survival of similarity (A) were not found, the cross-checks in cosmology and astrobiology are covered.
