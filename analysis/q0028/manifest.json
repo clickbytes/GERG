@@ -1,0 +1,56 @@
+{
+ "iteration": "I-0028",
+ "date": "2026-12-07",
+ "index": "NASA ADS, api.adsabs.harvard.edu, token kept outside the repository",
+ "rows_per_query": 10,
+ "fields": [
+  "bibcode",
+  "first_author",
+  "year",
+  "title",
+  "abstract",
+  "citation_count"
+ ],
+ "sort": "citation_count desc",
+ "queries": {
+  "A": [
+   "abs:\"M31\" abs:\"similarity\" abs:(\"environment\" OR \"regions\") abs:\"solar neighbourhood\" year:2015-2026",
+   "abs:\"solar analogues\" abs:\"external galaxies\" abs:\"inclination\" year:2015-2026"
+  ],
+  "B": [
+   "abs:\"information content\" abs:\"observational\" abs:\"inclination\" abs:\"dust\" abs:\"resolved stars\" year:2015-2026",
+   "abs:\"degeneracy\" abs:\"inclination\" abs:\"extinction\" abs:\"line of sight\" abs:\"galaxy\" abs:\"inference\" year:2015-2026"
+  ],
+  "C": [
+   "abs:\"protoplanetary disc\" abs:\"synthetic observations\" abs:\"inclination\" abs:\"substructure\" year:2018-2026",
+   "abs:\"protoplanetary\" abs:\"inclination\" abs:\"degrade\" abs:\"recoverable\" abs:\"ALMA\" year:2018-2026"
+  ],
+  "D": [
+   "abs:\"detectability\" abs:\"biosignature\" abs:\"haze\" abs:\"false positive\" year:2018-2026",
+   "abs:\"false positive\" abs:\"oxygen\" abs:\"biosignature\" abs:\"abiotic\" year:2014-2026"
+  ],
+  "E": [
+   "abs:\"cosmic shear\" abs:\"image simulations\" abs:\"shear calibration\" abs:\"blending\" year:2018-2026"
+  ],
+  "F": [
+   "abs:\"foreground\" abs:\"dust\" abs:\"degeneracy\" abs:\"component separation\" abs:\"B-mode\" year:2018-2026"
+  ],
+  "G": [
+   "abs:\"crowding\" abs:\"extinction\" abs:\"distance ladder\" abs:\"Cepheid\" abs:\"systematic\" year:2018-2026"
+  ],
+  "H": [
+   "abs:\"Earth as an exoplanet\" abs:\"disk-integrated\" abs:\"inclination\" abs:\"phase\" year:2010-2026",
+   "abs:\"Earth\" abs:\"single pixel\" abs:\"exoplanet\" abs:\"surface features\" abs:\"light curve\" year:2010-2026"
+  ],
+  "I": [
+   "abs:\"transmission spectra\" abs:\"haze\" abs:\"degeneracy\" abs:\"retrieval\" abs:\"clouds\" year:2018-2026"
+  ]
+ },
+ "classification": {
+  "covered": "at least one of the ten abstracts says that it measures the same thing: how much of a stated state survives a stated observational distortion, for the object of the track",
+  "partly": "abstracts treat the distortion or the object but not both, or only for a single effect",
+  "none": "no abstract of the ten does either"
+ },
+ "go_rule": "go for a branch whose result is partly or none; for covered, the branch is kept only as a cross-check of the method (tracks E to I) or is dropped as a branch (A to D) and the aim narrows (the reversal condition of D-0015)",
+ "note": "The classification is the agent's reading of abstracts and is recorded as such; the full texts are not read."
+}

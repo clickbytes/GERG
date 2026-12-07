@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.27.0** · a research programme, not peer reviewed
+**Version 0.28.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 70: 5 assumed, 22 reported, 41 computed, 2 derived |
 | Questions | 11 open or proposed, of 37 |
 | Decisions | 14 in force, 1 superseded |
-| Iterations | 27: 27 closed |
+| Iterations | 28: 1 running, 27 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 39 neutral |
@@ -111,7 +111,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0028](../iterations/I-0028.md) · running · A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)? · on Q-0029
 
 ## What waits for a decision or for someone outside
 

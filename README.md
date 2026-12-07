@@ -47,7 +47,7 @@ The work is narrowed to one question: how deep the HI gas of the Andromeda galax
 
 ## State
 
-**Version 0.27.0**, released 2026-12-07.
+**Version 0.28.0**, in progress, draft: this is not a release. The last released version is 0.27.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -55,9 +55,10 @@ The work is narrowed to one question: how deep the HI gas of the Andromeda galax
   - Question: [Q-0028](questions/Q-0028.md) Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0028](iterations/I-0028.md) A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)? · running · on the branch `version/0.28`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.28`
+  - To be worked on the branch `version/0.29`
 
 ## What has been overturned
 
