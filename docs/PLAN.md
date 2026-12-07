@@ -262,6 +262,8 @@ The main scientific risk is that nearly all the gas lies in the midplane layer, 
 
 ## 9. After D-0015 and D-0016: the Galactic Fingerprint
 
+The steps below are drawn as a tree, with decision rules and the records of each node, in docs/NEXT-STEPS.md.
+
 Written 2026-12-07. The plan of section 8 reached its last step that an agent can take (iterations 0.12 to 0.27); its two outside gates, the outside reader and the short publication, remain the author's. The programme goes on under D-0015 and D-0016 (docs/PROGRAMME-WINDOW.md).
 
 | Version | Step | Gate |

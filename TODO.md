@@ -27,12 +27,15 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0024](tasks/T-0024.md) · A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison · needs data · raised in 0.13.0
 - [T-0025](tasks/T-0025.md) · A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains · needs data · raised in 0.14.0
 - [T-0030](tasks/T-0030.md) · Map the second HI component of PHAT brick 14 (about -140 km/s) over the footprint from the cube and decide whether it is a coherent structure or the disc line · needs data · raised in 0.26.0
-- [T-0032](tasks/T-0032.md) · Search the literature of the galactic habitable zone and of environment similarity between regions of galaxies, which the queries of I-0028 did not reach, and decide what of branch A it already covers · needs data · raised in 0.28.0
+- [T-0036](tasks/T-0036.md) · Build the reference fingerprint of the neighbourhood of the Sun for branch A from Gaia (the vector of I-0007 and SOL-500 of C-0003), with its uncertainties, so that the M31 regions can be compared with it · needs data · raised in 0.28.0
 
 ## Work that needs someone or something outside
 
 - [T-0009](tasks/T-0009.md) · Confirm that GENESIS is the predecessor of BABE and not a separate repository · needs author · raised in 0.1.0
 - [T-0031](tasks/T-0031.md) · Find the paper behind the AAS 241 abstract of Yanchulova Merica-Jones (2023, BEAST fits and 3-D structure of SMC, LMC, M31 and M33) and read whether it places the gas of M31 in depth · needs person · raised in 0.27.0
+- [T-0033](tasks/T-0033.md) · Read the full text of Spitoni et al. 2014 (the galactic habitable zone of M31 from chemical evolution models) and state what its inputs are, whether any observed distribution with distortions enters it, and whether it compares regions of M31 with the Sun · needs access · raised in 0.28.0
+- [T-0034](tasks/T-0034.md) · Obtain the public ALMA disc data for branch C (DSHARP and exoALMA), check their licences, and record their checksums in data/inputs.tsv · needs access · raised in 0.28.0
+- [T-0035](tasks/T-0035.md) · List the published transmission spectra with and without haze for the benchmark of branch D (Q-0032), with the source and licence of each, from MAST or the journal · needs access · raised in 0.28.0
 
 ## Blocked
 
@@ -40,4 +43,4 @@ Nothing.
 
 ## Closed
 
-11 done.
+12 done.

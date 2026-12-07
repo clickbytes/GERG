@@ -18,6 +18,10 @@ The work is narrowed to one question (D-0014): how deep the HI gas of M31 lies r
 - Which line is the disc in brick 14 (T-0030).
 - The licence of the LGLBS data (not stated in the material read).
 
+## The tree of next steps
+
+[docs/NEXT-STEPS.md](docs/NEXT-STEPS.md) draws every next step as a tree, with the decision rules written before the results and the two author gates (C1, C2).
+
 ## Actions required to close the plan (docs/PLAN.md section 8)
 
 Nothing is sent or published until the author decides. The agent prepares, the author acts.
