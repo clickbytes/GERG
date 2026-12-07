@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.18.0** · a research programme, not peer reviewed
+**Version 0.19.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 57: 5 assumed, 9 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 20 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 18: 18 closed |
+| Iterations | 19: 1 running, 18 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 21, of which 10 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 30 neutral |
@@ -90,7 +90,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0019](../iterations/I-0019.md) · running · Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine? · on Q-0020
 
 ## What waits for a decision or for someone outside
 
