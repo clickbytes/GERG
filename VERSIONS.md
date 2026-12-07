@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.18.0 | 2026-12-07 | [I-0018](iterations/I-0018.md) | Q-0019 Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer? | 1. | no | neutral | [v0.18.0](https://github.com/clickbytes/GERG/tree/v0.18.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.18.0) |
 | 0.17.0 | 2026-12-07 | [I-0017](iterations/I-0017.md) | Q-0018 How much of the leverage of the Doppler shift on the vertical offset of the gas survives when the rotation amplitude is fitted from the cells of a ring and the non-circular motions are coherent between cells? | 1. | no | neutral | [v0.17.0](https://github.com/clickbytes/GERG/tree/v0.17.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.17.0) |
 | 0.16.0 | 2026-12-07 | [I-0016](iterations/I-0016.md) | Q-0017 Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model sits near 0.3 to 0.4, with the method fixed in iteration 0.13? | 1. | no | neutral | [v0.16.0](https://github.com/clickbytes/GERG/tree/v0.16.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.16.0) |
 | 0.15.0 | 2026-12-07 | [I-0015](iterations/I-0015.md) | Q-0016 In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable? | 1. | no | neutral | [v0.15.0](https://github.com/clickbytes/GERG/tree/v0.15.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.15.0) |
@@ -24,4 +25,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0003 Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | 1. | no | neutral | [v0.2.0](https://github.com/clickbytes/GERG/tree/v0.2.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0002 Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | 1. | yes | neutral | [v0.1.0](https://github.com/clickbytes/GERG/tree/v0.1.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.1.0) |
 
-In progress: version 0.18.0, on the branch `version/0.18`; not released.
+No version is in progress.
