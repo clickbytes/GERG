@@ -17,21 +17,23 @@ The programme follows five lines of inquiry. Each is a question, not a predictio
 - **H4.** Can choosing among models adaptively lower the cost of computation at the same error?
 - **H5.** What, if anything, do the features of an environment say about conditions for chemical organisation? Never read as evidence of life.
 
+**Current focus (D-0014).** The programme works on H1 for one question: how much of the depth of the HI gas of M31, relative to its stars, the Doppler shift gives alone and how much the extinction of resolved stars adds, region by region, with the regions where it is not identifiable named. H2 to H5 are parked until that has a result.
+
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
 ## State
 
-**Version 0.11.0**, released 2026-12-07.
+**Version 0.12.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0011](iterations/I-0011.md) Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?
-  - Question: [Q-0012](questions/Q-0012.md) Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?
+- Last closed iteration: [I-0012](iterations/I-0012.md) Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable?
+  - Question: [Q-0013](questions/Q-0013.md) Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable?
   - Decision: 1.
   - Direction of its changes: neutral
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.12`
+  - To be worked on the branch `version/0.13`
 
 ## What has been overturned
 
@@ -39,7 +41,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-46 claims stand: 5 assumed, 5 reported, 34 computed, 2 derived.
+49 claims stand: 5 assumed, 8 reported, 34 computed, 2 derived.
 
 - [C-0001](claims/C-0001.md) · assumption, assumed · Every model of this programme (the observation operator, the reconstruction models M0 to M8, the evolution of a state) is built on standard physics: special and general relativity in the regime each model states, the standard cosmological…
 - [C-0002](claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocent…
@@ -87,25 +89,29 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0044](claims/C-0044.md) · observation, computed · On 2026-12-07 the star catalogue of PHAT brick 15 (hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_..._v2_st.fits, 5,505,771 stars, SHA-256 in data/inputs.tsv) holds 105,732 stars within 40.6 arcseconds of the median position of the…
 - [C-0045](claims/C-0045.md) · observation, computed · In the aperture of C-0044 the counts per half magnitude in F475W (Vega) are 4,688 at 25.0, 9,448 at 25.5, 14,792 at 26.0, 17,584 at 26.5, 17,976 at 27.0, 14,646 at 27.5, 8,569 at 28.0 and 4,640 at 28.5: the differential counts peak at 27.0…
 - [C-0046](claims/C-0046.md) · observation, computed · On 2026-12-07, in a 3 by 3 grid of apertures of 81 arcseconds per brick fixed before brick 13 was fetched, all 18 apertures held at least 3000 stars; the ratio of the stars between F475W 22 and 27 to the frame's 107,927 was in brick 15 fro…
+- [C-0047](claims/C-0047.md) · observation, reported · Murray et al.
+- [C-0048](claims/C-0048.md) · observation, reported · In five recorded searches of 2026-12-07 (sources/searches/2026-12-07-*.md, a general web search with about ten hits each, and extended mode) and in the abstracts and parts read of S-0015, S-0024, S-0025, S-0026, S-0027 and S-0028, no work…
+- [C-0049](claims/C-0049.md) · observation, reported · Dalcanton et al.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?<br>Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?<br>Q-0013 Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0018 Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints<br>T-0019 Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values<br>T-0020 Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade |
+| data (the project can do these unaided) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?<br>Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0018 Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints<br>T-0019 Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values<br>T-0020 Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade<br>T-0023 Reproduce the reddened fraction of PHAT XX in brick 15 from the catalogue (iteration 0.13, the gate before the depth test) |
+| access | T-0022 Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made |
 | author | T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0003 Choose the ABI of hand-written assembly: System V through WSL2, or Win64<br>T-0004 Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE<br>T-0007 Decide whether the drafted test cases are opened as issues in MATTER and BABE<br>T-0009 Confirm that GENESIS is the predecessor of BABE and not a separate repository<br>T-0010 Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R<br>T-0011 Decide whether the journal check and qualified identifiers are offered to research-boilerplate |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.12.0 | 2026-12-07 | [I-0012](iterations/I-0012.md) | Q-0013 Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? | 1. | yes | neutral | [v0.12.0](https://github.com/clickbytes/GERG/tree/v0.12.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.12.0) |
 | 0.11.0 | 2026-12-07 | [I-0011](iterations/I-0011.md) | Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | 1. | no | neutral | [v0.11.0](https://github.com/clickbytes/GERG/tree/v0.11.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-07 | [I-0010](iterations/I-0010.md) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | 1. | no | neutral | [v0.10.0](https://github.com/clickbytes/GERG/tree/v0.10.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-07 | [I-0009](iterations/I-0009.md) | Q-0010 What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? | 1. | no | neutral | [v0.9.0](https://github.com/clickbytes/GERG/tree/v0.9.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.9.0) |
 | 0.8.0 | 2026-12-07 | [I-0008](iterations/I-0008.md) | Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | 1. | no | neutral | [v0.8.0](https://github.com/clickbytes/GERG/tree/v0.8.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.8.0) |
-| 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | 1. | no | neutral | [v0.7.0](https://github.com/clickbytes/GERG/tree/v0.7.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.7.0) |
 
-The 5 newest of 11. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 12. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

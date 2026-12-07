@@ -1,6 +1,6 @@
 # GERG: the aim of the programme
 
-**Version:** 0.11.0
+**Version:** 0.12.0
 
 **Status:** a research programme stated as an aim, not as a hypothesis (D-0005). Unpublished and not peer reviewed.
 
@@ -17,6 +17,8 @@ The programme follows five lines of inquiry. Each is a question, not a predictio
 - **H3.** Does reconstructing on the observed light cone, then propagating to a common epoch, change anything that matters, and for which kinds of object?
 - **H4.** Can choosing among models adaptively lower the cost of computation at the same error?
 - **H5.** What, if anything, do the features of an environment say about conditions for chemical organisation? Never read as evidence of life.
+
+**Current focus (D-0014).** The programme works on H1 for one question: how much of the depth of the HI gas of M31, relative to its stars, the Doppler shift gives alone and how much the extinction of resolved stars adds, region by region, with the regions where it is not identifiable named. H2 to H5 are parked until that has a result.
 
 ## When the aim is met
 

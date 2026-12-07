@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.11.0** · a research programme, not peer reviewed
+**Version 0.12.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 46: 5 assumed, 5 reported, 34 computed, 2 derived |
-| Questions | 3 open or proposed, of 13 |
-| Decisions | 12 in force, 1 superseded |
-| Iterations | 11: 11 closed |
-| Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
-| Open tasks | 17, of which 7 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 23 neutral |
+| Claims | 49: 5 assumed, 8 reported, 34 computed, 2 derived |
+| Questions | 2 open or proposed, of 13 |
+| Decisions | 13 in force, 1 superseded |
+| Iterations | 12: 12 closed |
+| Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
+| Open tasks | 19, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 24 neutral |
 
 ## What has been overturned
 
@@ -68,6 +68,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0044](../claims/C-0044.md) · observation, computed · On 2026-12-07 the star catalogue of PHAT brick 15 (hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_..._v2_st.fits, 5,505,771 stars, SHA-256 in data/inputs.tsv) holds 105,732 stars within 40.6 arcseconds of the median position of the brick (RA 11.23811,…
 - [C-0045](../claims/C-0045.md) · observation, computed · In the aperture of C-0044 the counts per half magnitude in F475W (Vega) are 4,688 at 25.0, 9,448 at 25.5, 14,792 at 26.0, 17,584 at 26.5, 17,976 at 27.0, 14,646 at 27.5, 8,569 at 28.0 and 4,640 at 28.5: the differential counts peak at 27.0 to 27.5 and have fa…
 - [C-0046](../claims/C-0046.md) · observation, computed · On 2026-12-07, in a 3 by 3 grid of apertures of 81 arcseconds per brick fixed before brick 13 was fetched, all 18 apertures held at least 3000 stars; the ratio of the stars between F475W 22 and 27 to the frame's 107,927 was in brick 15 from 0.113 to 0.465 (me…
+- [C-0047](../claims/C-0047.md) · observation, reported · Murray et al. (arXiv 2312.07750) match young red supergiants with Gaia and APOGEE radial velocities to GASKAP-HI structures and compare the extinction towards stars of different radial velocity, under the stated assumption that the gas, the dust and the young…
+- [C-0048](../claims/C-0048.md) · observation, reported · In five recorded searches of 2026-12-07 (sources/searches/2026-12-07-*.md, a general web search with about ten hits each, and extended mode) and in the abstracts and parts read of S-0015, S-0024, S-0025, S-0026, S-0027 and S-0028, no work was found that assig…
+- [C-0049](../claims/C-0049.md) · observation, reported · Dalcanton et al. 2023 (PHAT XX) define f_red = Sigma_behind / (Sigma_in front + Sigma_behind), the fraction of red giant branch stars that lie behind the dust layer of M31, measured per pixel of about 25 pc from the F110W-F160W colour-magnitude diagram; it va…
 
 ## Open questions
 
@@ -75,7 +78,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0013](../questions/Q-0013.md) | Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? | proposed | data | A recorded search (queries fixed before it is run) and full reading of the nearest works: PHAT VIII and XX, the PHAT and PHAST extinction map of 2026, the work that ray-traces starlight through an HI cube of the Small M… |
 
 ## Iterations under way
 
@@ -90,9 +92,10 @@ None.
 - [T-0009](../tasks/T-0009.md) · work · needs author · Confirm that GENESIS is the predecessor of BABE and not a separate repository
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
+- [T-0022](../tasks/T-0022.md) · work · needs access · Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made
 
 ## Latest released changes
 
-**0.11.0 (2026-12-07)**
+**0.12.0 (2026-12-07)**
 
-- [neutral] The deficit of the frame against PHAT repeats: in pre-registered grids of nine apertures in bricks 15 and 13 the catalogued stars are 0.285 and 0.399 of the frame's (medians), 0.41 inside the footprint, so the frame overstates them by a factor of 2 to 3 at about 10 kpc on the northeast side (I-0011, C-0046). Two bricks of one side; population, dust and thickness are not separated.
+- [neutral] The aim is narrowed to the depth of the HI of M31 relative to its stars, from the Doppler shift and from the extinction of resolved stars (D-0014, formulation changed). Five recorded searches and the partial reading of five works found the idea for the Small Magellanic Cloud (Murray et al. 2023) and no work for M31; the novelty stays unknown until the full reading and NASA ADS (I-0012, C-0047 to C-0049, T-0022). H2 to H5 are parked.

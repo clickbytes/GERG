@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.12.0 (2026-12-07)
+
+- [neutral] The aim is narrowed to the depth of the HI of M31 relative to its stars, from the Doppler shift and from the extinction of resolved stars (D-0014, formulation changed). Five recorded searches and the partial reading of five works found the idea for the Small Magellanic Cloud (Murray et al. 2023) and no work for M31; the novelty stays unknown until the full reading and NASA ADS (I-0012, C-0047 to C-0049, T-0022). H2 to H5 are parked.
 ## 0.11.0 (2026-12-07)
 
 - [neutral] The deficit of the frame against PHAT repeats: in pre-registered grids of nine apertures in bricks 15 and 13 the catalogued stars are 0.285 and 0.399 of the frame's (medians), 0.41 inside the footprint, so the frame overstates them by a factor of 2 to 3 at about 10 kpc on the northeast side (I-0011, C-0046). Two bricks of one side; population, dust and thickness are not separated.
