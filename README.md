@@ -23,17 +23,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.23.0**, released 2026-12-07.
+**Version 0.24.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0023](iterations/I-0023.md) Does a tilted-ring model of the ring at 8 to 14 kpc outside the footprint (free position angle, inclination and rotation per kiloparsec) lower the model error of 13.8 km/s of the real HI of M31, and does the leverage of the velocity on the offset of the gas layer in PHAT bricks 14 and 15 change?
-  - Question: [Q-0024](questions/Q-0024.md) Does a tilted-ring model of the ring at 8 to 14 kpc outside the footprint (free position angle, inclination and rotation per kiloparsec) lower the model error of 13.8 km/s of the real HI of M31, and does the leverage of the velocity on the offset of the gas layer in PHAT bricks 14 and 15 change?
+- Last closed iteration: [I-0024](iterations/I-0024.md) Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable?
+  - Question: [Q-0025](questions/Q-0025.md) Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable?
   - Decision: 1.
   - Direction of its changes: neutral
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.24`
+  - To be worked on the branch `version/0.25`
 
 ## What has been overturned
 
@@ -41,7 +41,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-64 claims stand: 5 assumed, 16 reported, 41 computed, 2 derived.
+65 claims stand: 5 assumed, 17 reported, 41 computed, 2 derived.
 
 - [C-0001](claims/C-0001.md) · assumption, assumed · Every model of this programme (the observation operator, the reconstruction models M0 to M8, the evolution of a state) is built on standard physics: special and general relativity in the regime each model states, the standard cosmological…
 - [C-0002](claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocent…
@@ -107,6 +107,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0062](claims/C-0062.md) · observation, reported · On 2026-12-07, first run of analysis/q0023/run.py with the calibration of C-0061 (sigma_v 13.8 km/s in quadrature with the error of the first moment) and a Gaussian likelihood of f_red with sd 0.06 around the model fraction: all 45 cells w…
 - [C-0063](claims/C-0063.md) · observation, reported · On 2026-12-07, first run of analysis/q0024/run.py on the cells of the calibration set of C-0061 (5359 cells of 30 arcsec outside the footprint, the systemic velocity fixed at -310.45 km/s): a grid search of the position angle (20 to 60 deg…
 - [C-0064](claims/C-0064.md) · observation, reported · On 2026-12-07, first run of analysis/q0024/run.py (the model error 10.93 km/s; the rotation of each cell flat at its ring's value; the f_red likelihood Gaussian with sd 0.06): in the 45 usable cells the share whose 90 percent velocity inte…
+- [C-0065](claims/C-0065.md) · observation, reported · The ADS API (search/query, with `citations(bibcode:...)`) returned 25 citing papers for 2023AJ....166...80D (PHAT XX), 44 for 2024ApJ...962..120M (Murray et al., the SMC) and 20 for 2021ApJ...907...50Y (Yanchulova Merica-Jones et al.); the…
 
 ## What is open, and who has to move it
 
@@ -115,19 +116,18 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 | data (the project can do these unaided) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?<br>Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0019 Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values<br>T-0020 Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade<br>T-0024 A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison<br>T-0025 A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains<br>T-0028 Download the LGLBS cube of M31 (15.5 GB, m31_C+D+tp_hilores.fits) to D: and fit a warp or a variable inclination to the ring of C-0061; repeat the cells of C-0062 with the new model error |
 | access | T-0022 Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made |
 | author | T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0003 Choose the ABI of hand-written assembly: System V through WSL2, or Win64<br>T-0004 Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE<br>T-0007 Decide whether the drafted test cases are opened as issues in MATTER and BABE<br>T-0009 Confirm that GENESIS is the predecessor of BABE and not a separate repository<br>T-0010 Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R<br>T-0011 Decide whether the journal check and qualified identifiers are offered to research-boilerplate |
-| person | Q-0025 Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable? |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.24.0 | 2026-12-07 | [I-0024](iterations/I-0024.md) | Q-0025 Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable? | 1. | no | neutral | [v0.24.0](https://github.com/clickbytes/GERG/tree/v0.24.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.24.0) |
 | 0.23.0 | 2026-12-07 | [I-0023](iterations/I-0023.md) | Q-0024 Does a tilted-ring model of the ring at 8 to 14 kpc outside the footprint (free position angle, inclination and rotation per kiloparsec) lower the model error of 13.8 km/s of the real HI of M31, and does the leverage of the velocity on the offset of the gas layer in PHAT bricks 14 and 15 change? | 1. | no | neutral | [v0.23.0](https://github.com/clickbytes/GERG/tree/v0.23.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.23.0) |
 | 0.22.0 | 2026-12-07 | [I-0022](iterations/I-0022.md) | Q-0023 On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? | 1. | no | neutral | [v0.22.0](https://github.com/clickbytes/GERG/tree/v0.22.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.22.0) |
 | 0.21.0 | 2026-12-07 | [I-0021](iterations/I-0021.md) | Q-0022 Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics? | 1. | no | neutral | [v0.21.0](https://github.com/clickbytes/GERG/tree/v0.21.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.21.0) |
 | 0.20.0 | 2026-12-07 | [I-0020](iterations/I-0020.md) | Q-0021 Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests? | 1. | no | neutral | [v0.20.0](https://github.com/clickbytes/GERG/tree/v0.20.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.20.0) |
-| 0.19.0 | 2026-12-07 | [I-0019](iterations/I-0019.md) | Q-0020 Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine? | 1. | no | neutral | [v0.19.0](https://github.com/clickbytes/GERG/tree/v0.19.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.19.0) |
 
-The 5 newest of 23. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 24. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
