@@ -9,7 +9,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 56: 5 assumed, 8 reported, 41 computed, 2 derived |
-| Questions | 2 open or proposed, of 18 |
+| Questions | 3 open or proposed, of 19 |
 | Decisions | 13 in force, 1 superseded |
 | Iterations | 17: 17 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
@@ -85,6 +85,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
+| [Q-0019](../questions/Q-0019.md) | Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer? | proposed | author | A clone into an empty directory; the commands and their times recorded; a byte comparison of the regenerated tables with the saved ones; a document docs/SUMMARY.md of at most two pages whose every number is in a claim r… |
 
 ## Iterations under way
 

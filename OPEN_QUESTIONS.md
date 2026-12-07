@@ -16,6 +16,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
+## Q-0019 · Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer?
+
+**Status:** proposed · **Needs:** author · [record](questions/Q-0019.md)
+
+**What would close it.** A clone into an empty directory; the commands and their times recorded; a byte comparison of the regenerated tables with the saved ones; a document docs/SUMMARY.md of at most two pages whose every number is in a claim record.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
