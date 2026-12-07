@@ -25,6 +25,7 @@ Counted by iterations released locally (merge commits on `main`, nothing pushed,
 | 0.13 | released | I-0013, C-0050: f_red of PHAT XX reproduced in brick 15, weakly |
 | 0.14 | released | I-0014, C-0051 to C-0053: H1 on a synthetic disc, calibrated; the Doppler shift checks the coupling |
 | 0.15 | released | I-0015, C-0054: where the velocity has leverage among the bricks; the cube not reached |
+| 0.16 | released | I-0016, C-0055: f_red in brick 14, not testable by the rule |
 
 ## 1. Overview
 

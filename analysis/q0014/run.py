@@ -36,7 +36,9 @@ def classify(rows, crit, eligible_min_reddening):
 
 def main(argv):
     brick = argv[0]
-    man = json.load(open(MANIFEST, encoding="utf-8"))
+    man_path = argv[argv.index("--manifest") + 1] if "--manifest" in argv else MANIFEST
+    man = json.load(open(man_path, encoding="utf-8"))
+    result = os.path.join(ROOT, "analysis", "results", argv[argv.index("--out") + 1]) if "--out" in argv else RESULT
     rows, ridge, s0 = fred.run(brick)
     out, el, stats = classify(rows, man["criteria"], 0.2)
     buf = io.StringIO(newline="")
@@ -47,7 +49,7 @@ def main(argv):
     print("ridge", ridge, "s0", s0, "cells", len(rows), "eligible", len(el), stats)
     print("outcome of the prediction:", out)
     if "--write" in argv:
-        with open(RESULT, "w", encoding="utf-8", newline="") as f:
+        with open(result, "w", encoding="utf-8", newline="") as f:
             f.write(buf.getvalue())
 
 
