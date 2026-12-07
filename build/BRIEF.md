@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.22.0** · a research programme, not peer reviewed
+**Version 0.23.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 62: 5 assumed, 14 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 24 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 22: 22 closed |
+| Iterations | 23: 1 running, 22 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 34 neutral |
@@ -95,7 +95,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0023](../iterations/I-0023.md) · running · Does a tilted-ring model of the ring at 8 to 14 kpc outside the footprint (free position angle, inclination and rotation per kiloparsec) lower the model error of 13.8 km/s of the real HI of M31, and does the leverage of the velocity on the offset of the gas layer in PHAT bricks 14 and 15 change? · on Q-0024
 
 ## What waits for a decision or for someone outside
 
