@@ -7,7 +7,7 @@ packages = ["src/gerg"]
 
 [project]
 name = "gerg"
-version = "0.24.0"
+version = "0.25.0"
 description = "GERG: how much of the state of matter in another galaxy can be recovered from its light. A research compendium of records and the code that checks them."
 license = "MIT"
 license-files = ["LICENSES/MIT.txt"]

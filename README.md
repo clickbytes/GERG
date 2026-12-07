@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.24.0**, released 2026-12-07.
+**Version 0.25.0**, in progress, draft: this is not a release. The last released version is 0.24.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0025](questions/Q-0025.md) Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0025](iterations/I-0025.md) Do the line profiles in the LGLBS cube of M31 show, in the five cells of the patch of PHAT brick 15 at 10 to 11 kpc where the velocity disagrees with the stars (C-0064), a second component or a shifted peak that the other 40 footprint cells do not show? · running · on the branch `version/0.25`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.25`
+  - To be worked on the branch `version/0.26`
 
 ## What has been overturned
 

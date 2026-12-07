@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.24.0** · a research programme, not peer reviewed
+**Version 0.25.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 65: 5 assumed, 17 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 26 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 24: 24 closed |
+| Iterations | 25: 1 running, 24 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 36 neutral |
@@ -98,7 +98,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0025](../iterations/I-0025.md) · running · Do the line profiles in the LGLBS cube of M31 show, in the five cells of the patch of PHAT brick 15 at 10 to 11 kpc where the velocity disagrees with the stars (C-0064), a second component or a shifted peak that the other 40 footprint cells do not show? · on Q-0026
 
 ## What waits for a decision or for someone outside
 
