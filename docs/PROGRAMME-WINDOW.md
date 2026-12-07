@@ -53,6 +53,10 @@ Written from the memory of the agent, not checked against the literature (iterat
 
 Abstracts of 35 ADS queries, ten works each (I-0028, T-0032). A: partly covered, since the galactic habitable zone has been applied to M31 by chemical evolution models (Spitoni et al. 2014, C-0072); the survival of such a comparison under observational distortion is not found. B: none found, only per-domain tools. C and D: partly. E to I: covered. Each field has its own tool for its own distortion; a common scale was not found, which is the gap of branch B and possibly a gap of no use. Go for B, then A (on the observational part) and C; go with caution for D; E to I only as cross-checks.
 
+## The instrument so far
+
+`src/gerg/window/` holds five named linear operators (blur, blend, extinction, line of sight, distance error) with their adjoints and the dot-product test, and the survival width and error and the rank correlation (I-0029, C-0075, C-0076). Inclination and a two-dimensional point-spread operator are the first additions, needed by branch A.
+
 ## Order
 
 1. **B first, as a core** (operators, survival measure), re-running the existing M31 depth result through it as the first test of generality.

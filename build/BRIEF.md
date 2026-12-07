@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.28.0** · a research programme, not peer reviewed
+**Version 0.29.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 74: 5 assumed, 25 reported, 42 computed, 2 derived |
-| Questions | 11 open or proposed, of 37 |
+| Claims | 76: 5 assumed, 25 reported, 44 computed, 2 derived |
+| Questions | 10 open or proposed, of 37 |
 | Decisions | 15 in force, 1 superseded |
-| Iterations | 28: 28 closed |
+| Iterations | 29: 29 closed |
 | Sources | 31: 2 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 22, of which 10 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 44 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 45 neutral |
 
 ## What has been overturned
 
@@ -96,6 +96,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0072](../claims/C-0072.md) · observation, reported · On 2026-12-07, with analysis/t0032/manifest.json (eight queries, ten most cited each, 60 rows; prediction written before the query: covered 10 percent, partly 60, none 30; outcome partly). Spitoni, Matteucci et al. 2014 (2014MNRAS.440.2588S): 'the galactic ha…
 - [C-0073](../claims/C-0073.md) · observation, reported · On 2026-12-07 the full text of arXiv:1403.2268 (12 pages) was read. The probability P_GHZ(R,t) of a star hosting an Earth-like planet that survives nearby supernovae is computed for rings 2 kpc wide, from models of the chemical evolution of the Milky Way (S2I…
 - [C-0074](../claims/C-0074.md) · computation, computed · On 2026-12-07, with analysis/t0036/manifest.json (rules and prediction frozen before the script) and analysis/t0036/run.py, applied to the reference sphere of analysis/results/q0005.csv (Gaia DR3, 500 light-years, I-0007): the distance modulus of M31 at 776 k…
+- [C-0075](../claims/C-0075.md) · computation, computed · On 2026-12-07, in iteration 0.29 with the manifest and prediction of analysis/q0030/manifest.json committed before the library: the package src/gerg/window holds the operators Blur, Blend, Extinction, LineOfSight and DistanceError with forward and adjoint, an…
+- [C-0076](../claims/C-0076.md) · computation, computed · On 2026-12-07, in iteration 0.29, with gerg.window.survival_error (the root of sd squared plus bias squared over the prior sd of 0.3 kpc) on the cells of analysis/results/q0023.csv: stars channel 0.305 without distortion and 0.599 with the dust displaced by 0…
 
 ## Open questions
 
@@ -104,7 +106,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
 | [Q-0029](../questions/Q-0029.md) | A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)? | proposed | data | The rank correlation of recovered against true similarity, with an interval, for the model galaxy and then for the M31 data already held (PHAT, LGLBS); the point at which the ranking breaks, and a statement of which reg… |
-| [Q-0030](../questions/Q-0030.md) | B: can the distortions of an observation be put on one scale, as the share of the state that survives them, so that they can be ranked and compared across scales? | proposed | data | A table: distortion, scale, survival measure with its interval, and the conditions of the test; one common library of operators with a test of each (the dot-product test of docs/NATIVE.md for the linear ones). |
 | [Q-0031](../questions/Q-0031.md) | C: can resolved protoplanetary discs serve as the proving ground of the translation, by simulating them and moving them to the distance and inclination of a galaxy? | proposed | data | A simulated disc moved through the observation, the survival measure per feature (rings, gaps, dust height), and a statement of how far the result carries to the galactic scale and where it does not. |
 | [Q-0032](../questions/Q-0032.md) | D: how much does an observation limit the detectability of any signature of an environment, biosignatures included, and which known false positives set the benchmark? | proposed | data | A detectability curve of a stated signature against the distortion, for two or three benchmark cases from the literature, with the conditions under which a claim of detection would have to be withdrawn. No claim about l… |
 | [Q-0033](../questions/Q-0033.md) | E: can the method of the Window, a known truth passed through named distortions, be shown on cosmic shear, where the distortion is gravitational lensing and the calibration of the shear is the survival question? | proposed | data | A statement of what published image-simulation challenges already give, a go or no-go, and, only if go, one case in which the survival measure of Q-0030 is applied to shear calibration as a cross-check of the method, no… |
@@ -132,6 +133,10 @@ None.
 
 ## Latest released changes
 
-**0.28.0 (2026-12-07)**
+**0.29.0 (2026-12-07)**
 
-- [neutral] D-0015 sets the translation of what is seen above the question of D-0014; the literature of the nine branches was read in abstracts (I-0028, C-0071): the common scale of distortions (B) and the survival of similarity (A) were not found, the cross-checks in cosmology and astrobiology are covered.
+- [neutral] The Window has a first version: five operators with adjoints and a survival measure that reproduces the 135 widths of the M31 depth work; a ranking of two distortions on one case (I-0029, C-0075, C-0076).
+- [neutral] The Gaia vector of the Sun's neighbourhood was intersected with what PHAT and LGLBS give in M31: three feature groups are comparable now and 7.9 percent of the Sun's stars would be visible (T-0036, C-0074).
+- [neutral] The full text of Spitoni et al. 2014 was read: its habitable-zone calculation for M31 has no observational distortion, so the observational part of branch A stays open (T-0033, C-0073, S-0031).
+- [neutral] The galactic habitable zone of M31 has been computed by chemical evolution models (Spitoni et al. 2014); branch A is partly covered, its observational part open (T-0032, C-0072).
+- [neutral] The programme is named the Galactic Fingerprint (D-0016): a region is described by a vector of features, compared with our own neighbourhood, and the question is whether the similarity survives the observation; the README gains a diagram and a table of the branches generated from the question records; no result is evidence of life.

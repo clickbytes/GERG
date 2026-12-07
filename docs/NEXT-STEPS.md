@@ -44,6 +44,8 @@ flowchart TD
 
 - **T-0036 done on 2026-12-07 (C-0074):** only three groups of features are measurable on both sides today; the fingerprint for A is that intersection, and the Sun's gas and star-formation history are the first additions.
 
+- **0.29 done on 2026-12-07 (I-0029, C-0075, C-0076):** gate G1 holds (the measure reproduces the 135 widths of C-0062 to within 0.0005); a first ranking of two distortions on one case; the tree goes on to 0.30.
+
 ## Nodes, in the order of the work
 
 | Node | Owner | What it needs | Record | Gate to pass |

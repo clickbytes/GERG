@@ -1,0 +1,36 @@
+{
+ "iteration": "I-0029",
+ "question": "Q-0030",
+ "date": "2026-12-07",
+ "library": "src/gerg/window/ (operators.py: blur, blend, extinction, line-of-sight integral, distance error, each with forward and adjoint; measure.py: survival_width, survival_error, rank_correlation)",
+ "measure": {
+  "width": "posterior sd over prior sd (0.3 kpc), computed from a log posterior on a grid by direct normalisation, without gerg.tomography.hi_depth.summarise",
+  "survival_error": "sqrt(sd squared + bias squared) over the prior sd: 1 means nothing was learned, 0 a perfect recovery; equals the width when the posterior is unbiased",
+  "rank_correlation": "Spearman, average ranks for ties, numpy only"
+ },
+ "gate_G1": {
+  "what": "the measure reproduces the 135 widths (45 cells, velocity, stars, both) of analysis/results/q0023.csv, recomputed from the maps and the solver of hi_depth, within 0.0015 (the table has three decimals)",
+  "if_not": "no later iteration may use the measure; the failure is a claim"
+ },
+ "operator_tests": {
+  "dot_product": "|<Hx,y> - <x,H^T y>| over the norms below 1e-10 for 20 random pairs per operator and size",
+  "operators": [
+   "blur",
+   "blend",
+   "extinction",
+   "line_of_sight",
+   "distance_error"
+  ]
+ },
+ "ranking": {
+  "what": "two distortions on the 45 real cells' geometry with noise-free synthetic observations at the truth z_g = 0: D1 the dust screen displaced by 0.15 kpc from the gas (the stars channel is fed f_red of the displaced layer, C-0053); D2 a second HI component blended into the velocity centroid, 30 percent weight at 45 km/s from the disc (the velocity channel is fed the shifted centroid, C-0067)",
+  "measure": "survival_error of each channel and of both, per cell and as a median",
+  "output": "analysis/results/q0030_ranking.csv"
+ },
+ "prediction": {
+  "G1_holds": 0.9,
+  "ranking": "the median survival_error of the stars channel rises more under D1 than the velocity channel under D2 (the velocity channel is nearly uninformative already): probability 0.7",
+  "both_channel": "under D1 the 'both' posterior is pulled by the stars bias, so its survival_error is above the width of the unperturbed stars channel: probability 0.8",
+  "written": "before any code of the library or the run; the solver and the widths of C-0052 and C-0062 are known from earlier iterations, which is disclosed"
+ }
+}
