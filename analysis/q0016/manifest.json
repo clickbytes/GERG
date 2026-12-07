@@ -1,0 +1,29 @@
+{
+  "question": "Q-0016",
+  "iteration": "I-0015",
+  "frozen": "2026-12-07, before the centres of the 23 bricks were fetched and before any width was computed for them",
+  "inputs": {
+    "brick_centres": "median RA and Dec of rows sampled from each v2 star catalogue by range requests (analysis/q0011/bricks.py)",
+    "geometry": "centre (10.6847, 41.2687), position angle 37.7, inclination 77, as in analysis/q0014/fred.py",
+    "cell": "x0 = position along the major axis in kpc at distance 776 kpc; y0 = offset towards the near side (north-west) divided by cos i, in kpc"
+  },
+  "solver": "src/gerg/tomography/hi_depth.py and simulations/depth_disc/scene.py as committed at I-0014, with the priors of the manifest of Q-0015; 300 draws per brick, seed 0; width = median posterior sd divided by 0.3 kpc",
+  "criteria": {
+    "leverage_below": 0.7,
+    "n_bricks_low": [
+      5,
+      12
+    ],
+    "bricks_13_15_min_width": 0.8
+  },
+  "outcomes": {
+    "1": "between 5 and 12 of the 23 bricks have a velocity width below 0.7, and the widths of bricks 13 and 15 are both at least 0.8",
+    "2": "a width below 0.7 for brick 13 or 15",
+    "3": "fewer than 5 or more than 12 bricks below 0.7, with bricks 13 and 15 at least 0.8"
+  },
+  "access": "the cube of LGLBS: the addresses tried and their answers are recorded in the iteration, with the date; nothing is assumed about an address not reached",
+  "not_done": [
+    "real cube",
+    "the near-far assignment of PHAST bricks"
+  ]
+}

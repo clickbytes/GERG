@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.15.0 (2026-12-07)
+
+- [neutral] Where the Doppler shift has leverage among the 23 PHAT bricks: 6 of 23 are below 0.7 of the prior (the best 0.64), all on the far side; bricks 13 and 15, used so far, have 0.90 and 0.81. The LGLBS cube of M31 was not reached (503 and 404 from the data centre; the address is from a summary of a paper), which is recorded as a block of access (I-0015, C-0054, T-0018).
 ## 0.14.0 (2026-12-07)
 
 - [neutral] H1 on a synthetic inclined disc (generator independent of the solver, 42 cells, calibrated): the extinction of 700 stars locates the vertical offset of the gas layer to 32 to 58 pc everywhere, the Doppler shift alone to 0.34 to 0.82 of a 0.3 kpc prior between azimuths of 30 and 75 degrees and not at all on the minor axis, and the two together are at most 5 percent narrower than the stars; the Doppler shift is a check of the dust-gas coupling (dust 0.15 kpc off the gas breaks the stellar posterior, coverage 0.36, not the velocity one). The velocity result is optimistic: the rotation curve and the non-circular motions are given to the solver (I-0014, C-0051 to C-0053).
