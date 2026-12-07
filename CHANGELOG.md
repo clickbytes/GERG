@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.19.0 (2026-12-07)
+
+- [neutral] The synthetic tables of the depth line regenerate byte for byte on the four CI runners (Ubuntu and Windows, Python 3.10 and 3.13, numpy 2.2.6 and 2.5.5); the CI now fails if a table changes (I-0019, C-0058).
 ## 0.18.0 (2026-12-07)
 
 - [neutral] A clean clone of the branch regenerated the synthetic tables of the depth line byte for byte in 14 and 18 seconds with numpy only; a two-page summary for an outside reader was written, its numbers checked against the records (I-0018, C-0057, docs/SUMMARY.md). One machine only.
