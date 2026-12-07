@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.17.0** · a research programme, not peer reviewed
+**Version 0.18.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 56: 5 assumed, 8 reported, 41 computed, 2 derived |
-| Questions | 3 open or proposed, of 19 |
+| Claims | 57: 5 assumed, 9 reported, 41 computed, 2 derived |
+| Questions | 2 open or proposed, of 19 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 17: 17 closed |
+| Iterations | 18: 18 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
-| Open tasks | 20, of which 9 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 29 neutral |
+| Open tasks | 21, of which 10 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 30 neutral |
 
 ## What has been overturned
 
@@ -78,6 +78,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0054](../claims/C-0054.md) · observation, computed · On 2026-12-07 the solver of I-0014 (300 truths per brick, seed 0) gave, at the sky position of each of the 23 PHAT bricks (centres from the median of rows of the star catalogues; deprojected with a position angle of 37.7 degrees, 77 degrees and 776 kpc), a wi…
 - [C-0055](../claims/C-0055.md) · observation, computed · On 2026-12-07 the method of iteration 0.13, unchanged, applied to 93 cells of 30 arcsec of PHAT brick 14 (azimuth -43 degrees, 13.5 kpc) gave a median reddening of 0.08 to 0.24 mag (median 0.13), with 9 cells at 0.2 mag or more: fewer than the 10 the rule req…
 - [C-0056](../claims/C-0056.md) · observation, computed · On 2026-12-07, with the 7 cells of azimuth 0 to 90 degrees of each of the 6 radii sharing one rotation amplitude fitted from the cells (300 draws of whole rings per radius), the median width of the velocity posterior in the 21 cells that had leverage in I-001…
+- [C-0057](../claims/C-0057.md) · observation, reported · On 2026-12-07 a clone of clickbytes/GERG (branch version/0.17) in an empty directory, with Python 3.14.7 and numpy 2.5.4 and without scipy, ran analysis/q0015/run.py --write (13.7 seconds) and analysis/q0018/run.py --write (17.9 seconds): the five tables q001…
 
 ## Open questions
 
@@ -85,7 +86,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0019](../questions/Q-0019.md) | Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer? | proposed | author | A clone into an empty directory; the commands and their times recorded; a byte comparison of the regenerated tables with the saved ones; a document docs/SUMMARY.md of at most two pages whose every number is in a claim r… |
 
 ## Iterations under way
 
@@ -102,9 +102,10 @@ None.
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
 - [T-0018](../tasks/T-0018.md) · work · needs access · Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints
 - [T-0022](../tasks/T-0022.md) · work · needs access · Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made
+- [T-0026](../tasks/T-0026.md) · work · needs person · A CI step that regenerates the synthetic tables of the depth line and compares them with git, to check byte equality on another machine
 
 ## Latest released changes
 
-**0.17.0 (2026-12-07)**
+**0.18.0 (2026-12-07)**
 
-- [neutral] The velocity leverage on the vertical offset of the gas in the synthetic disc survives a rotation amplitude fitted from the cells of a ring (widths 0.94 of those with a prior) and a coherent non-circular pattern of the same rms (coverage 0.915 against 0.897 for independent noise; the prediction expected lower); the combined posterior stays calibrated (I-0017, C-0056). A larger coherent amplitude, a warp and several HI components are not tested.
+- [neutral] A clean clone of the branch regenerated the synthetic tables of the depth line byte for byte in 14 and 18 seconds with numpy only; a two-page summary for an outside reader was written, its numbers checked against the records (I-0018, C-0057, docs/SUMMARY.md). One machine only.

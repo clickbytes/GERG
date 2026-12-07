@@ -27,6 +27,7 @@ Counted by iterations released locally (merge commits on `main`, nothing pushed,
 | 0.15 | released | I-0015, C-0054: where the velocity has leverage among the bricks; the cube not reached |
 | 0.16 | released | I-0016, C-0055: f_red in brick 14, not testable by the rule |
 | 0.17 | released | I-0017, C-0056: the velocity leverage survives a fitted amplitude and coherent motion |
+| 0.18 | released | I-0018, C-0057: reproduction from a clean clone; the two-page summary |
 
 ## 1. Overview
 

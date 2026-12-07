@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.17.0** · a research programme, not peer reviewed
+**Version 0.18.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -102,6 +102,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0054](../claims/C-0054.md) | In the footprint of PHAT the Doppler shift narrows the vertical offset of the gas below 0.7 of its prior at 6 of the 23 bricks and at best to 0.64, and bricks 13 and 15 have 0.90 and 0.81: the footprint lies mostly where the velocity has little leverage | observation | computed | unknown | not compared |
 | [C-0055](../claims/C-0055.md) | In brick 14, off the major axis on the far side, only 9 of 93 cells have a median reddening of 0.2 mag or more, so the reddened fraction cannot be tested there by the rule fixed in advance; the 9 agree with the model (mean difference 0.014) and over all cells the correlation with the model is negative | observation | computed | unknown | not compared |
 | [C-0056](../claims/C-0056.md) | With the rotation amplitude fitted from the cells of a ring, the velocity leverage on the vertical offset of the gas in the synthetic disc is not lost, with independent or with coherent non-circular motion of the same rms, and the posterior stays calibrated | observation | computed | unknown | not compared |
+| [C-0057](../claims/C-0057.md) | A clean clone of the branch version/0.17 regenerated the synthetic tables of the depth line byte for byte with Python and numpy only, in 14 and 18 seconds, on the machine where they were made | observation | reported | unknown | not compared |
 
 ## 3. What is open
 
@@ -111,4 +112,3 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0019](../questions/Q-0019.md) | Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer? | proposed | author | A clone into an empty directory; the commands and their times recorded; a byte comparison of the regenerated tables with the saved ones; a document docs/SUMMARY.md of at most two pages whose every number is in a claim r… |

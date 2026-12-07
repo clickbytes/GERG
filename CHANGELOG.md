@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.18.0 (2026-12-07)
+
+- [neutral] A clean clone of the branch regenerated the synthetic tables of the depth line byte for byte in 14 and 18 seconds with numpy only; a two-page summary for an outside reader was written, its numbers checked against the records (I-0018, C-0057, docs/SUMMARY.md). One machine only.
 ## 0.17.0 (2026-12-07)
 
 - [neutral] The velocity leverage on the vertical offset of the gas in the synthetic disc survives a rotation amplitude fitted from the cells of a ring (widths 0.94 of those with a prior) and a coherent non-circular pattern of the same rms (coverage 0.915 against 0.897 for independent noise; the prediction expected lower); the combined posterior stays calibrated (I-0017, C-0056). A larger coherent amplitude, a warp and several HI components are not tested.
