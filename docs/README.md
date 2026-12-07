@@ -15,6 +15,7 @@ The design of GERG, by subject. Start with [WORKFLOW.md](WORKFLOW.md) to work he
 | [METHODS.md](METHODS.md) | existing methods that recover depth or 3D structure from velocity data, with their stated limits (output of Q-0003) | current |
 | [LITERATURE.md](LITERATURE.md) | how searches and sources are recorded, the reading list, the searches still owed | current |
 | [UPSTREAM.md](UPSTREAM.md) | the author's other repositories: audit of 2026-12-06, role of each, test cases queued, when each may become a submodule | current (D-0003) |
+| [NEXT-STEPS.md](NEXT-STEPS.md) | the tree of the next steps of the Galactic Fingerprint, with the author's gates, the decision rules written before the results and the records that carry each node | current |
 | [SUMMARY.md](SUMMARY.md) | two pages for an outside reader: the question, what is known, what was done with the numbers, what is missing; every number from a claim record | current (I-0018 onward) |
 | [PROGRAMME-WINDOW.md](PROGRAMME-WINDOW.md) | the Galactic Fingerprint programme: the fingerprint of a region, the Window, branches A to I, the order and the boundaries (D-0015, D-0016) | current |
 | [PLAN.md](PLAN.md) | the iterations 0.1 to 0.8 in order, with the steps of each, the work between them, the plan after the narrowing of D-0014 (section 8) and its table of iterations 0.12 to 0.26 | current |

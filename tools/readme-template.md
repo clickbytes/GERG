@@ -28,7 +28,7 @@ flowchart TD
     D --> OUT
 ```
 
-The definition of the fingerprint, the order of the work and the boundaries are in [`docs/PROGRAMME-WINDOW.md`](docs/PROGRAMME-WINDOW.md). The decisions behind it are in [`decisions/`](decisions/README.md).
+The next steps, as a tree with the author's gates and the decision rules, are in [`docs/NEXT-STEPS.md`](docs/NEXT-STEPS.md). The definition of the fingerprint, the order of the work and the boundaries are in [`docs/PROGRAMME-WINDOW.md`](docs/PROGRAMME-WINDOW.md). The decisions behind it are in [`decisions/`](decisions/README.md).
 
 ## The branches
 
