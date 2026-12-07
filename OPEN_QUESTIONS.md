@@ -16,6 +16,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
+## Q-0025 · Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable?
+
+**Status:** proposed · **Needs:** person · [record](questions/Q-0025.md)
+
+**What would close it.** The queries and their counts and titles in a file of sources/searches, read by title (not by abstract), and C-0048 and the summary restated.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005

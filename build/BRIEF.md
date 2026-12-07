@@ -9,7 +9,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 64: 5 assumed, 16 reported, 41 computed, 2 derived |
-| Questions | 2 open or proposed, of 24 |
+| Questions | 3 open or proposed, of 25 |
 | Decisions | 13 in force, 1 superseded |
 | Iterations | 23: 23 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
@@ -93,6 +93,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
+| [Q-0025](../questions/Q-0025.md) | Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable? | proposed | person | The queries and their counts and titles in a file of sources/searches, read by title (not by abstract), and C-0048 and the summary restated. |
 
 ## Iterations under way
 
