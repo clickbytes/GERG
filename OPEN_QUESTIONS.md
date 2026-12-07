@@ -10,6 +10,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the map along the path; and the experiment of I-0008 rerun with those in place of the assumptions, with the outcome stated before the rerun.
 
+## Q-0012 · Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0012.md)
+
+**What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005

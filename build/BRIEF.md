@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 43: 5 assumed, 5 reported, 31 computed, 2 derived |
-| Questions | 1 open or proposed, of 11 |
+| Claims | 45: 5 assumed, 5 reported, 33 computed, 2 derived |
+| Questions | 2 open or proposed, of 12 |
 | Decisions | 12 in force, 1 superseded |
-| Iterations | 10: 1 running, 9 closed |
+| Iterations | 10: 10 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
-| Open tasks | 18, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 21 neutral |
+| Open tasks | 17, of which 7 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 22 neutral |
 
 ## What has been overturned
 
@@ -65,16 +65,19 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0041](../claims/C-0041.md) · computation, computed · In the mismatched world of I-0008 (scale height 0.95 kpc, dust layer 0.5 times the height of the stars, radial scale length 5.5 kpc along a line of sight at 45 degrees to the radius), the solver with the dust density known has for the bins M_G -2 to 2 a media…
 - [C-0042](../claims/C-0042.md) · computation, computed · With the luminosity function of the holdout sphere of C-0034 as the truth and everything else as in the third run, run once: matched world with the dust known, bright bins sd 0.041 to 0.148 dex, bias at most 0.015 dex, coverage 0.811 to 0.894; with the dust u…
 - [C-0043](../claims/C-0043.md) · computation, computed · On 2026-12-07 a script (analysis/q0010/check.py) recomputed 19 numbers typed in the statements of claims from the saved tables of I-0007 and I-0008; 16 were the same and 3 differed: the median extinction of the holdout (0.3075 rounded up), the range of the ra…
+- [C-0044](../claims/C-0044.md) · observation, computed · On 2026-12-07 the star catalogue of PHAT brick 15 (hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_..._v2_st.fits, 5,505,771 stars, SHA-256 in data/inputs.tsv) holds 105,732 stars within 40.6 arcseconds of the median position of the brick (RA 11.23811,…
+- [C-0045](../claims/C-0045.md) · observation, computed · In the aperture of C-0044 the counts per half magnitude in F475W (Vega) are 4,688 at 25.0, 9,448 at 25.5, 14,792 at 26.0, 17,584 at 26.5, 17,976 at 27.0, 14,646 at 27.5, 8,569 at 28.0 and 4,640 at 28.5: the differential counts peak at 27.0 to 27.5 and have fa…
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
+| [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
 
 ## Iterations under way
 
-- [I-0010](../iterations/I-0010.md) · running · Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? · on Q-0011
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -85,10 +88,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [T-0009](../tasks/T-0009.md) · work · needs author · Confirm that GENESIS is the predecessor of BABE and not a separate repository
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
-- [T-0021](../tasks/T-0021.md) · work · needs author · Rename the project to GERG with an acronym that refers to the galaxy, and make the first push to the public repository clickbytes/GERG
 
 ## Latest released changes
 
-**0.9.0 (2026-12-07)**
+**0.10.0 (2026-12-07)**
 
-- [neutral] Consolidation at 0.9: three of 19 typed numbers corrected against their tables (C-0043); six assumptions listed as untested against real data; the next iteration will test the dust density before the hierarchical posterior (D-0012). Nothing new is claimed about M31 (I-0009, reviews/2026-12-07-consolidation-0.9.md).
+- [neutral] First contact of the frame with a real catalogue: in an aperture of 81 arcseconds at the centre of PHAT brick 15 (about 10.6 kpc deprojected) there are 0.465 of the stars the frame of the Synthetic Observer predicts (outcome 2 of the prediction, by 0.035), at every magnitude, so the deficit is population, dust or thickness and not completeness; the turnover of the counts is at F475W 27.0 to 27.5 (I-0010, C-0044, C-0045). The release workflow now installs numpy. One brick, one aperture; the limit of I-0008 is to be restated with measured quantities before it is quoted for M31.
+- [neutral] The programme is renamed GERG, the Galactic Environment Reconstruction Gauge, at the repository clickbytes/GERG; the package is `gerg` (D-0013). Records of what was decided before keep the old name.

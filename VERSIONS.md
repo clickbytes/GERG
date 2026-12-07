@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.10.0 | 2026-12-07 | [I-0010](iterations/I-0010.md) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | 1. | no | neutral | [v0.10.0](https://github.com/clickbytes/GERG/tree/v0.10.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-07 | [I-0009](iterations/I-0009.md) | Q-0010 What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? | 1. | no | neutral | [v0.9.0](https://github.com/clickbytes/GERG/tree/v0.9.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.9.0) |
 | 0.8.0 | 2026-12-07 | [I-0008](iterations/I-0008.md) | Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | 1. | no | neutral | [v0.8.0](https://github.com/clickbytes/GERG/tree/v0.8.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.8.0) |
 | 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | 1. | no | neutral | [v0.7.0](https://github.com/clickbytes/GERG/tree/v0.7.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.7.0) |
@@ -16,4 +17,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0003 Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | 1. | no | neutral | [v0.2.0](https://github.com/clickbytes/GERG/tree/v0.2.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0002 Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | 1. | yes | neutral | [v0.1.0](https://github.com/clickbytes/GERG/tree/v0.1.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.1.0) |
 
-In progress: version 0.10.0, on the branch `version/0.10`; not released.
+No version is in progress.
