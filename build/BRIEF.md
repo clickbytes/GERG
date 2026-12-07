@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.20.0** · a research programme, not peer reviewed
+**Version 0.21.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 59: 5 assumed, 11 reported, 41 computed, 2 derived |
-| Questions | 3 open or proposed, of 22 |
+| Claims | 60: 5 assumed, 12 reported, 41 computed, 2 derived |
+| Questions | 2 open or proposed, of 22 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 20: 20 closed |
-| Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
+| Iterations | 21: 21 closed |
+| Sources | 29: 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 21, of which 10 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 32 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 33 neutral |
 
 ## What has been overturned
 
@@ -81,6 +81,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0057](../claims/C-0057.md) · observation, reported · On 2026-12-07 a clone of clickbytes/GERG (branch version/0.17) in an empty directory, with Python 3.14.7 and numpy 2.5.4 and without scipy, ran analysis/q0015/run.py --write (13.7 seconds) and analysis/q0018/run.py --write (17.9 seconds): the five tables q001…
 - [C-0058](../claims/C-0058.md) · observation, reported · On 2026-12-07, in the run of the CI on the branch version/0.19 (run 47737613182 of clickbytes/GERG), the step that runs analysis/q0015/run.py --write and analysis/q0018/run.py --write and then `git diff --exit-code -- analysis/results` succeeded on all four r…
 - [C-0059](../claims/C-0059.md) · observation, reported · Section 5.3 of Dalcanton et al. 2023 (arXiv 2304.08613, read in full on 2026-12-07 from the PDF text): 'In the future, it should be possible to create a full 3-D tomographic model of M31 by combining the detailed structure of the reddening map with a Braun (1…
+- [C-0060](../claims/C-0060.md) · observation, reported · Abstract of arXiv 2010.11181: the dust lies on the near side of the stars by 3.22 (+1.69, -1.44) kpc, with a reddened fraction of 73 percent and a stellar FWHM of about 11.3 kpc. Section 4: 'lines of constant fRED indicate that the closer the dust layer is to…
 
 ## Open questions
 
@@ -88,7 +89,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0022](../questions/Q-0022.md) | Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics? | proposed | person | The abstract, section 4 and section 5 read, and C-0048 and the summary restated. |
 
 ## Iterations under way
 
@@ -109,6 +109,6 @@ None.
 
 ## Latest released changes
 
-**0.20.0 (2026-12-07)**
+**0.21.0 (2026-12-07)**
 
-- [neutral] Full reading of the tomography section of PHAT XX and the method of Murray et al.: the combination with HI data is proposed there as future work, and an SMC precedent for the offset from dust and stars is named; novelty narrowed (I-0020, C-0059, T-0027).
+- [neutral] The SMC study of the dust-star offset (Yanchulova Merica-Jones et al. 2021) read in part: it anticipates the stellar-only part of the programme, with its degeneracy with stellar depth, and uses no gas kinematics (I-0021, C-0060).

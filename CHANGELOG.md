@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.21.0 (2026-12-07)
+
+- [neutral] The SMC study of the dust-star offset (Yanchulova Merica-Jones et al. 2021) read in part: it anticipates the stellar-only part of the programme, with its degeneracy with stellar depth, and uses no gas kinematics (I-0021, C-0060).
 ## 0.20.0 (2026-12-07)
 
 - [neutral] Full reading of the tomography section of PHAT XX and the method of Murray et al.: the combination with HI data is proposed there as future work, and an SMC precedent for the offset from dust and stars is named; novelty narrowed (I-0020, C-0059, T-0027).
