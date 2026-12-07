@@ -1,0 +1,38 @@
+{
+ "task": "T-0032",
+ "date": "2026-12-07",
+ "index": "NASA ADS, api.adsabs.harvard.edu, token read from ~/.ads_token, never written",
+ "fields": [
+  "bibcode",
+  "first_author",
+  "year",
+  "title",
+  "abstract",
+  "citation_count"
+ ],
+ "rows_per_query": 10,
+ "queries": {
+  "galactic habitable zone, by radius": "abs:\"galactic habitable zone\" year:2001-2026",
+  "galactic habitable zone, supernovae": "abs:\"habitable zone\" abs:\"supernova\" abs:\"galaxy\" year:2001-2026",
+  "galactic habitable zone, metallicity": "abs:\"habitable\" abs:\"metallicity\" abs:\"galactic\" abs:\"radius\" year:2001-2026",
+  "solar analogues in external galaxies": "abs:\"solar analogues\" abs:\"external galaxies\" year:2010-2026",
+  "solar twins and galactic environment": "abs:\"solar twin\" abs:\"galactic environment\" year:2010-2026",
+  "environment similarity of star-forming regions": "abs:\"similar environments\" abs:\"star-forming\" abs:\"galaxies\" year:2010-2026",
+  "Milky Way analogues, Andromeda analogues": "abs:\"Milky Way analogues\" abs:\"Andromeda\" year:2015-2026",
+  "Andromeda stellar populations and metallicity map": "abs:\"Andromeda\" abs:\"metallicity\" abs:\"stellar populations\" year:2015-2026"
+ },
+ "classification": {
+  "covered": "an abstract states that it compares regions of galaxies on habitability or environment similarity with a stated measure, and that the measure accounts for observational distortion (inclination, dust, resolution)",
+  "partly": "an abstract compares regions or galaxies on habitability or environment, without a distortion accounted for, or treats the distortion without the comparison",
+  "none": "no abstract of the ten does either"
+ },
+ "prediction": {
+  "expected_covered_by_branch": "partly for the galactic habitable zone (Gonzalez, Lineweaver: a regional idea, mostly in the Milky Way, from models rather than data with distortions); none for a comparison of M31 regions under distortion (the same gap as I-0028)",
+  "probabilities": {
+   "covered": 0.1,
+   "partly": 0.6,
+   "none": 0.3
+  }
+ },
+ "note": "Predicted from memory of the field before any query. The classification is the agent's reading of abstracts only."
+}
