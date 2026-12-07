@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.24.0 (2026-12-07)
+
+- [neutral] NASA ADS searched: no title among the citations of PHAT XX, Murray et al. and Yanchulova Merica-Jones et al. places the gas of an inclined disc in depth from extinction and velocity; shallow, by title (I-0024, C-0065).
 ## 0.23.0 (2026-12-07)
 
 - [neutral] A tilted-ring model of the real HI of M31 (rings fitted outside the footprint) lowers the model error to 10.9 km/s and shows the velocity disagreeing with the stars in 6 of 45 cells in one patch of brick 15; the earlier agreement was model-dependent (I-0023, C-0063, C-0064).
