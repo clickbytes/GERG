@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 50: 5 assumed, 8 reported, 35 computed, 2 derived |
-| Questions | 3 open or proposed, of 15 |
+| Claims | 53: 5 assumed, 8 reported, 38 computed, 2 derived |
+| Questions | 2 open or proposed, of 15 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 14: 1 running, 13 closed |
+| Iterations | 14: 14 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
-| Open tasks | 19, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 25 neutral |
+| Open tasks | 20, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 26 neutral |
 
 ## What has been overturned
 
@@ -72,6 +72,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0048](../claims/C-0048.md) · observation, reported · In five recorded searches of 2026-12-07 (sources/searches/2026-12-07-*.md, a general web search with about ten hits each, and extended mode) and in the abstracts and parts read of S-0015, S-0024, S-0025, S-0026, S-0027 and S-0028, no work was found that assig…
 - [C-0049](../claims/C-0049.md) · observation, reported · Dalcanton et al. 2023 (PHAT XX) define f_red = Sigma_behind / (Sigma_in front + Sigma_behind), the fraction of red giant branch stars that lie behind the dust layer of M31, measured per pixel of about 25 pc from the F110W-F160W colour-magnitude diagram; it va…
 - [C-0050](../claims/C-0050.md) · observation, computed · On 2026-12-07 the fit of analysis/q0014/fred.py to the F110W-F160W colour of red giants (F160W 19.5 to 21.5) in 147 cells of 30 arcsec of PHAT brick 15 gave f_red between 0.26 and 0.68 (median 0.51); the model of C-0049 (h_r 5.5 kpc, h_z 0.77 kpc, 77 degrees,…
+- [C-0051](../claims/C-0051.md) · observation, computed · On 2026-12-07, with 300 truths per cell drawn from the priors (z_g, thickness, rotation amplitude) in 42 cells of a disc at 77 degrees (radius 4 to 14 kpc, azimuth 0 to 90 degrees), the 90 percent interval of the posterior of z_g held the truth in 0.80 to 0.9…
+- [C-0052](../claims/C-0052.md) · observation, computed · On 2026-12-07 in 42 cells (analysis/results/q0015.csv), with a prior of 0.3 kpc and the width as the median posterior sd over 300 draws: the velocity alone gave 0.999 of the prior on the minor axis (azimuth 90, where the velocity is zero whatever the height),…
+- [C-0053](../claims/C-0053.md) · observation, computed · On 2026-12-07, in the same 42 cells with the dust screen placed at z_g plus a random offset of standard deviation 0.15 kpc (control N1, seed 1), the mean coverage of the 90 percent interval was 0.362 for the stars alone, 0.367 for both and 0.888 for the veloc…
 
 ## Open questions
 
@@ -79,11 +82,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0015](../questions/Q-0015.md) | On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable? | proposed | data | A prediction fixed before the run; a map of the width of each posterior over radius and azimuth; coverage on truths drawn from the priors; negative controls (dust decoupled from the gas; no data), with the first run kep… |
 
 ## Iterations under way
 
-- [I-0014](../iterations/I-0014.md) · running · On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable? · on Q-0015
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -98,6 +100,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.13.0 (2026-12-07)**
+**0.14.0 (2026-12-07)**
 
-- [neutral] Gate A3 of the depth line passed in a weak form: a two-component fit of the colour of red giants in 147 cells of PHAT brick 15 gives a reddened fraction that follows the geometry of a thick disc at 77 degrees within 0.12 in the 36 cells with enough reddening; the brick lies on the major axis, where the model varies little, so the test has little leverage (I-0013, C-0050).
+- [neutral] H1 on a synthetic inclined disc (generator independent of the solver, 42 cells, calibrated): the extinction of 700 stars locates the vertical offset of the gas layer to 32 to 58 pc everywhere, the Doppler shift alone to 0.34 to 0.82 of a 0.3 kpc prior between azimuths of 30 and 75 degrees and not at all on the minor axis, and the two together are at most 5 percent narrower than the stars; the Doppler shift is a check of the dust-gas coupling (dust 0.15 kpc off the gas breaks the stellar posterior, coverage 0.36, not the velocity one). The velocity result is optimistic: the rotation curve and the non-circular motions are given to the solver (I-0014, C-0051 to C-0053).

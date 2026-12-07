@@ -26,6 +26,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0019](tasks/T-0019.md) · Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values · needs data · raised in 0.7.0
 - [T-0020](tasks/T-0020.md) · Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade · needs data · raised in 0.8.0
 - [T-0024](tasks/T-0024.md) · A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison · needs data · raised in 0.13.0
+- [T-0025](tasks/T-0025.md) · A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains · needs data · raised in 0.14.0
 
 ## Work that needs someone or something outside
 
