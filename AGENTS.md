@@ -4,6 +4,8 @@ Whoever you are, a person or an agent, read this before changing anything. Why e
 
 ## Start or resume a session
 
+Read [FINDINGS.md](FINDINGS.md) first: what is known, what is not, and what must happen before anything leaves the repository (novelty is `unknown`; C1 and C2 are the author's; an agent never sends or publishes).
+
 1. Read [build/BRIEF.md](build/BRIEF.md). It is generated, it holds the state in computed numbers, and it leads with what has already been overturned.
 2. Run `python research.py work`. It lists what the project can do unaided (`data`) apart from what waits for the author or for someone outside.
 3. Inspect `git status --short --branch` and compare it with what you were told. If the branch has moved, read the intervening commits before repeating work. Preserve other contributors' edits.
