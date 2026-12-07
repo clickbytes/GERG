@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.17.0** · a research programme, not peer reviewed
+**Version 0.18.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 56: 5 assumed, 8 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 19 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 17: 17 closed |
+| Iterations | 18: 1 running, 17 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 9 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 29 neutral |
@@ -89,7 +89,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0018](../iterations/I-0018.md) · running · Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer? · on Q-0019
 
 ## What waits for a decision or for someone outside
 

@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.17.0**, released 2026-12-07.
+**Version 0.18.0**, in progress, draft: this is not a release. The last released version is 0.17.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0018](questions/Q-0018.md) How much of the leverage of the Doppler shift on the vertical offset of the gas survives when the rotation amplitude is fitted from the cells of a ring and the non-circular motions are coherent between cells?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0018](iterations/I-0018.md) Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer? · running · on the branch `version/0.18`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.18`
+  - To be worked on the branch `version/0.19`
 
 ## What has been overturned
 
