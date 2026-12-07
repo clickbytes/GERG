@@ -16,6 +16,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
+## Q-0016 · In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable?
+
+**Status:** proposed · **Needs:** access · [record](questions/Q-0016.md)
+
+**What would close it.** A table of the 23 bricks with deprojected radius, azimuth, and the width of the posterior from the velocity and from the stars, predicted before it is computed; and a recorded attempt to reach the cube, with what was found at each address.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
