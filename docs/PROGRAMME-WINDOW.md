@@ -51,7 +51,7 @@ Written from the memory of the agent, not checked against the literature (iterat
 
 ## What the literature says (I-0028, C-0071)
 
-Abstracts of 27 ADS queries, ten works each. A and B: none found. C and D: partly. E to I: covered. Each field has its own tool for its own distortion; a common scale was not found, which is the gap of branch B and possibly a gap of no use. Go for B, then A and C; go with caution for D; E to I only as cross-checks.
+Abstracts of 35 ADS queries, ten works each (I-0028, T-0032). A: partly covered, since the galactic habitable zone has been applied to M31 by chemical evolution models (Spitoni et al. 2014, C-0072); the survival of such a comparison under observational distortion is not found. B: none found, only per-domain tools. C and D: partly. E to I: covered. Each field has its own tool for its own distortion; a common scale was not found, which is the gap of branch B and possibly a gap of no use. Go for B, then A (on the observational part) and C; go with caution for D; E to I only as cross-checks.
 
 ## Order
 

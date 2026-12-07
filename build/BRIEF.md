@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 71: 5 assumed, 23 reported, 41 computed, 2 derived |
+| Claims | 72: 5 assumed, 24 reported, 41 computed, 2 derived |
 | Questions | 11 open or proposed, of 37 |
 | Decisions | 15 in force, 1 superseded |
 | Iterations | 28: 28 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 21, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 41 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 42 neutral |
 
 ## What has been overturned
 
@@ -93,6 +93,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0069](../claims/C-0069.md) · observation, reported · On 2026-12-07, post hoc, with the same decomposition as C-0068 (analysis/q0027/run.py --rule strongest, analysis/results/q0027_strongest.csv): the share of cells consistent with the stars was 0.756 (34 of 45); the patch still had 3 of 5 consistent; the other…
 - [C-0070](../claims/C-0070.md) · observation, reported · On 2026-12-07 the abstracts of 2025ApJ...982...33L, 2026ApJ..1004...17L, 2025ApJ...978..144Y, 2026ApJ..1000...50R and 2023AAS...24126908Y were fetched from NASA ADS and read: Scylla IV and the SMIDGE catalogue compare extinction with the HI column density wit…
 - [C-0071](../claims/C-0071.md) · observation, reported · On 2026-12-07, with the manifests analysis/q0028/manifest.json (14 queries, first pass) and manifest2.json (13 broader queries, second pass, written after the first returned 0 to 2 works for most branches), the ten most cited works per query were read as abst…
+- [C-0072](../claims/C-0072.md) · observation, reported · On 2026-12-07, with analysis/t0032/manifest.json (eight queries, ten most cited each, 60 rows; prediction written before the query: covered 10 percent, partly 60, none 30; outcome partly). Spitoni, Matteucci et al. 2014 (2014MNRAS.440.2588S): 'the galactic ha…
 
 ## Open questions
 
