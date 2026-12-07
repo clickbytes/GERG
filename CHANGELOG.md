@@ -6,6 +6,7 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Public disc data for branch C were read (DSHARP release page and exoALMA data page; one DSHARP image with its checksum) and five benchmark cases for branch D were listed (T-0034, T-0035, S-0032, S-0033).
 ## 0.29.0 (2026-12-07)
 
 - [neutral] The Window has a first version: five operators with adjoints and a survival measure that reproduces the 135 widths of the M31 depth work; a ranking of two distortions on one case (I-0029, C-0075, C-0076).

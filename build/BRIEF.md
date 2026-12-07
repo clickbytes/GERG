@@ -12,9 +12,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Questions | 10 open or proposed, of 37 |
 | Decisions | 15 in force, 1 superseded |
 | Iterations | 29: 29 closed |
-| Sources | 31: 2 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
-| Open tasks | 22, of which 10 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 45 neutral |
+| Sources | 33: 2 fulltext, 7 abstract, 10 extract, 3 secondary, 11 not read |
+| Open tasks | 21, of which 9 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 46 neutral |
 
 ## What has been overturned
 
@@ -128,7 +128,6 @@ None.
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
 - [T-0031](../tasks/T-0031.md) · work · needs person · Find the paper behind the AAS 241 abstract of Yanchulova Merica-Jones (2023, BEAST fits and 3-D structure of SMC, LMC, M31 and M33) and read whether it places the gas of M31 in depth
-- [T-0034](../tasks/T-0034.md) · work · needs access · Obtain the public ALMA disc data for branch C (DSHARP and exoALMA), check their licences, and record their checksums in data/inputs.tsv
 - [T-0035](../tasks/T-0035.md) · work · needs access · List the published transmission spectra with and without haze for the benchmark of branch D (Q-0032), with the source and licence of each, from MAST or the journal
 
 ## Latest released changes

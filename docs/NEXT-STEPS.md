@@ -46,6 +46,8 @@ flowchart TD
 
 - **0.29 done on 2026-12-07 (I-0029, C-0075, C-0076):** gate G1 holds (the measure reproduces the 135 widths of C-0062 to within 0.0005); a first ranking of two distortions on one case; the tree goes on to 0.30.
 
+- **T-0034 done for the pilot, T-0035 first look, on 2026-12-07 (S-0032, S-0033):** the DSHARP page (no licence stated, cite DSHARP I) and the exoALMA page (public, cite exoALMA I and II) were read; one DSHARP image is downloaded with its checksum; five benchmark cases are listed for branch D, their data and licences not yet checked.
+
 ## Nodes, in the order of the work
 
 | Node | Owner | What it needs | Record | Gate to pass |
