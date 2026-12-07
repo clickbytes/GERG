@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.17.0 (2026-12-07)
+
+- [neutral] The velocity leverage on the vertical offset of the gas in the synthetic disc survives a rotation amplitude fitted from the cells of a ring (widths 0.94 of those with a prior) and a coherent non-circular pattern of the same rms (coverage 0.915 against 0.897 for independent noise; the prediction expected lower); the combined posterior stays calibrated (I-0017, C-0056). A larger coherent amplitude, a warp and several HI components are not tested.
 ## 0.16.0 (2026-12-07)
 
 - [neutral] The off-axis test of the reddened fraction could not be made as fixed: in PHAT brick 14 (far side, 13.5 kpc) only 9 of 93 cells have enough reddening (rule: 10); the 9 agree with the geometric model (I-0016, C-0055). Where the model has leverage PHAT has little dust, so the gate rests on the weak reproduction of brick 15.

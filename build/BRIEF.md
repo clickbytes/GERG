@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 55: 5 assumed, 8 reported, 40 computed, 2 derived |
-| Questions | 3 open or proposed, of 18 |
+| Claims | 56: 5 assumed, 8 reported, 41 computed, 2 derived |
+| Questions | 2 open or proposed, of 18 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 17: 1 running, 16 closed |
+| Iterations | 17: 17 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 9 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 28 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 29 neutral |
 
 ## What has been overturned
 
@@ -77,6 +77,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0053](../claims/C-0053.md) · observation, computed · On 2026-12-07, in the same 42 cells with the dust screen placed at z_g plus a random offset of standard deviation 0.15 kpc (control N1, seed 1), the mean coverage of the 90 percent interval was 0.362 for the stars alone, 0.367 for both and 0.888 for the veloc…
 - [C-0054](../claims/C-0054.md) · observation, computed · On 2026-12-07 the solver of I-0014 (300 truths per brick, seed 0) gave, at the sky position of each of the 23 PHAT bricks (centres from the median of rows of the star catalogues; deprojected with a position angle of 37.7 degrees, 77 degrees and 776 kpc), a wi…
 - [C-0055](../claims/C-0055.md) · observation, computed · On 2026-12-07 the method of iteration 0.13, unchanged, applied to 93 cells of 30 arcsec of PHAT brick 14 (azimuth -43 degrees, 13.5 kpc) gave a median reddening of 0.08 to 0.24 mag (median 0.13), with 9 cells at 0.2 mag or more: fewer than the 10 the rule req…
+- [C-0056](../claims/C-0056.md) · observation, computed · On 2026-12-07, with the 7 cells of azimuth 0 to 90 degrees of each of the 6 radii sharing one rotation amplitude fitted from the cells (300 draws of whole rings per radius), the median width of the velocity posterior in the 21 cells that had leverage in I-001…
 
 ## Open questions
 
@@ -84,11 +85,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0018](../questions/Q-0018.md) | How much of the leverage of the Doppler shift on the vertical offset of the gas survives when the rotation amplitude is fitted from the cells of a ring and the non-circular motions are coherent between cells? | proposed | data | A prediction fixed before the run; widths and coverage per cell for the two conditions against I-0014; the first run kept. |
 
 ## Iterations under way
 
-- [I-0017](../iterations/I-0017.md) · running · How much of the leverage of the Doppler shift on the vertical offset of the gas survives when the rotation amplitude is fitted from the cells of a ring and the non-circular motions are coherent between cells? · on Q-0018
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -104,6 +104,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.16.0 (2026-12-07)**
+**0.17.0 (2026-12-07)**
 
-- [neutral] The off-axis test of the reddened fraction could not be made as fixed: in PHAT brick 14 (far side, 13.5 kpc) only 9 of 93 cells have enough reddening (rule: 10); the 9 agree with the geometric model (I-0016, C-0055). Where the model has leverage PHAT has little dust, so the gate rests on the weak reproduction of brick 15.
+- [neutral] The velocity leverage on the vertical offset of the gas in the synthetic disc survives a rotation amplitude fitted from the cells of a ring (widths 0.94 of those with a prior) and a coherent non-circular pattern of the same rms (coverage 0.915 against 0.897 for independent noise; the prediction expected lower); the combined posterior stays calibrated (I-0017, C-0056). A larger coherent amplitude, a warp and several HI components are not tested.
