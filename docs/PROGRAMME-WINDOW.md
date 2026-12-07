@@ -1,6 +1,6 @@
 # Programme proposal: the Window (translation of what is seen)
 
-**Status: proposal.** Not a decision; it changes the scope of D-0014 and needs the author's decision (a decision record with `formulation: changed`) before any iteration runs. Written 2026-12-07 after a conversation in which the author asked for A to D to be planned together, with the data widened if needed, as a tool or a method.
+**Status: adopted as the overarching aim by D-0015 (2026-12-07).** Each branch still needs its literature search and go or no-go before any iteration builds on it. Written after a conversation in which the author asked for A to D to be planned together, with the data widened if needed, as a tool or a method, and then for the whole to be set against what astronomy, astrobiology and cosmology know and lack.
 
 ## Title
 
@@ -28,6 +28,18 @@ The M31 depth work (D-0014, C-0050 to C-0070) is the first worked instance: exti
 | B | Q-0030: distortions on one scale | the method | none; the library and its tests |
 | C | Q-0031: discs as the proving ground | validation where the truth is known | ALMA discs, a dust-disc transfer code |
 | D | Q-0032: limits of detectability | the boundary | published spectra with and without haze |
+
+## The tracks E to I: cross-checks in cosmology and astrobiology
+
+Written from the memory of the agent, not checked against the literature (iteration 0.28 checks it). A track is a place where the same chain, a known truth through named distortions and a measure of survival, may be shown.
+
+| Track | Question | Distortion | Where astronomy has a gap | Risk |
+| --- | --- | --- | --- | --- |
+| E, Q-0033 | cosmic shear | lensing, point-spread, blending | calibration of the shear, effect of baryons | crowded field; a cross-check of method only |
+| F, Q-0034 | foreground separation (microwave background, 21 cm) | dust, synchrotron | dust against signal, a degeneracy like ours | crowded; a cross-check only |
+| G, Q-0035 | the distance ladder | crowding, extinction | systematics of the calibrators, the Hubble tension | the most contested field |
+| H, Q-0036 | Earth as a pixel | reduction to one point, phase, inclination | what survives of a known state | idea studied; novelty only in the common scale |
+| I, Q-0037 | exoplanet transmission spectra | haze, cloud, stellar contamination | degeneracy of haze and composition; disputed detections | benchmark for D |
 
 ## Order
 
