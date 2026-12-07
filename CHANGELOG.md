@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.29.0 (2026-12-07)
+
+- [neutral] The Window has a first version: five operators with adjoints and a survival measure that reproduces the 135 widths of the M31 depth work; a ranking of two distortions on one case (I-0029, C-0075, C-0076).
 - [neutral] The Gaia vector of the Sun's neighbourhood was intersected with what PHAT and LGLBS give in M31: three feature groups are comparable now and 7.9 percent of the Sun's stars would be visible (T-0036, C-0074).
 - [neutral] The full text of Spitoni et al. 2014 was read: its habitable-zone calculation for M31 has no observational distortion, so the observational part of branch A stays open (T-0033, C-0073, S-0031).
 - [neutral] The galactic habitable zone of M31 has been computed by chemical evolution models (Spitoni et al. 2014); branch A is partly covered, its observational part open (T-0032, C-0072).

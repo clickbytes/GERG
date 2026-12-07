@@ -22,12 +22,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** The rank correlation of recovered against true similarity, with an interval, for the model galaxy and then for the M31 data already held (PHAT, LGLBS); the point at which the ranking breaks, and a statement of which regions look different only because of the observation.
 
-## Q-0030 · B: can the distortions of an observation be put on one scale, as the share of the state that survives them, so that they can be ranked and compared across scales?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0030.md)
-
-**What would close it.** A table: distortion, scale, survival measure with its interval, and the conditions of the test; one common library of operators with a test of each (the dot-product test of docs/NATIVE.md for the linear ones).
-
 ## Q-0031 · C: can resolved protoplanetary discs serve as the proving ground of the translation, by simulating them and moving them to the distance and inclination of a galaxy?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0031.md)
@@ -98,3 +92,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0026](questions/Q-0026.md) · Do the line profiles in the LGLBS cube of M31 show, in the five cells of the patch of PHAT brick 15 at 10 to 11 kpc where the velocity disagrees with the stars (C-0064), a second component or a shifted peak that the other 40 footprint cells do not show? · answered by I-0025
 - [Q-0027](questions/Q-0027.md) · After a one- or two-Gaussian decomposition of the aperture spectra of the 45 footprint cells, does the velocity of the disc component still disagree with the offset from the stars in the patch of brick 15, and does the leverage of brick 14 survive? · answered by I-0026
 - [Q-0028](questions/Q-0028.md) · Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? · answered by I-0027
+- [Q-0030](questions/Q-0030.md) · B: can the distortions of an observation be put on one scale, as the share of the state that survives them, so that they can be ranked and compared across scales? · answered by I-0029

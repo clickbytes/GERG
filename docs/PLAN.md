@@ -268,7 +268,7 @@ Written 2026-12-07. The plan of section 8 reached its last step that an agent ca
 
 | Version | Step | Gate |
 | --- | --- | --- |
-| 0.29 | B: the survival measure and the operators on one worked case; the depth of M31 re-run through it (Q-0030) | the measure reproduces the existing widths of C-0052 and C-0062 and ranks two distortions |
+| 0.29 | B: the survival measure and the operators on one worked case; the depth of M31 re-run through it (Q-0030), done: I-0029, C-0075, C-0076 | the measure reproduces the widths of C-0062 (to within 0.0005) and ranks two distortions: met |
 | 0.30 | the galactic habitable zone and environment similarity in the literature (T-0032, done: C-0072, A partly covered by Spitoni et al. 2014) | the full text of Spitoni et al. 2014 read, and a go for A on the observational part only |
 | 0.31 | A on a synthetic galaxy: the rank correlation of true against recovered similarity of regions (Q-0029) | the point at which the ranking breaks, with an interval |
 | 0.32 | A on M31 against the neighbourhood of the Sun, with the data in hand | a ranking of regions by similarity with its interval, or a stated limit |

@@ -18,6 +18,10 @@ The work is narrowed to one question (D-0014): how deep the HI gas of M31 lies r
 - Which line is the disc in brick 14 (T-0030).
 - The licence of the LGLBS data (not stated in the material read).
 
+## The instrument
+
+The Window exists in a first version (I-0029): `src/gerg/window/`, five operators with the dot-product test and a survival measure that reproduces the widths of the M31 depth work (C-0075), with a first ranking of two distortions on one case (C-0076).
+
 ## The tree of next steps
 
 [docs/NEXT-STEPS.md](docs/NEXT-STEPS.md) draws every next step as a tree, with the decision rules written before the results and the two author gates (C1, C2).
