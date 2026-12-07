@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 73: 5 assumed, 25 reported, 41 computed, 2 derived |
+| Claims | 74: 5 assumed, 25 reported, 42 computed, 2 derived |
 | Questions | 11 open or proposed, of 37 |
 | Decisions | 15 in force, 1 superseded |
 | Iterations | 28: 28 closed |
 | Sources | 31: 2 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
-| Open tasks | 23, of which 10 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 43 neutral |
+| Open tasks | 22, of which 10 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 44 neutral |
 
 ## What has been overturned
 
@@ -95,6 +95,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0071](../claims/C-0071.md) · observation, reported · On 2026-12-07, with the manifests analysis/q0028/manifest.json (14 queries, first pass) and manifest2.json (13 broader queries, second pass, written after the first returned 0 to 2 works for most branches), the ten most cited works per query were read as abst…
 - [C-0072](../claims/C-0072.md) · observation, reported · On 2026-12-07, with analysis/t0032/manifest.json (eight queries, ten most cited each, 60 rows; prediction written before the query: covered 10 percent, partly 60, none 30; outcome partly). Spitoni, Matteucci et al. 2014 (2014MNRAS.440.2588S): 'the galactic ha…
 - [C-0073](../claims/C-0073.md) · observation, reported · On 2026-12-07 the full text of arXiv:1403.2268 (12 pages) was read. The probability P_GHZ(R,t) of a star hosting an Earth-like planet that survives nearby supernovae is computed for rings 2 kpc wide, from models of the chemical evolution of the Milky Way (S2I…
+- [C-0074](../claims/C-0074.md) · computation, computed · On 2026-12-07, with analysis/t0036/manifest.json (rules and prediction frozen before the script) and analysis/t0036/run.py, applied to the reference sphere of analysis/results/q0005.csv (Gaia DR3, 500 light-years, I-0007): the distance modulus of M31 at 776 k…
 
 ## Open questions
 

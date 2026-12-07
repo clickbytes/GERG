@@ -1,0 +1,24 @@
+layer,feature,value,uncertainty,status,in_m31,rule
+stars,density M_G<8 (stars per pc3),0.0144432,3.09e-05,measured,replaced,not comparable as a single number; replaced by the sum of the visible luminosity-function bins
+stars,"luminosity function, M_G -2 to -1 (stars per pc3)",1.37166e-05,9.53e-07,measured,visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G -1 to 0 (stars per pc3)",4.26739e-05,1.68e-06,measured,visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G 0 to 1 (stars per pc3)",0.000169635,3.35e-06,measured,visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G 1 to 2 (stars per pc3)",0.000256971,4.13e-06,measured,visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G 2 to 3 (stars per pc3)",0.00065515,6.59e-06,measured,visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G 3 to 4 (stars per pc3)",0.00152075,1e-05,measured,partly visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G 4 to 5 (stars per pc3)",0.00224157,1.22e-05,measured,not visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G 5 to 6 (stars per pc3)",0.00282237,1.37e-05,measured,not visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G 6 to 7 (stars per pc3)",0.00311957,1.44e-05,measured,not visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+stars,"luminosity function, M_G 7 to 8 (stars per pc3)",0.0035972,1.54e-05,measured,not visible,visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible
+kinematics,velocity dispersion U (km/s),36.1748,0.0898,measured,not comparable,not comparable: PHAT has no stellar velocities; the HI dispersion of LGLBS is a different tracer
+kinematics,velocity dispersion V (km/s),26.8352,0.136,measured,not comparable,not comparable: PHAT has no stellar velocities; the HI dispersion of LGLBS is a different tracer
+kinematics,velocity dispersion W (km/s),19.0731,0.0529,measured,not comparable,not comparable: PHAT has no stellar velocities; the HI dispersion of LGLBS is a different tracer
+dust,median extinction A_G (mag),0.0712,0.000279,inferred,partly comparable,"partly comparable: Gaia gives the median A_G inside a sphere, PHAT gives the column through the disc to RGB stars"
+chemistry,median [M/H] (dex),-0.0956,0.000842,inferred,comparable,"comparable: [M/H] from GSP-Phot against [M/H] from BEAST fits of PHAT, both inferred and model dependent"
+history,star formation history,,,unknown,sun side unknown,Sun side unknown in the vector; M31 side exists (PHAT colour-magnitude fits) but is not used here
+gas,"HI, H2, ionised gas, hot plasma",,,unknown,sun side unknown,Sun side unknown in the vector; M31 side exists (LGLBS HI)
+fields,"magnetic field, UV, X-ray",,,unknown,unknown,unknown on both sides in this repository
+structure,spatial organisation,,,unknown,unknown,unknown on both sides in this repository
+summary,"distance modulus, limit M_F475W","24.45, 3.25",,derived,,
+summary,share by number of the stars M_G<8 in visible bins,0.0788,,derived,,extinction of M31 ignored: an upper bound
+summary,feature groups comparable now,3,,derived,"chemistry,dust,stars/luminosity function",

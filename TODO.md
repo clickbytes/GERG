@@ -27,7 +27,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0024](tasks/T-0024.md) · A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison · needs data · raised in 0.13.0
 - [T-0025](tasks/T-0025.md) · A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains · needs data · raised in 0.14.0
 - [T-0030](tasks/T-0030.md) · Map the second HI component of PHAT brick 14 (about -140 km/s) over the footprint from the cube and decide whether it is a coherent structure or the disc line · needs data · raised in 0.26.0
-- [T-0036](tasks/T-0036.md) · Build the reference fingerprint of the neighbourhood of the Sun for branch A from Gaia (the vector of I-0007 and SOL-500 of C-0003), with its uncertainties, so that the M31 regions can be compared with it · needs data · raised in 0.28.0
 
 ## Work that needs someone or something outside
 
@@ -42,4 +41,4 @@ Nothing.
 
 ## Closed
 
-13 done.
+14 done.
