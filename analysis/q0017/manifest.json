@@ -1,0 +1,39 @@
+{
+  "question": "Q-0017",
+  "iteration": "I-0016",
+  "frozen": "2026-12-07, before the catalogue of brick 14 was read; analysis/q0014/fred.py is unchanged from iteration 0.13 and is not changed; the runner gets only an option for the output name",
+  "exploration_set": "none: no part of brick 14 was looked at; the method was fixed on brick 13 (I-0013) and tested on brick 15",
+  "test_set": "brick 14, the same selection and the same cells as in I-0013",
+  "model": {
+    "h_r_kpc": 5.5,
+    "h_z_kpc": 0.77,
+    "inclination_deg": 77.0,
+    "centre_ra_dec": [
+      10.6847,
+      41.2687
+    ],
+    "position_angle_deg": 37.7,
+    "distance_kpc": 776.0,
+    "dust": "infinitely thin midplane",
+    "source": "C-0049"
+  },
+  "eligible_cell": "a cell whose fitted median reddening is at least 0.2 mag in F110W-F160W (about A_V of 1 mag; the published sample cut is A_V > 1.25)",
+  "criteria": {
+    "min_eligible_cells": 10,
+    "per_cell_band": 0.15,
+    "share_in_band_min": 0.7,
+    "mean_difference_band": 0.1,
+    "correlation_min": 0.3
+  },
+  "outcomes": {
+    "1": "at least 10 eligible cells (median reddening at least 0.2 mag), at least 70 percent within 0.15 of the model, the mean of f_red - f_model within +/-0.1 and the correlation above 0.3; unlike brick 15 a constant 0.5 fails the mean criterion here, because the model mean is about 0.33",
+    "2": "at least 10 eligible cells and a criterion failed: a bias or a mismatch; sign and size recorded",
+    "3": "fewer than 10 eligible cells: not testable in this brick"
+  },
+  "not_done": [
+    "the published map is not compared",
+    "the shift of reddened stars to fainter magnitudes is not corrected",
+    "the velocity is not used"
+  ],
+  "model_at_brick_14": "f_model is 0.30 to 0.38 within about 200 arcsec of the centre (0.334 at the centre), computed from the geometry only; the brick is at azimuth -43 degrees on the far side, 13.5 kpc"
+}

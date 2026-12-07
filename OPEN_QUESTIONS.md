@@ -16,7 +16,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
-## Q-0017 · Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model varies from about 0.1 to 0.4, with the method fixed in iteration 0.13?
+## Q-0017 · Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model sits near 0.3 to 0.4, with the method fixed in iteration 0.13?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0017.md)
 
