@@ -1,0 +1,18 @@
+{
+ "task": "T-0030",
+ "date": "2026-12-07",
+ "question": "In the neighbourhood of PHAT brick 14 the HI line has two components, near -95 and near -140 km/s (C-0067, C-0068, C-0069). Which of them is the disc line: the one that follows the tilted-ring model of the disc over a wider area, or the one that is a separate coherent structure?",
+ "grid": "7 by 7 apertures of radius 45 arcsec, spaced 60 arcsec in right ascension and declination offsets (cos dec applied) around the centre of the 9 cells of brick 14 (11.3615, 41.7380), taken from the cube m31_hilores.fits; each aperture spectrum is fitted with one and two Gaussians as in analysis/q0027 (the two are compared by BIC with a margin of 10); components with amplitude below 5 noise sigma are dropped",
+ "model": "the tilted-ring model velocity of analysis/q0024 at the aperture centre (the same function as in analysis/q0027); an aperture outside the rings is not used",
+ "definitions": {
+  "disc_line": "a component whose velocity is within 15 km/s of the model velocity in at least 80 percent of the used apertures in which it is present, and which is present in at least 50 percent of the used apertures",
+  "coherent_structure": "a component present in at least 25 percent of the used apertures whose velocity differs from that of the neighbouring aperture (a step of 60 arcsec, where both are present) by a median of less than 10 km/s, and which is not the disc line",
+  "outcomes": "1: one disc line and one coherent structure; 2: one disc line and the other component patchy or absent; 3: no component qualifies as the disc line; 4: both qualify as the disc line (the model cannot separate them)"
+ },
+ "output": "analysis/results/t0030.csv (one row per aperture) and analysis/results/t0030_summary.csv",
+ "prediction": {
+  "outcome": "outcome 1 (the component near -140 is the disc line and the one near -95 a coherent structure): probability 0.5; outcome 2: 0.3; outcomes 3 and 4 together: 0.2",
+  "which_is_disc": "if there is a disc line it is the component nearer -140 km/s (the model at the 9 cells is -143): probability 0.85",
+  "written": "before any code of the run. The 9 cells of brick 14 are known to have the two components at about -95 and -140 (I-0025, I-0026); their extent over a wider area is not"
+ }
+}
