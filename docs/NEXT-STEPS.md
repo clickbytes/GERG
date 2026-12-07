@@ -38,6 +38,10 @@ flowchart TD
     OUT3 --> C2
 ```
 
+## What the tree has done so far
+
+- **T-0033, gate G0, passed on 2026-12-07 (C-0073):** the full text of Spitoni et al. 2014 shows no observational distortion in the habitable-zone calculation of M31, so A-observational stays open and the work goes on to 0.29.
+
 ## Nodes, in the order of the work
 
 | Node | Owner | What it needs | Record | Gate to pass |

@@ -33,7 +33,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 - [T-0009](tasks/T-0009.md) · Confirm that GENESIS is the predecessor of BABE and not a separate repository · needs author · raised in 0.1.0
 - [T-0031](tasks/T-0031.md) · Find the paper behind the AAS 241 abstract of Yanchulova Merica-Jones (2023, BEAST fits and 3-D structure of SMC, LMC, M31 and M33) and read whether it places the gas of M31 in depth · needs person · raised in 0.27.0
-- [T-0033](tasks/T-0033.md) · Read the full text of Spitoni et al. 2014 (the galactic habitable zone of M31 from chemical evolution models) and state what its inputs are, whether any observed distribution with distortions enters it, and whether it compares regions of M31 with the Sun · needs access · raised in 0.28.0
 - [T-0034](tasks/T-0034.md) · Obtain the public ALMA disc data for branch C (DSHARP and exoALMA), check their licences, and record their checksums in data/inputs.tsv · needs access · raised in 0.28.0
 - [T-0035](tasks/T-0035.md) · List the published transmission spectra with and without haze for the benchmark of branch D (Q-0032), with the source and licence of each, from MAST or the journal · needs access · raised in 0.28.0
 
@@ -43,4 +42,4 @@ Nothing.
 
 ## Closed
 
-12 done.
+13 done.

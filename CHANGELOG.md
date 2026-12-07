@@ -6,6 +6,7 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] The full text of Spitoni et al. 2014 was read: its habitable-zone calculation for M31 has no observational distortion, so the observational part of branch A stays open (T-0033, C-0073, S-0031).
 - [neutral] The galactic habitable zone of M31 has been computed by chemical evolution models (Spitoni et al. 2014); branch A is partly covered, its observational part open (T-0032, C-0072).
 - [neutral] The programme is named the Galactic Fingerprint (D-0016): a region is described by a vector of features, compared with our own neighbourhood, and the question is whether the similarity survives the observation; the README gains a diagram and a table of the branches generated from the question records; no result is evidence of life.
 ## 0.28.0 (2026-12-07)
