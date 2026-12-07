@@ -1,0 +1,16 @@
+ring_kpc,cells,position_angle,inclination,v_rot_km_s,residual_sd
+8-9,749,38,79,250.7,11.02
+9-10,805,38,79,256.7,7.67
+10-11,846,37,80,266.5,8.15
+11-12,893,36,79,251.9,8.78
+12-13,951,36,79,247.0,9.14
+13-14,1115,36,79,247.9,9.08
+sigma_v_tilted_km_s,10.93,,,,
+ratio_to_13.77,0.794,,,,
+footprint_residual_median_abs_km_s,16.35,,,,
+footprint_residual_sd_km_s,18.28,,,,
+mom2_median_footprint_km_s,14.81,,,,
+mom2_median_calibration_sample_km_s,20.70,,,,
+median_width_velocity_brick15,0.957,,,,
+median_width_velocity_brick14,0.624,,,,
+share_consistent,0.867,,,,

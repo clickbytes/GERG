@@ -16,12 +16,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
-## Q-0024 · Does a tilted-ring model of the ring at 8 to 14 kpc outside the footprint (free position angle, inclination and rotation per kiloparsec) lower the model error of 13.8 km/s of the real HI of M31, and does the leverage of the velocity on the offset of the gas layer in PHAT bricks 14 and 15 change?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0024.md)
-
-**What would close it.** The rings fitted, the new model error, the table per cell, the outcome against the manifest.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
@@ -45,3 +39,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0021](questions/Q-0021.md) · Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests? · answered by I-0020
 - [Q-0022](questions/Q-0022.md) · Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics? · answered by I-0021
 - [Q-0023](questions/Q-0023.md) · On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? · answered by I-0022
+- [Q-0024](questions/Q-0024.md) · Does a tilted-ring model of the ring at 8 to 14 kpc outside the footprint (free position angle, inclination and rotation per kiloparsec) lower the model error of 13.8 km/s of the real HI of M31, and does the leverage of the velocity on the offset of the gas layer in PHAT bricks 14 and 15 change? · answered by I-0023
