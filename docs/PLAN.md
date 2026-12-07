@@ -259,3 +259,19 @@ The aim is the depth of the HI of M31 relative to its stars, from the Doppler sh
 | 0.17 | C | ready to send; the sending is the author's |
 
 The main scientific risk is that nearly all the gas lies in the midplane layer, so that extinction does not separate depth; the result is then a measured limit of identifiability, which the aim admits (D-0005) and which makes a smaller paper.
+
+## 9. After D-0015 and D-0016: the Galactic Fingerprint
+
+Written 2026-12-07. The plan of section 8 reached its last step that an agent can take (iterations 0.12 to 0.27); its two outside gates, the outside reader and the short publication, remain the author's. The programme goes on under D-0015 and D-0016 (docs/PROGRAMME-WINDOW.md).
+
+| Version | Step | Gate |
+| --- | --- | --- |
+| 0.29 | B: the survival measure and the operators on one worked case; the depth of M31 re-run through it (Q-0030) | the measure reproduces the existing widths of C-0052 and C-0062 and ranks two distortions |
+| 0.30 | the galactic habitable zone and environment similarity in the literature (T-0032) | go or no-go for A, with the full texts of the nearest works read |
+| 0.31 | A on a synthetic galaxy: the rank correlation of true against recovered similarity of regions (Q-0029) | the point at which the ranking breaks, with an interval |
+| 0.32 | A on M31 against the neighbourhood of the Sun, with the data in hand | a ranking of regions by similarity with its interval, or a stated limit |
+| 0.33 | C: a simulated protoplanetary disc moved through the Window (Q-0031) | the survival per feature, and where the result stops carrying |
+| 0.34 | D: the limit of detectability for the benchmark cases (Q-0032) | a limit, never a claim of life |
+
+The outside reader (C1) should read the summary before 0.29: the first question to ask is whether a common scale of survival across distortions is already in use or has no use. If the answer is that it is of no use, branch B is dropped and the programme narrows to the cases that stand alone (D-0015, reversal condition). The tracks E to I stay cross-checks and take no iteration of their own unless a result calls for one.
+

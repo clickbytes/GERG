@@ -27,6 +27,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0024](tasks/T-0024.md) · A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison · needs data · raised in 0.13.0
 - [T-0025](tasks/T-0025.md) · A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains · needs data · raised in 0.14.0
 - [T-0030](tasks/T-0030.md) · Map the second HI component of PHAT brick 14 (about -140 km/s) over the footprint from the cube and decide whether it is a coherent structure or the disc line · needs data · raised in 0.26.0
+- [T-0032](tasks/T-0032.md) · Search the literature of the galactic habitable zone and of environment similarity between regions of galaxies, which the queries of I-0028 did not reach, and decide what of branch A it already covers · needs data · raised in 0.28.0
 
 ## Work that needs someone or something outside
 
