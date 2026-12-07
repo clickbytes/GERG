@@ -67,6 +67,15 @@ def loglik_stars(cell, k, n):
     return np.log((np.exp(ll - m) * GH_W[None, None, :]).sum(axis=2)) + m[:, :, 0]
 
 
+def loglik_fred(cell, f_obs, sd):
+    """Array (draws, ZG): log of the likelihood of a measured reddened fraction, Gaussian around the model fraction with the given sd
+    (the scatter of the measurement around the model, larger than its binomial error), marginalised over the stellar thickness (I-0022)."""
+    f_obs = np.atleast_1d(f_obs)
+    ll = -0.5 * ((f_obs[:, None, None] - cell.p[None]) / sd) ** 2
+    m = ll.max(axis=2, keepdims=True)
+    return np.log((np.exp(ll - m) * GH_W[None, None, :]).sum(axis=2)) + m[:, :, 0]
+
+
 def summarise(logpost):
     """Posterior mean, sd and the 5 and 95 percent quantiles over ZG, for each row of an array of log posteriors."""
     lp = logpost - logpost.max(axis=1, keepdims=True)

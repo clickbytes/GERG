@@ -18,7 +18,7 @@ The programme follows five lines of inquiry. Each is a question, not a predictio
 - **H4.** Can choosing among models adaptively lower the cost of computation at the same error?
 - **H5.** What, if anything, do the features of an environment say about conditions for chemical organisation? Never read as evidence of life.
 
-**Current focus (D-0014).** The programme works on H1 for one question: how much of the depth of the HI gas of M31, relative to its stars, the Doppler shift gives alone and how much the extinction of resolved stars adds, region by region, with the regions where it is not identifiable named. H2 to H5 are parked until that has a result.
+**Current focus (D-0014).** The programme works on H1 for one question: how much of the depth of the HI gas of M31, relative to its stars, the Doppler shift gives alone and how much the extinction of resolved stars adds, region by region, with the regions where it is not identifiable named. H2 to H5 are parked until that has a result. **First result (I-0022, C-0062):** in the footprint of PHAT bricks 14 and 15 the extinction of stars gives the offset of the gas layer to about 100 pc, the Doppler shift of the real HI adds at most 4 percent and agrees with it in 45 of 45 cells, which is a weak check that the dust follows the gas.
 
 ## When the aim is met
 

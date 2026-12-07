@@ -54,6 +54,7 @@ To audit for each: release, footprint, PSF and LSF, depth and completeness, unit
 | Milky Way structure | the Local Bubble | SOL-R history and geometry | S-0018 |
 | M31 stars | PHAT (23 bricks, northeast, about 117 million stars, DOI 10.17909/T91S30); PHAST (13 bricks, south, over 90 million stars, DOI 10.17909/aa43-mt38, CC BY 4.0 stated on its page) | populations, ages, extinction | S-0003, S-0013, S-0014, S-0021 |
 | M31 atomic gas | HI 21 cm cubes | kinematics, gas | S-0005, S-0006, S-0007 |
+| M31 atomic gas, LGLBS v1.0 | strict first-moment, zeroth-moment and error maps (24 arcsec) from the VLA with GBT (the cube of 15.5 GB is not downloaded); served by ws-cadc.canfar.net/vault/files; the README asks for citation of Koch et al. 2025 and an acknowledgment | velocity centroid in a cell (I-0022) | S-0030, S-0028 |
 | M31 molecular gas | CO (IRAM, CARMA) | molecular phase | S-0008 |
 | M31 dust | HELGA (Herschel); dust models | dust column and temperature, extinction priors | S-0009, S-0010 |
 | M31 radiation | GALEX UV, the whole of M31 | young populations, radiation field | S-0022 (summary only; archive route unconfirmed) |

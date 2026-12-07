@@ -16,12 +16,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
-## Q-0023 · On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0023.md)
-
-**What would close it.** The table per cell of the posteriors from the velocity alone, the stars alone and both; the calibration (sign, amplitude, systemic velocity, model error); the outcome against the manifest.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
@@ -44,3 +38,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0020](questions/Q-0020.md) · Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine? · answered by I-0019
 - [Q-0021](questions/Q-0021.md) · Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests? · answered by I-0020
 - [Q-0022](questions/Q-0022.md) · Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics? · answered by I-0021
+- [Q-0023](questions/Q-0023.md) · On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? · answered by I-0022

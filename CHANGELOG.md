@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.22.0 (2026-12-07)
+
+- [neutral] The real HI of M31 (LGLBS v1.0 strict first-moment map) was reached and used: model error 13.8 km/s measured outside the footprint; in 45 cells of PHAT bricks 14 and 15 the velocity narrows the offset to 0.887 and 0.770 of the prior, the stars to 0.31 to 0.33, and the two agree in 45 of 45 cells (I-0022, C-0061, C-0062, S-0030).
 ## 0.21.0 (2026-12-07)
 
 - [neutral] The SMC study of the dust-star offset (Yanchulova Merica-Jones et al. 2021) read in part: it anticipates the stellar-only part of the programme, with its degeneracy with stellar depth, and uses no gas kinematics (I-0021, C-0060).

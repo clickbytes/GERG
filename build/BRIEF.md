@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 60: 5 assumed, 12 reported, 41 computed, 2 derived |
-| Questions | 3 open or proposed, of 23 |
+| Claims | 62: 5 assumed, 14 reported, 41 computed, 2 derived |
+| Questions | 2 open or proposed, of 23 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 22: 1 running, 21 closed |
+| Iterations | 22: 22 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
-| Open tasks | 19, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 33 neutral |
+| Open tasks | 20, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 34 neutral |
 
 ## What has been overturned
 
@@ -82,6 +82,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0058](../claims/C-0058.md) · observation, reported · On 2026-12-07, in the run of the CI on the branch version/0.19 (run 47737613182 of clickbytes/GERG), the step that runs analysis/q0015/run.py --write and analysis/q0018/run.py --write and then `git diff --exit-code -- analysis/results` succeeded on all four r…
 - [C-0059](../claims/C-0059.md) · observation, reported · Section 5.3 of Dalcanton et al. 2023 (arXiv 2304.08613, read in full on 2026-12-07 from the PDF text): 'In the future, it should be possible to create a full 3-D tomographic model of M31 by combining the detailed structure of the reddening map with a Braun (1…
 - [C-0060](../claims/C-0060.md) · observation, reported · Abstract of arXiv 2010.11181: the dust lies on the near side of the stars by 3.22 (+1.69, -1.44) kpc, with a reddened fraction of 73 percent and a stellar FWHM of about 11.3 kpc. Section 4: 'lines of constant fRED indicate that the closer the dust layer is to…
+- [C-0061](../claims/C-0061.md) · observation, reported · On 2026-12-07 the first run of analysis/q0023/run.py on the strict first-moment map of LGLBS v1.0 (native beam 24.1 arcsec, LSRK) fitted v = v_sys + c V(R) (x0/R) sin 77 degrees with V(R) = 250 (1 - exp(-R/1.5)) km/s and z_g = 0 in 5359 cells of 30 arcsec wit…
+- [C-0062](../claims/C-0062.md) · observation, reported · On 2026-12-07, first run of analysis/q0023/run.py with the calibration of C-0061 (sigma_v 13.8 km/s in quadrature with the error of the first moment) and a Gaussian likelihood of f_red with sd 0.06 around the model fraction: all 45 cells were usable (coverage…
 
 ## Open questions
 
@@ -89,11 +91,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0023](../questions/Q-0023.md) | On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? | proposed | data | The table per cell of the posteriors from the velocity alone, the stars alone and both; the calibration (sign, amplitude, systemic velocity, model error); the outcome against the manifest. |
 
 ## Iterations under way
 
-- [I-0022](../iterations/I-0022.md) · running · On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? · on Q-0023
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -108,6 +109,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.21.0 (2026-12-07)**
+**0.22.0 (2026-12-07)**
 
-- [neutral] The SMC study of the dust-star offset (Yanchulova Merica-Jones et al. 2021) read in part: it anticipates the stellar-only part of the programme, with its degeneracy with stellar depth, and uses no gas kinematics (I-0021, C-0060).
+- [neutral] The real HI of M31 (LGLBS v1.0 strict first-moment map) was reached and used: model error 13.8 km/s measured outside the footprint; in 45 cells of PHAT bricks 14 and 15 the velocity narrows the offset to 0.887 and 0.770 of the prior, the stars to 0.31 to 0.33, and the two agree in 45 of 45 cells (I-0022, C-0061, C-0062, S-0030).
