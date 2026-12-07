@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.19.0** · a research programme, not peer reviewed
+**Version 0.20.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 58: 5 assumed, 10 reported, 41 computed, 2 derived |
-| Questions | 3 open or proposed, of 21 |
+| Claims | 59: 5 assumed, 11 reported, 41 computed, 2 derived |
+| Questions | 2 open or proposed, of 21 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 19: 19 closed |
+| Iterations | 20: 20 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
-| Open tasks | 20, of which 9 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 31 neutral |
+| Open tasks | 21, of which 10 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 32 neutral |
 
 ## What has been overturned
 
@@ -80,6 +80,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0056](../claims/C-0056.md) · observation, computed · On 2026-12-07, with the 7 cells of azimuth 0 to 90 degrees of each of the 6 radii sharing one rotation amplitude fitted from the cells (300 draws of whole rings per radius), the median width of the velocity posterior in the 21 cells that had leverage in I-001…
 - [C-0057](../claims/C-0057.md) · observation, reported · On 2026-12-07 a clone of clickbytes/GERG (branch version/0.17) in an empty directory, with Python 3.14.7 and numpy 2.5.4 and without scipy, ran analysis/q0015/run.py --write (13.7 seconds) and analysis/q0018/run.py --write (17.9 seconds): the five tables q001…
 - [C-0058](../claims/C-0058.md) · observation, reported · On 2026-12-07, in the run of the CI on the branch version/0.19 (run 47737613182 of clickbytes/GERG), the step that runs analysis/q0015/run.py --write and analysis/q0018/run.py --write and then `git diff --exit-code -- analysis/results` succeeded on all four r…
+- [C-0059](../claims/C-0059.md) · observation, reported · Section 5.3 of Dalcanton et al. 2023 (arXiv 2304.08613, read in full on 2026-12-07 from the PDF text): 'In the future, it should be possible to create a full 3-D tomographic model of M31 by combining the detailed structure of the reddening map with a Braun (1…
 
 ## Open questions
 
@@ -87,7 +88,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0021](../questions/Q-0021.md) | Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests? | proposed | person | The two sections read in full, with their sentences quoted in the source records, and the novelty claim C-0048 restated with what the full reading changes; NASA ADS (T-0016) remains outside this iteration. |
 
 ## Iterations under way
 
@@ -104,9 +104,10 @@ None.
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
 - [T-0018](../tasks/T-0018.md) · work · needs access · Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints
 - [T-0022](../tasks/T-0022.md) · work · needs access · Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made
+- [T-0027](../tasks/T-0027.md) · work · needs access · Read Yanchulova Merica-Jones et al. 2021 (SMC line-of-sight depth and the gas-star midplane offset from dust and stars) and Choi et al. 2018 (LMC warp from reddening), named in PHAT XX as precedents
 
 ## Latest released changes
 
-**0.19.0 (2026-12-07)**
+**0.20.0 (2026-12-07)**
 
-- [neutral] The synthetic tables of the depth line regenerate byte for byte on the four CI runners (Ubuntu and Windows, Python 3.10 and 3.13, numpy 2.2.6 and 2.5.5); the CI now fails if a table changes (I-0019, C-0058).
+- [neutral] Full reading of the tomography section of PHAT XX and the method of Murray et al.: the combination with HI data is proposed there as future work, and an SMC precedent for the offset from dust and stars is named; novelty narrowed (I-0020, C-0059, T-0027).

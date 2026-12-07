@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.20.0 (2026-12-07)
+
+- [neutral] Full reading of the tomography section of PHAT XX and the method of Murray et al.: the combination with HI data is proposed there as future work, and an SMC precedent for the offset from dust and stars is named; novelty narrowed (I-0020, C-0059, T-0027).
 ## 0.19.0 (2026-12-07)
 
 - [neutral] The synthetic tables of the depth line regenerate byte for byte on the four CI runners (Ubuntu and Windows, Python 3.10 and 3.13, numpy 2.2.6 and 2.5.5); the CI now fails if a table changes (I-0019, C-0058).
