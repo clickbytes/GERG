@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.11.0** · a research programme, not peer reviewed
+**Version 0.12.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 46: 5 assumed, 5 reported, 34 computed, 2 derived |
 | Questions | 3 open or proposed, of 13 |
 | Decisions | 12 in force, 1 superseded |
-| Iterations | 11: 11 closed |
+| Iterations | 12: 1 running, 11 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
 | Open tasks | 17, of which 7 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 23 neutral |
@@ -79,7 +79,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0012](../iterations/I-0012.md) · running · Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? · on Q-0013
 
 ## What waits for a decision or for someone outside
 

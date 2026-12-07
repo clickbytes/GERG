@@ -21,7 +21,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.11.0**, released 2026-12-07.
+**Version 0.12.0**, in progress, draft: this is not a release. The last released version is 0.11.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -29,9 +29,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0012](questions/Q-0012.md) Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0012](iterations/I-0012.md) Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? · running · on the branch `version/0.12`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.12`
+  - To be worked on the branch `version/0.13`
 
 ## What has been overturned
 
