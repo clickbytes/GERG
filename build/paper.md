@@ -90,6 +90,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0043](../claims/C-0043.md) | Of 19 numbers typed in C-0033, C-0034 and C-0037 to C-0041, three differed from their tables and were corrected: 0.308 for 0.307, a range of 0.64 to 0.76 for 0.62 to 0.81, and 0.53 for 0.46 | computation | computed | unknown | not compared |
 | [C-0044](../claims/C-0044.md) | In an aperture of 81 arcseconds at the centre of PHAT brick 15 (about 10.6 kpc deprojected) the version 2 star catalogue holds 105,732 stars, 20.4 per square arcsecond, and 0.465 of the stars the frame of I-0008 predicts between F475W 22 and 27, with every magnitude bin between 0.21 and 0.50 | observation | computed | unknown | not compared |
 | [C-0045](../claims/C-0045.md) | The observed F475W counts in that aperture rise to a peak between 27.0 and 27.5 mag and fall by half by 28.5, so the catalogue's completeness turns over about 0.5 mag fainter than the outer-disc limit of 27.7 minus its width and well fainter than the crowded limit of 26.0 | observation | computed | unknown | not compared |
+| [C-0046](../claims/C-0046.md) | In pre-registered grids of nine apertures in PHAT bricks 15 and 13 the ratio of catalogued stars (F475W 22 to 27) to the frame of I-0008 has a median of 0.285 and 0.399 and ranges from 0.11 to 0.47: the deficit repeats at about 0.4 and is lower at the edges of the footprint | observation | computed | unknown | not compared |
 
 ## 3. What is open
 

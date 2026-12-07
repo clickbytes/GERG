@@ -21,15 +21,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.11.0**, in progress, draft: this is not a release. The last released version is 0.10.0, on 2026-12-07.
+**Version 0.11.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0010](iterations/I-0010.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
-  - Question: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
+- Last closed iteration: [I-0011](iterations/I-0011.md) Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?
+  - Question: [Q-0012](questions/Q-0012.md) Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?
   - Decision: 1.
   - Direction of its changes: neutral
-- Under way: [I-0011](iterations/I-0011.md) Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? · running · on the branch `version/0.11`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
   - To be worked on the branch `version/0.12`
@@ -40,7 +39,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-45 claims stand: 5 assumed, 5 reported, 33 computed, 2 derived.
+46 claims stand: 5 assumed, 5 reported, 34 computed, 2 derived.
 
 - [C-0001](claims/C-0001.md) · assumption, assumed · Every model of this programme (the observation operator, the reconstruction models M0 to M8, the evolution of a state) is built on standard physics: special and general relativity in the regime each model states, the standard cosmological…
 - [C-0002](claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocent…
@@ -87,6 +86,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0043](claims/C-0043.md) · computation, computed · On 2026-12-07 a script (analysis/q0010/check.py) recomputed 19 numbers typed in the statements of claims from the saved tables of I-0007 and I-0008; 16 were the same and 3 differed: the median extinction of the holdout (0.3075 rounded up),…
 - [C-0044](claims/C-0044.md) · observation, computed · On 2026-12-07 the star catalogue of PHAT brick 15 (hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_..._v2_st.fits, 5,505,771 stars, SHA-256 in data/inputs.tsv) holds 105,732 stars within 40.6 arcseconds of the median position of the…
 - [C-0045](claims/C-0045.md) · observation, computed · In the aperture of C-0044 the counts per half magnitude in F475W (Vega) are 4,688 at 25.0, 9,448 at 25.5, 14,792 at 26.0, 17,584 at 26.5, 17,976 at 27.0, 14,646 at 27.5, 8,569 at 28.0 and 4,640 at 28.5: the differential counts peak at 27.0…
+- [C-0046](claims/C-0046.md) · observation, computed · On 2026-12-07, in a 3 by 3 grid of apertures of 81 arcseconds per brick fixed before brick 13 was fetched, all 18 apertures held at least 3000 stars; the ratio of the stars between F475W 22 and 27 to the frame's 107,927 was in brick 15 fro…
 
 ## What is open, and who has to move it
 
@@ -99,13 +99,13 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.11.0 | 2026-12-07 | [I-0011](iterations/I-0011.md) | Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | 1. | no | neutral | [v0.11.0](https://github.com/clickbytes/GERG/tree/v0.11.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-07 | [I-0010](iterations/I-0010.md) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | 1. | no | neutral | [v0.10.0](https://github.com/clickbytes/GERG/tree/v0.10.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-07 | [I-0009](iterations/I-0009.md) | Q-0010 What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? | 1. | no | neutral | [v0.9.0](https://github.com/clickbytes/GERG/tree/v0.9.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.9.0) |
 | 0.8.0 | 2026-12-07 | [I-0008](iterations/I-0008.md) | Q-0009 What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? | 1. | no | neutral | [v0.8.0](https://github.com/clickbytes/GERG/tree/v0.8.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.8.0) |
 | 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0005 How is a SOL-R environment written as a vector of features with uncertainties and masks from Milky Way data? | 1. | no | neutral | [v0.7.0](https://github.com/clickbytes/GERG/tree/v0.7.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.7.0) |
-| 0.6.0 | 2026-12-06 | [I-0006](iterations/I-0006.md) | Q-0004 Which M31 datasets cover the candidate regions, at what resolution, and under what licence? | 1. | no | neutral | [v0.6.0](https://github.com/clickbytes/GERG/tree/v0.6.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.6.0) |
 
-The 5 newest of 10. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 11. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

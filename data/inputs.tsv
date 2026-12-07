@@ -3,3 +3,4 @@
 external/q0005_reference.csv	Gaia DR3 TAP query of analysis/results/q0005_queries.csv	2026-12-06	39647059	ac5a089c94ea020a8d7efc23d35144d9a71ff15933d2c4266ffdb545883301e5
 external/q0005_holdout.csv	Gaia DR3 TAP query of analysis/results/q0005_queries.csv	2026-12-06	30335190	efab43b65e112b6d08a68325500cfb9ec87e624ef399a37dc302ef56ecf5131a
 external/phat/b15_st.fits	PHAT v2 star catalogue of brick 15, https://archive.stsci.edu/hlsps/phat/v2/hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_f275w-f336w-f475w-f814w-f110w-f160w_v2_st.fits	2026-12-07	1530622080	46fdb0e4b84e93ee9a51e91513828610a3b8e0c4eab70f2177e7585843d9d59b
+external/phat/b13_st.fits	PHAT v2 star catalogue of brick 13, https://archive.stsci.edu/hlsps/phat/v2/hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12114-m31-b13_f275w-f336w-f475w-f814w-f110w-f160w_v2_st.fits	2026-12-07	1585108800	1ca34787f043237294fecdfb1d474f7642d9cc45c51f384ea6741c665bc5546e
