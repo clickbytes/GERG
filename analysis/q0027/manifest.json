@@ -1,0 +1,25 @@
+{
+  "question": "Q-0027",
+  "iteration": "I-0026",
+  "frozen": "2026-12-07, after I-0025 and before any Gaussian was fitted",
+  "inputs": "the aperture-mean spectra of the 45 cells of analysis/results/q0024.csv as in analysis/q0026/run.py (15 arcsec aperture, all 170 channels, the noise from the channels above +10 km/s); the rings of analysis/results/q0024_rings.csv (position angle, inclination, rotation per kiloparsec); V_sys = -310.45 km/s; the model error 10.93 km/s of C-0063",
+  "fit": "model A: one Gaussian (amplitude, centre, width); model B: two Gaussians; least squares over all channels weighted by the noise; Nelder-Mead from the starts of the peak, of the peak and the strongest other local maximum, and of the peak and -2 km/s; amplitudes at least 0, widths between 4 and 60 km/s; B is chosen if BIC_B < BIC_A - 10, with BIC = chi2 + k ln(170), k = 3 or 6",
+  "disc_component": "with one component, that; with two, the one whose centre is nearer to the tilted-ring model velocity of the cell (V_sys + V cos(theta) sin(i) of its ring); the centre is the velocity of the cell, its error is 2 km/s in quadrature with the model error",
+  "posterior": "as analysis/q0024/run.py (a flat rotation per ring, the cell geometry of its ring, the prior of 0.3 kpc, the Gaussian likelihood of f_red with sd 0.06), with the velocity of the cell replaced by the centre of the disc component",
+  "quantities": "the share of the 45 cells whose velocity 90 percent interval contains the stars-alone mean; the same for the five cells of the patch (brick 15, ring 10-11, the five of C-0064) and for brick 14; the median width of the velocity alone in brick 15 and 14; the number of cells where model B is chosen; the median absolute difference of the disc centre and the strict first moment",
+  "criteria": {
+    "consistent_min_share": 0.9,
+    "patch_inconsistent_min": 3
+  },
+  "outcomes": {
+    "1": "at least 90 percent of the 45 cells are consistent and at most 2 of the 5 patch cells remain inconsistent: the disagreement of C-0064 came from the blending of the line",
+    "2": "fewer than 90 percent consistent and at least 3 of the 5 patch cells remain inconsistent: the disagreement survives the decomposition; a gas-dust offset or a non-circular motion remains",
+    "3": "neither: the patch is resolved but the others are not, or the reverse; the cells are listed"
+  },
+  "not_done": [
+    "a fit of more than two components",
+    "a map of the Galactic foreground",
+    "a free width constraint from the beam",
+    "uncertainties of the centres from the fit"
+  ]
+}

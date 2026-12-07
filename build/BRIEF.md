@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.25.0** · a research programme, not peer reviewed
+**Version 0.26.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 67: 5 assumed, 19 reported, 41 computed, 2 derived |
-| Questions | 3 open or proposed, of 27 |
+| Claims | 69: 5 assumed, 21 reported, 41 computed, 2 derived |
+| Questions | 2 open or proposed, of 27 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 25: 25 closed |
+| Iterations | 26: 26 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 37 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 38 neutral |
 
 ## What has been overturned
 
@@ -89,6 +89,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0065](../claims/C-0065.md) · observation, reported · The ADS API (search/query, with `citations(bibcode:...)`) returned 25 citing papers for 2023AJ....166...80D (PHAT XX), 44 for 2024ApJ...962..120M (Murray et al., the SMC) and 20 for 2021ApJ...907...50Y (Yanchulova Merica-Jones et al.); their titles are about…
 - [C-0066](../claims/C-0066.md) · observation, reported · On 2026-12-07, first run of analysis/q0026/run.py on the cube m31_C+D+tp_hilores.fits (170 channels of 4.1238 km/s, float64, K; checksum in data/inputs.tsv): the mean spectrum within 15 arcsec of each of the 45 cells of analysis/results/q0024.csv, the noise f…
 - [C-0067](../claims/C-0067.md) · observation, reported · On 2026-12-07, post hoc, after the first run of I-0025 had been kept and with the same detector (analysis/q0026/run.py, second_component_at; analysis/results/q0026_components.csv): of the 45 cells 18 have a second component; 9 of them, all in brick 15 and inc…
+- [C-0068](../claims/C-0068.md) · observation, reported · On 2026-12-07, first run of analysis/q0027/run.py (the aperture spectra of C-0066; one or two Gaussians by least squares and Nelder-Mead; two chosen if BIC_B < BIC_A - 10; the disc component the one whose centre is nearer to the tilted-ring model velocity of…
+- [C-0069](../claims/C-0069.md) · observation, reported · On 2026-12-07, post hoc, with the same decomposition as C-0068 (analysis/q0027/run.py --rule strongest, analysis/results/q0027_strongest.csv): the share of cells consistent with the stars was 0.756 (34 of 45); the patch still had 3 of 5 consistent; the other…
 
 ## Open questions
 
@@ -96,7 +98,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0027](../questions/Q-0027.md) | After a one- or two-Gaussian decomposition of the aperture spectra of the 45 footprint cells, does the velocity of the disc component still disagree with the offset from the stars in the patch of brick 15, and does the leverage of brick 14 survive? | proposed | data | The table per cell, the share consistent, the patch and brick 14 compared with C-0064, and the outcome of the manifest. |
 
 ## Iterations under way
 
@@ -115,6 +116,6 @@ None.
 
 ## Latest released changes
 
-**0.25.0 (2026-12-07)**
+**0.26.0 (2026-12-07)**
 
-- [neutral] The LGLBS cube was read in the footprint cells: the patch where velocity and stars disagree carries the Galactic foreground line at -2 km/s, and all cells of brick 14 carry a second M31 component 40 to 50 km/s below the disc peak; a single-layer velocity model is poor there (I-0025, C-0066, C-0067).
+- [neutral] A two-Gaussian decomposition of the HI spectra of the footprint cells: with the component nearer to the model as the disc 43 of 45 cells agree with the stars, with the strongest component 34 of 45 and none of brick 14; which line is the disc there is open (I-0026, C-0068, C-0069).

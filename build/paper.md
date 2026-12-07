@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.25.0** · a research programme, not peer reviewed
+**Version 0.26.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -113,6 +113,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0065](../claims/C-0065.md) | On NASA ADS, read by title on 2026-12-07, none of the 25 papers citing PHAT XX, the 44 citing Murray et al. 2024 or the 20 citing Yanchulova Merica-Jones et al. 2021 is about placing the HI gas of M31 or another inclined disc in depth from stellar extinction and the Doppler shift | observation | reported | unknown | not found |
 | [C-0066](../claims/C-0066.md) | In the aperture-mean spectra of the LGLBS cube all 5 cells of the patch of brick 15 at 10 to 11 kpc show a second component by the manifest definition, against 13 of the other 40 footprint cells (4 of 31 in brick 15, 9 of 9 in brick 14), and the shift of the peak from the cube mean is 9.9 km/s in the patch against 4.9 km/s | observation | reported | unknown | not compared |
 | [C-0067](../claims/C-0067.md) | The second components of the footprint cells lie at -2 km/s, the Galactic foreground, in 9 cells of brick 15 including all 5 of the patch, and at -139 to -147 km/s, 40 to 50 km/s below the main peak, in all 9 cells of brick 14 | observation | reported | unknown | not compared |
+| [C-0068](../claims/C-0068.md) | With a two-Gaussian decomposition of the aperture spectra, the component nearer to the tilted-ring model taken as the disc makes 43 of the 45 footprint cells consistent with the stars, including 3 of the 5 patch cells and all 9 of brick 14, but the BIC chose two components in all 45 cells and the rule is circular | observation | reported | unknown | not compared |
+| [C-0069](../claims/C-0069.md) | With the strongest component taken as the disc, instead of the one nearer to the model, only 34 of the 45 footprint cells are consistent with the stars and none of the 9 of brick 14, whose strongest component lies a median 42 km/s from the tilted-ring model velocity while its weaker component lies within 5 km/s | observation | reported | unknown | not compared |
 
 ## 3. What is open
 
@@ -122,4 +124,3 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0027](../questions/Q-0027.md) | After a one- or two-Gaussian decomposition of the aperture spectra of the 45 footprint cells, does the velocity of the disc component still disagree with the offset from the stars in the patch of brick 15, and does the leverage of brick 14 survive? | proposed | data | The table per cell, the share consistent, the patch and brick 14 compared with C-0064, and the outcome of the manifest. |
