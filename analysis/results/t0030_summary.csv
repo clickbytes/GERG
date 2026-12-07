@@ -1,0 +1,3 @@
+component,used_apertures,present,share_present,share_within_15_of_model,mean_offset_from_model_km_s,median_neighbour_step_km_s,disc_line,coherent_structure
+near_-95,47,44,0.94,0.27,32.8,3.3,False,True
+near_-140,47,23,0.49,0.48,10.2,3.9,False,True

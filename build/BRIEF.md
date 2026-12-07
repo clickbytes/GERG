@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 77: 5 assumed, 25 reported, 45 computed, 2 derived |
+| Claims | 78: 5 assumed, 25 reported, 46 computed, 2 derived |
 | Questions | 10 open or proposed, of 37 |
 | Decisions | 15 in force, 1 superseded |
 | Iterations | 30: 30 closed |
 | Sources | 33: 2 fulltext, 7 abstract, 10 extract, 3 secondary, 11 not read |
 | Open tasks | 21, of which 9 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 47 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 48 neutral |
 
 ## What has been overturned
 
@@ -99,6 +99,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0075](../claims/C-0075.md) · computation, computed · On 2026-12-07, in iteration 0.29 with the manifest and prediction of analysis/q0030/manifest.json committed before the library: the package src/gerg/window holds the operators Blur, Blend, Extinction, LineOfSight and DistanceError with forward and adjoint, an…
 - [C-0076](../claims/C-0076.md) · computation, computed · On 2026-12-07, in iteration 0.29, with gerg.window.survival_error (the root of sd squared plus bias squared over the prior sd of 0.3 kpc) on the cells of analysis/results/q0023.csv: stars channel 0.305 without distortion and 0.599 with the dust displaced by 0…
 - [C-0077](../claims/C-0077.md) · computation, computed · On 2026-12-07, in iteration 0.30 with the manifest and prediction of analysis/q0031/manifest.json committed before the run: 200 draws of a 64 by 64 galaxy (0.5 kpc pixels; gas, metallicity, dust, stellar age), 64 regions of 4 kpc, reference at 8 kpc on the +x…
+- [C-0078](../claims/C-0078.md) · computation, computed · On 2026-12-07, with the manifest and prediction of analysis/t0030/manifest.json committed before the run: 49 apertures centred on (11.3615, 41.7380), 47 inside the rings of analysis/results/q0024_rings.csv, each fitted with one or two Gaussians (BIC margin 10…
 
 ## Open questions
 

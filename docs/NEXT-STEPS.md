@@ -50,6 +50,8 @@ flowchart TD
 
 - **0.30 done on 2026-12-07 (I-0030, C-0077):** on a synthetic galaxy the ranking of regions by similarity breaks first under uncorrected dust on a feature, then under a 3 kpc beam at 77 degrees, and not under inclination alone; one expectation of six was wrong (the beam breaks only at 77 degrees).
 
+- **T-0030 done on 2026-12-07 (C-0078):** on a 7 by 7 grid of the cube around brick 14 neither HI component follows the tilted-ring model well enough to be called the disc line (the line near -95 km/s is everywhere and 33 km/s off; the line near -140 km/s is in half the apertures); the disc line stays open (T-0037).
+
 ## Nodes, in the order of the work
 
 | Node | Owner | What it needs | Record | Gate to pass |

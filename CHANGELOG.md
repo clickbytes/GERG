@@ -6,6 +6,7 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] The two HI lines near PHAT brick 14 were mapped on a 7 by 7 grid of the cube: neither follows the tilted-ring model as a disc line would (T-0030, C-0078); the prediction did not hold.
 ## 0.30.0 (2026-12-07)
 
 - [neutral] Branch A has a first answer on a synthetic galaxy: where the ranking of regions by similarity to a reference breaks under inclination, beam and dust (I-0030, C-0077); a defect of Blur for kernels longer than the signal was fixed.
