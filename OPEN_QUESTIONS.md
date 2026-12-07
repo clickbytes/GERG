@@ -16,6 +16,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
+## Q-0027 · After a one- or two-Gaussian decomposition of the aperture spectra of the 45 footprint cells, does the velocity of the disc component still disagree with the offset from the stars in the patch of brick 15, and does the leverage of brick 14 survive?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0027.md)
+
+**What would close it.** The table per cell, the share consistent, the patch and brick 14 compared with C-0064, and the outcome of the manifest.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
