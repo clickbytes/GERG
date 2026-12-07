@@ -16,6 +16,30 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
+## Q-0029 · A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0029.md)
+
+**What would close it.** The rank correlation of recovered against true similarity, with an interval, for the model galaxy and then for the M31 data already held (PHAT, LGLBS); the point at which the ranking breaks, and a statement of which regions look different only because of the observation.
+
+## Q-0030 · B: can the distortions of an observation be put on one scale, as the share of the state that survives them, so that they can be ranked and compared across scales?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0030.md)
+
+**What would close it.** A table: distortion, scale, survival measure with its interval, and the conditions of the test; one common library of operators with a test of each (the dot-product test of docs/NATIVE.md for the linear ones).
+
+## Q-0031 · C: can resolved protoplanetary discs serve as the proving ground of the translation, by simulating them and moving them to the distance and inclination of a galaxy?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0031.md)
+
+**What would close it.** A simulated disc moved through the observation, the survival measure per feature (rings, gaps, dust height), and a statement of how far the result carries to the galactic scale and where it does not.
+
+## Q-0032 · D: how much does an observation limit the detectability of any signature of an environment, biosignatures included, and which known false positives set the benchmark?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0032.md)
+
+**What would close it.** A detectability curve of a stated signature against the distortion, for two or three benchmark cases from the literature, with the conditions under which a claim of detection would have to be withdrawn. No claim about life in M31 or anywhere is made or implied.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005

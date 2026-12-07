@@ -35,3 +35,7 @@ Nothing is sent or published until the author decides. The agent prepares, the a
 1. Never write that the idea is new. Write that novelty is `unknown`, until C1 or T-0031 changes it.
 2. Never send, post or publish: C1 and C2 are the author's.
 3. A result in this file is a pointer to a claim; a new result is made as a claim first (skill `record`).
+
+## Proposed next programme
+
+[docs/PROGRAMME-WINDOW.md](docs/PROGRAMME-WINDOW.md) proposes a tool and a method for the translation of what is seen, in four branches (Q-0029 to Q-0032). It is a proposal: it widens the scope of D-0014 and waits for the author's decision. Branch D is a limit of detectability, never a search for life.

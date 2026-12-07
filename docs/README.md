@@ -16,6 +16,7 @@ The design of GERG, by subject. Start with [WORKFLOW.md](WORKFLOW.md) to work he
 | [LITERATURE.md](LITERATURE.md) | how searches and sources are recorded, the reading list, the searches still owed | current |
 | [UPSTREAM.md](UPSTREAM.md) | the author's other repositories: audit of 2026-12-06, role of each, test cases queued, when each may become a submodule | current (D-0003) |
 | [SUMMARY.md](SUMMARY.md) | two pages for an outside reader: the question, what is known, what was done with the numbers, what is missing; every number from a claim record | current (I-0018 onward) |
+| [PROGRAMME-WINDOW.md](PROGRAMME-WINDOW.md) | proposal of 2026-12-07: a tool and a method for the translation of what is seen (branches A to D, Q-0029 to Q-0032); needs the author's decision | proposal |
 | [PLAN.md](PLAN.md) | the iterations 0.1 to 0.8 in order, with the steps of each, the work between them, the plan after the narrowing of D-0014 (section 8) and its table of iterations 0.12 to 0.26 | current |
 | [ROADMAP.md](ROADMAP.md) | stages A00 to A11 with their gates, and how progress is counted | proposal |
 | [GLOSSARY.md](GLOSSARY.md) | short definitions of terms of astronomy, inference, computing and the framework | current |
