@@ -9,7 +9,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 49: 5 assumed, 8 reported, 34 computed, 2 derived |
-| Questions | 2 open or proposed, of 13 |
+| Questions | 3 open or proposed, of 14 |
 | Decisions | 13 in force, 1 superseded |
 | Iterations | 12: 12 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
@@ -78,6 +78,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
+| [Q-0014](../questions/Q-0014.md) | Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires? | proposed | data | A prediction fixed before the fit, with a band of agreement per cell and over the brick; the fit on brick 15 with its first run kept; an outcome of agreement, of a bias or of a failure of the method. |
 
 ## Iterations under way
 
