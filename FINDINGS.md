@@ -14,6 +14,7 @@ The work is narrowed to one question (D-0014): how deep the HI gas of M31 lies r
 ## What is not known
 
 - **Novelty is `unknown`.** A precedent exists for the SMC (C-0060) and PHAT XX proposes the idea in one sentence; searches by title and the abstracts of five citing works found nothing for M31 (C-0065, C-0070). Not found is not absent: full texts were not read, and an AAS abstract of 2023 announces M31 3-D structure (T-0031).
+- T-0031, first look: the only M31 work found with the author of the AAS abstract is Clayton et al. 2025 (UV extinction curves, dust grains), not gas depth. Still not found is not absent.
 - Which line is the disc in brick 14 (T-0030).
 - The licence of the LGLBS data (not stated in the material read).
 
