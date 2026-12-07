@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.14.0** · a research programme, not peer reviewed
+**Version 0.15.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 53: 5 assumed, 8 reported, 38 computed, 2 derived |
 | Questions | 3 open or proposed, of 16 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 14: 14 closed |
+| Iterations | 15: 1 running, 14 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 26 neutral |
@@ -86,7 +86,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0015](../iterations/I-0015.md) · running · In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable? · on Q-0016
 
 ## What waits for a decision or for someone outside
 

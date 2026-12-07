@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.14.0**, released 2026-12-07.
+**Version 0.15.0**, in progress, draft: this is not a release. The last released version is 0.14.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0015](questions/Q-0015.md) On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0015](iterations/I-0015.md) In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable? · running · on the branch `version/0.15`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.15`
+  - To be worked on the branch `version/0.16`
 
 ## What has been overturned
 
