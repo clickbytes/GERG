@@ -16,6 +16,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
+## Q-0013 · Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0013.md)
+
+**What would close it.** A recorded search (queries fixed before it is run) and full reading of the nearest works: PHAT VIII and XX, the PHAT and PHAST extinction map of 2026, the work that ray-traces starlight through an HI cube of the Small Magellanic Cloud, LGLBS, kinetic tomography. A decision: go (nobody has done it for M31), reproduce and extend, or change the question.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
