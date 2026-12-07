@@ -29,6 +29,7 @@ Counted by iterations released locally (merge commits on `main`, nothing pushed,
 | 0.17 | released | I-0017, C-0056: the velocity leverage survives a fitted amplitude and coherent motion |
 | 0.18 | released | I-0018, C-0057: reproduction from a clean clone; the two-page summary |
 | 0.19 | released | I-0019, C-0058: byte equality of the synthetic tables on the four CI runners |
+| 0.20 | released | I-0020, C-0059: full reading of the precedents; the SMC offset study found |
 
 ## 1. Overview
 
