@@ -26,6 +26,10 @@ The Window exists in a first version (I-0029): `src/gerg/window/`, five operator
 
 On a synthetic galaxy the similarity ranking of regions breaks first under uncorrected dust, then under a large beam at high inclination, not under inclination alone (I-0030, C-0077). No real galaxy yet.
 
+## The second HI line of brick 14
+
+On a wider grid neither of the two lines near brick 14 follows the tilted-ring model as a disc line would (C-0078): the question which one is the disc remains open, and with it the agreement of the velocity with the stars in that brick (C-0069).
+
 ## The tree of next steps
 
 [docs/NEXT-STEPS.md](docs/NEXT-STEPS.md) draws every next step as a tree, with the decision rules written before the results and the two author gates (C1, C2).

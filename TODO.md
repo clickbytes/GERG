@@ -26,7 +26,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0020](tasks/T-0020.md) · Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade · needs data · raised in 0.8.0
 - [T-0024](tasks/T-0024.md) · A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison · needs data · raised in 0.13.0
 - [T-0025](tasks/T-0025.md) · A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains · needs data · raised in 0.14.0
-- [T-0030](tasks/T-0030.md) · Map the second HI component of PHAT brick 14 (about -140 km/s) over the footprint from the cube and decide whether it is a coherent structure or the disc line · needs data · raised in 0.26.0
+- [T-0037](tasks/T-0037.md) · Refit the rotation model inside the grid around PHAT brick 14, or use a larger grid, to decide which HI line is the disc line · needs data · raised in 0.30.0
 
 ## Work that needs someone or something outside
 
@@ -40,4 +40,4 @@ Nothing.
 
 ## Closed
 
-15 done.
+16 done.
