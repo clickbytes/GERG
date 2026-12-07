@@ -16,12 +16,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
-## Q-0014 · Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0014.md)
-
-**What would close it.** A prediction fixed before the fit, with a band of agreement per cell and over the brick; the fit on brick 15 with its first run kept; an outcome of agreement, of a bias or of a failure of the method.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
@@ -35,3 +29,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0009](questions/Q-0009.md) · What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? · answered by I-0008
 - [Q-0010](questions/Q-0010.md) · What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? · answered by I-0009
 - [Q-0013](questions/Q-0013.md) · Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? · answered by I-0012
+- [Q-0014](questions/Q-0014.md) · Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires? · answered by I-0013
