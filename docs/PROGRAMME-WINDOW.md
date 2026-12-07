@@ -1,6 +1,14 @@
-# Programme proposal: the Window (translation of what is seen)
+# The Galactic Fingerprint programme (the Window is its instrument)
 
 **Status: adopted as the overarching aim by D-0015 (2026-12-07).** Each branch still needs its literature search and go or no-go before any iteration builds on it. Written after a conversation in which the author asked for A to D to be planned together, with the data widened if needed, as a tool or a method, and then for the whole to be set against what astronomy, astrobiology and cosmology know and lack.
+
+## The fingerprint
+
+The **fingerprint of a region** of a galaxy is a vector of measurable features: the surface density and phase of the gas (atomic and molecular), the metallicity, the ages of the stars, the dust and its extinction law, the kinematics (rotation and dispersion), the rate of star formation and the radiation field, and the position in the disc (radius and height). The reference is the fingerprint of the neighbourhood of the Sun (the SOL-500 template of D-0002 and C-0003). Two regions are **alike** when their fingerprints are close by a stated distance.
+
+The central question: **does the similarity of two fingerprints survive the observation?** A region of M31 may be truly like our own and look unlike it because the disc is tilted, the dust is in front, or the resolution blends the lines. The Window measures how often that happens and where the ranking of regions breaks.
+
+The reason to compare is the search for conditions for chemical organisation (H5 of HYPOTHESIS.md): which regions of other galaxies resemble our own. **This is a comparison of environments. No result is evidence of life, and none is claimed (D-0016).** The idea of a galactic habitable zone is the nearest literature and is contested; it was not reached by the queries of I-0028 and is the task T-0032.
 
 ## Title
 

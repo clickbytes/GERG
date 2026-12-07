@@ -19,6 +19,7 @@ A marker is a line of its own, never a string inside a sentence:
     <!-- standing -->           what stands: counts by status, and the claims
     <!-- open -->               open questions and tasks, by who has to move them
     <!-- versions -->           the newest rows of VERSIONS.md
+    <!-- branches -->           the questions listed in docs/BRANCHES.txt as a table: branch, question, status, last line of where it stands
     <!-- findings -->           the claims listed in docs/FINDINGS.txt, with the titles of their records
     <!-- table: claims -->      every claim with its status
     <!-- table: questions -->   the questions that are not settled
@@ -36,7 +37,7 @@ NOTE = R.GENERATED_NOTE
 AWAY = ["access", "laboratory", "field", "author", "person"]
 
 MARKERS = ["version", "status", "latest", "statement", "state", "now", "overturned", "standing", "open",
-           "versions", "findings", "table: claims", "table: questions", "table: decisions"]
+           "versions", "findings", "branches", "table: claims", "table: questions", "table: decisions"]
 # Any marker-shaped line, known or not, so that the validator can name an unknown one.
 ANY_MARKER_RE = re.compile(r"^<!-- ([a-z]+(?:: [a-z]+)?) -->[ 	]*$", re.M)
 RECENT = 5
@@ -352,6 +353,27 @@ def findings_block(k, base=""):
     return chr(10).join(lines) if lines else "No findings are listed yet."
 
 
+def branches_block(k, base=""):
+    """The questions named in docs/BRANCHES.txt: branch, question, status and the last line of where it stands."""
+    path = R.path("docs", "BRANCHES.txt")
+    if not os.path.exists(path):
+        return "No branches are listed yet."
+    ids = [x.strip() for x in R.read_text(path).split(chr(10)) if x.strip() and not x.startswith("#")]
+    by = {q["fields"].get("id"): q for q in k["question"]}
+    out = ["| Branch | Question | Status | Where it stands |", "| --- | --- | --- | --- |"]
+    for i in ids:
+        q = by.get(i)
+        if not q:
+            continue
+        title = R.one_line(q["fields"].get("title", ""))
+        head, _, rest = title.partition(": ")
+        letter, text = (head, rest) if len(head) == 1 else ("", title)
+        lines = [x.strip() for x in R.section(q["body"], "Where it stands").split(chr(10)) if x.strip()]
+        last = (lines[-1] if lines else "").replace("|", "/")
+        out.append("| %s | %s %s | %s | %s |" % (letter, _link(q, base), text.replace("|", "/"), q["fields"].get("status", ""), last))
+    return chr(10).join(out)
+
+
 def render(text, k, base=""):
     """Replace every marker line of a text by what it stands for."""
     def swap(m):
@@ -372,6 +394,8 @@ def render(text, k, base=""):
             return versions_block(k, base)
         if name == "findings":
             return findings_block(k, base)
+        if name == "branches":
+            return branches_block(k, base)
         if name == "version":
             return version_line()
         if name == "status":

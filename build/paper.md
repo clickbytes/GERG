@@ -40,6 +40,7 @@ Standard physics is the baseline throughout (C-0001). Work done to look around b
 | [D-0013](../decisions/D-0013.md) | The programme is named GERG, the Galactic Environment Reconstruction Gauge, and lives at clickbytes/GERG | 2026-12-07 |
 | [D-0014](../decisions/D-0014.md) | The aim is narrowed to the depth of HI relative to the stars of M31, from velocity and from extinction | 2026-12-07 |
 | [D-0015](../decisions/D-0015.md) | The overarching aim is the translation of what is seen: how much of the state of an object survives the distortions of its observation, with M31, the Milky Way, protoplanetary discs and the limits of detectability as its branches | 2026-12-07 |
+| [D-0016](../decisions/D-0016.md) | The programme is named the Galactic Fingerprint: the fingerprint of a region is compared with that of our own neighbourhood, the Window is its instrument, and no result is read as evidence of life | 2026-12-07 |
 
 ## 2. Claims and their evidence
 

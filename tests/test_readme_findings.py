@@ -23,6 +23,15 @@ class Findings(unittest.TestCase):
             self.assertIn("[%s](claims/%s.md)" % (c, c), section)
         self.assertGreaterEqual(len(self.ids()), 14)
 
+    def test_the_readme_draws_the_branches_from_the_records(self):
+        readme = read("README.md")
+        self.assertIn("```mermaid", readme)
+        section = readme[readme.index("## The branches"):readme.index("## What the project proposes")]
+        ids = [x.strip() for x in read("docs/BRANCHES.txt").splitlines() if x.strip() and not x.startswith("#")]
+        self.assertEqual(len(ids), 9)
+        for q in ids:
+            self.assertIn("[%s](questions/%s.md)" % (q, q), section)
+
     def test_the_template_has_no_number_typed_in(self):
         text = read("tools/readme-template.md")
         text = re.sub(r"`[^`]*`", "", text)

@@ -10,11 +10,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- |
 | Claims | 71: 5 assumed, 23 reported, 41 computed, 2 derived |
 | Questions | 11 open or proposed, of 37 |
-| Decisions | 14 in force, 1 superseded |
+| Decisions | 15 in force, 1 superseded |
 | Iterations | 28: 28 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
-| Open tasks | 20, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 40 neutral |
+| Open tasks | 21, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 41 neutral |
 
 ## What has been overturned
 

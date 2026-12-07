@@ -6,6 +6,7 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] The programme is named the Galactic Fingerprint (D-0016): a region is described by a vector of features, compared with our own neighbourhood, and the question is whether the similarity survives the observation; the README gains a diagram and a table of the branches generated from the question records; no result is evidence of life.
 ## 0.28.0 (2026-12-07)
 
 - [neutral] D-0015 sets the translation of what is seen above the question of D-0014; the literature of the nine branches was read in abstracts (I-0028, C-0071): the common scale of distortions (B) and the survival of similarity (A) were not found, the cross-checks in cosmology and astrobiology are covered.
