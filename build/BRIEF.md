@@ -9,10 +9,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 60: 5 assumed, 12 reported, 41 computed, 2 derived |
-| Questions | 2 open or proposed, of 22 |
+| Questions | 3 open or proposed, of 23 |
 | Decisions | 13 in force, 1 superseded |
 | Iterations | 21: 21 closed |
-| Sources | 29: 7 abstract, 8 extract, 3 secondary, 11 not read |
+| Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 9 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 33 neutral |
 
@@ -89,6 +89,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
+| [Q-0023](../questions/Q-0023.md) | On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? | proposed | data | The table per cell of the posteriors from the velocity alone, the stars alone and both; the calibration (sign, amplitude, systemic velocity, model error); the outcome against the manifest. |
 
 ## Iterations under way
 
