@@ -23,17 +23,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.18.0**, released 2026-12-07.
+**Version 0.19.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0018](iterations/I-0018.md) Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer?
-  - Question: [Q-0019](questions/Q-0019.md) Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer?
+- Last closed iteration: [I-0019](iterations/I-0019.md) Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine?
+  - Question: [Q-0020](questions/Q-0020.md) Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine?
   - Decision: 1.
   - Direction of its changes: neutral
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.19`
+  - To be worked on the branch `version/0.20`
 
 ## What has been overturned
 
@@ -41,7 +41,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-57 claims stand: 5 assumed, 9 reported, 41 computed, 2 derived.
+58 claims stand: 5 assumed, 10 reported, 41 computed, 2 derived.
 
 - [C-0001](claims/C-0001.md) · assumption, assumed · Every model of this programme (the observation operator, the reconstruction models M0 to M8, the evolution of a state) is built on standard physics: special and general relativity in the regime each model states, the standard cosmological…
 - [C-0002](claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocent…
@@ -100,6 +100,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0055](claims/C-0055.md) · observation, computed · On 2026-12-07 the method of iteration 0.13, unchanged, applied to 93 cells of 30 arcsec of PHAT brick 14 (azimuth -43 degrees, 13.5 kpc) gave a median reddening of 0.08 to 0.24 mag (median 0.13), with 9 cells at 0.2 mag or more: fewer than…
 - [C-0056](claims/C-0056.md) · observation, computed · On 2026-12-07, with the 7 cells of azimuth 0 to 90 degrees of each of the 6 radii sharing one rotation amplitude fitted from the cells (300 draws of whole rings per radius), the median width of the velocity posterior in the 21 cells that h…
 - [C-0057](claims/C-0057.md) · observation, reported · On 2026-12-07 a clone of clickbytes/GERG (branch version/0.17) in an empty directory, with Python 3.14.7 and numpy 2.5.4 and without scipy, ran analysis/q0015/run.py --write (13.7 seconds) and analysis/q0018/run.py --write (17.9 seconds):…
+- [C-0058](claims/C-0058.md) · observation, reported · On 2026-12-07, in the run of the CI on the branch version/0.19 (run 47737613182 of clickbytes/GERG), the step that runs analysis/q0015/run.py --write and analysis/q0018/run.py --write and then `git diff --exit-code -- analysis/results` suc…
 
 ## What is open, and who has to move it
 
@@ -108,19 +109,18 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 | data (the project can do these unaided) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?<br>Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0019 Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values<br>T-0020 Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade<br>T-0024 A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison<br>T-0025 A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains |
 | access | T-0018 Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints<br>T-0022 Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made |
 | author | T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0003 Choose the ABI of hand-written assembly: System V through WSL2, or Win64<br>T-0004 Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE<br>T-0007 Decide whether the drafted test cases are opened as issues in MATTER and BABE<br>T-0009 Confirm that GENESIS is the predecessor of BABE and not a separate repository<br>T-0010 Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R<br>T-0011 Decide whether the journal check and qualified identifiers are offered to research-boilerplate |
-| person | Q-0020 Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine?<br>T-0026 A CI step that regenerates the synthetic tables of the depth line and compares them with git, to check byte equality on another machine |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.19.0 | 2026-12-07 | [I-0019](iterations/I-0019.md) | Q-0020 Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine? | 1. | no | neutral | [v0.19.0](https://github.com/clickbytes/GERG/tree/v0.19.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.19.0) |
 | 0.18.0 | 2026-12-07 | [I-0018](iterations/I-0018.md) | Q-0019 Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer? | 1. | no | neutral | [v0.18.0](https://github.com/clickbytes/GERG/tree/v0.18.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.18.0) |
 | 0.17.0 | 2026-12-07 | [I-0017](iterations/I-0017.md) | Q-0018 How much of the leverage of the Doppler shift on the vertical offset of the gas survives when the rotation amplitude is fitted from the cells of a ring and the non-circular motions are coherent between cells? | 1. | no | neutral | [v0.17.0](https://github.com/clickbytes/GERG/tree/v0.17.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.17.0) |
 | 0.16.0 | 2026-12-07 | [I-0016](iterations/I-0016.md) | Q-0017 Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model sits near 0.3 to 0.4, with the method fixed in iteration 0.13? | 1. | no | neutral | [v0.16.0](https://github.com/clickbytes/GERG/tree/v0.16.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.16.0) |
 | 0.15.0 | 2026-12-07 | [I-0015](iterations/I-0015.md) | Q-0016 In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable? | 1. | no | neutral | [v0.15.0](https://github.com/clickbytes/GERG/tree/v0.15.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.15.0) |
-| 0.14.0 | 2026-12-07 | [I-0014](iterations/I-0014.md) | Q-0015 On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable? | 1. | no | neutral | [v0.14.0](https://github.com/clickbytes/GERG/tree/v0.14.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.14.0) |
 
-The 5 newest of 18. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 19. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

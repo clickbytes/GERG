@@ -32,7 +32,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0009](tasks/T-0009.md) · Confirm that GENESIS is the predecessor of BABE and not a separate repository · needs author · raised in 0.1.0
 - [T-0018](tasks/T-0018.md) · Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints · needs access · raised in 0.6.0
 - [T-0022](tasks/T-0022.md) · Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made · needs access · raised in 0.12.0
-- [T-0026](tasks/T-0026.md) · A CI step that regenerates the synthetic tables of the depth line and compares them with git, to check byte equality on another machine · needs person · raised in 0.18.0
 
 ## Blocked
 
@@ -40,4 +39,4 @@ Nothing.
 
 ## Closed
 
-5 done.
+6 done.
