@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.12.0 | 2026-12-07 | [I-0012](iterations/I-0012.md) | Q-0013 Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? | 1. | yes | neutral | [v0.12.0](https://github.com/clickbytes/GERG/tree/v0.12.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.12.0) |
 | 0.11.0 | 2026-12-07 | [I-0011](iterations/I-0011.md) | Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | 1. | no | neutral | [v0.11.0](https://github.com/clickbytes/GERG/tree/v0.11.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-07 | [I-0010](iterations/I-0010.md) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | 1. | no | neutral | [v0.10.0](https://github.com/clickbytes/GERG/tree/v0.10.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-07 | [I-0009](iterations/I-0009.md) | Q-0010 What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? | 1. | no | neutral | [v0.9.0](https://github.com/clickbytes/GERG/tree/v0.9.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.9.0) |
@@ -18,4 +19,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0003 Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | 1. | no | neutral | [v0.2.0](https://github.com/clickbytes/GERG/tree/v0.2.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0002 Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | 1. | yes | neutral | [v0.1.0](https://github.com/clickbytes/GERG/tree/v0.1.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.1.0) |
 
-In progress: version 0.12.0, on the branch `version/0.12`; not released.
+No version is in progress.

@@ -21,6 +21,7 @@ Counted by iterations released locally (merge commits on `main`, nothing pushed,
 | 0.9 | released locally | I-0009, D-0012, C-0043 |
 | 0.10 | released | I-0010, C-0044, C-0045: first brick of PHAT against the frame |
 | 0.11 | released | I-0011, C-0046: the deficit repeats in two bricks |
+| 0.12 | released | I-0012, D-0014, C-0047 to C-0049: the literature gate, go; the aim narrowed |
 
 ## 1. Overview
 
@@ -209,3 +210,36 @@ The aim for the next stage: GERG gives other scientists a result they can check,
 - C3. External review: observers' comments integrated by the skill `integrate-review`; issues in related repositories if the author agrees (T-0007); assembly and GPU only if a profile asks (T-0008, D-0010).
 
 Decisions that are the author's: T-0001, the preprint and its DOI, issues in other repositories, the expansion of the acronym (D-0013).
+
+## 8. The plan of 2026-12-07, after the narrowing (D-0014)
+
+The aim is the depth of the HI of M31 relative to its stars, from the Doppler shift and from the extinction of resolved stars. Three branches, from the top.
+
+**A. Foundation: is it new, and does the code work on real data**
+
+- A1 (0.12): literature with a gate; Q-0013; the result is go, extend or change (I-0012).
+- A2 (0.12): D-0014, the narrowed aim.
+- A3 (0.13): reproduce the reddened fraction of PHAT XX in brick 15 from the catalogue; gate: agreement with the published values within their uncertainty, before B2.
+
+**B. The test of H1: the Doppler shift alone against the Doppler shift with extinction**
+
+- B1 (0.14): a synthetic disc with known truth, generator and solver apart; the depth posterior from the cube alone and with extinction; the swap of layers as negative control; the width, the coverage and the regions where it is not identifiable.
+- B2 (0.15): real data in the region of bricks 13 and 15: a cut of the LGLBS cube, a rotation model with 3D-Barolo as baseline (T-0014), the extinction of PHAT; the product is a map of which velocity component lies in front of or behind the stellar layer, with its uncertainty and the regions not identifiable.
+- B3 (0.16): robustness: the gas-to-dust ratio, the extinction law, the rotation model, a region kept out, a PHAST brick on the other side for the symmetry.
+
+**C. Value outside**
+
+- C1: an outside astronomer reads a two-page summary (the author decides).
+- C2 (0.17): a short paper, RNAAS or arXiv (endorsement), with the data and the code on Zenodo (the author decides).
+- C3: reproduction from a clean clone in one command; the catalogue of HI components with their depth class as a resource.
+
+| Version | Step | Gate |
+| --- | --- | --- |
+| 0.12 | A1 and A2 | go, extend or change; D-0014 |
+| 0.13 | A3 | agreement with PHAT XX |
+| 0.14 | B1 | the solver matches the truth on the synthetic disc |
+| 0.15 | B2 | the first map of depth |
+| 0.16 | B3 | the result survives the changed assumptions |
+| 0.17 | C | ready to send; the sending is the author's |
+
+The main scientific risk is that nearly all the gas lies in the midplane layer, so that extinction does not separate depth; the result is then a measured limit of identifiability, which the aim admits (D-0005) and which makes a smaller paper.

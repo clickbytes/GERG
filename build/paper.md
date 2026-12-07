@@ -38,6 +38,7 @@ Standard physics is the baseline throughout (C-0001). Work done to look around b
 | [D-0011](../decisions/D-0011.md) | The solver of I-0008 marginalises the completeness curve and integrates each bin; the world's nuisance is drawn from the solver's priors | 2026-12-07 |
 | [D-0012](../decisions/D-0012.md) | After the first measured limit the next iteration tests the dust density before the hierarchical posterior of 0.10 | 2026-12-07 |
 | [D-0013](../decisions/D-0013.md) | The programme is named GERG, the Galactic Environment Reconstruction Gauge, and lives at clickbytes/GERG | 2026-12-07 |
+| [D-0014](../decisions/D-0014.md) | The aim is narrowed to the depth of HI relative to the stars of M31, from velocity and from extinction | 2026-12-07 |
 
 ## 2. Claims and their evidence
 
@@ -91,6 +92,9 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0044](../claims/C-0044.md) | In an aperture of 81 arcseconds at the centre of PHAT brick 15 (about 10.6 kpc deprojected) the version 2 star catalogue holds 105,732 stars, 20.4 per square arcsecond, and 0.465 of the stars the frame of I-0008 predicts between F475W 22 and 27, with every magnitude bin between 0.21 and 0.50 | observation | computed | unknown | not compared |
 | [C-0045](../claims/C-0045.md) | The observed F475W counts in that aperture rise to a peak between 27.0 and 27.5 mag and fall by half by 28.5, so the catalogue's completeness turns over about 0.5 mag fainter than the outer-disc limit of 27.7 minus its width and well fainter than the crowded limit of 26.0 | observation | computed | unknown | not compared |
 | [C-0046](../claims/C-0046.md) | In pre-registered grids of nine apertures in PHAT bricks 15 and 13 the ratio of catalogued stars (F475W 22 to 27) to the frame of I-0008 has a median of 0.285 and 0.399 and ranges from 0.11 to 0.47: the deficit repeats at about 0.4 and is lower at the edges of the footprint | observation | computed | unknown | not compared |
+| [C-0047](../claims/C-0047.md) | Murray et al. place velocity components of the HI of the Small Magellanic Cloud in front of and behind one another by comparing the extinction of young stars at different radial velocities | observation | reported | known | found in part |
+| [C-0048](../claims/C-0048.md) | No work was found that locates the HI velocity components of M31 in depth relative to its stars by stellar extinction, or that states where such a location is not identifiable | observation | reported | unknown | not found |
+| [C-0049](../claims/C-0049.md) | The reddened fraction f_red of Dalcanton et al. is the fraction of RGB stars behind the dust layer, runs from 20 to 80 percent across M31, and gives h_z/h_r = 0.14 and h_z = 770 pc under the assumption that each star is in front of or behind the dust | observation | reported | known | found in part |
 
 ## 3. What is open
 
@@ -100,4 +104,3 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0013](../questions/Q-0013.md) | Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? | proposed | data | A recorded search (queries fixed before it is run) and full reading of the nearest works: PHAT VIII and XX, the PHAT and PHAST extinction map of 2026, the work that ray-traces starlight through an HI cube of the Small M… |

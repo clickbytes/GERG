@@ -16,12 +16,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
-## Q-0013 · Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0013.md)
-
-**What would close it.** A recorded search (queries fixed before it is run) and full reading of the nearest works: PHAT VIII and XX, the PHAT and PHAST extinction map of 2026, the work that ray-traces starlight through an HI cube of the Small Magellanic Cloud, LGLBS, kinetic tomography. A decision: go (nobody has done it for M31), reproduce and extend, or change the question.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
@@ -34,3 +28,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0008](questions/Q-0008.md) · Does the extinction of resolved stars locate dust and gas in depth within a disc where kinematics cannot? · answered by I-0004
 - [Q-0009](questions/Q-0009.md) · What does a Synthetic Observer recover, feature by feature, of SOL-500 placed at the distance of M31? · answered by I-0008
 - [Q-0010](questions/Q-0010.md) · What do the measurements of 0.1 to 0.8 change in the lines of inquiry, and which assumptions does the programme still stand on? · answered by I-0009
+- [Q-0013](questions/Q-0013.md) · Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable? · answered by I-0012

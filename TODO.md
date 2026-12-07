@@ -25,10 +25,12 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0018](tasks/T-0018.md) · Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints · needs data · raised in 0.6.0
 - [T-0019](tasks/T-0019.md) · Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values · needs data · raised in 0.7.0
 - [T-0020](tasks/T-0020.md) · Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade · needs data · raised in 0.8.0
+- [T-0023](tasks/T-0023.md) · Reproduce the reddened fraction of PHAT XX in brick 15 from the catalogue (iteration 0.13, the gate before the depth test) · needs data · raised in 0.12.0
 
 ## Work that needs someone or something outside
 
 - [T-0009](tasks/T-0009.md) · Confirm that GENESIS is the predecessor of BABE and not a separate repository · needs author · raised in 0.1.0
+- [T-0022](tasks/T-0022.md) · Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made · needs access · raised in 0.12.0
 
 ## Blocked
 

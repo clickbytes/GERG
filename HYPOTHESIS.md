@@ -18,6 +18,8 @@ The programme follows five lines of inquiry. Each is a question, not a predictio
 - **H4.** Can choosing among models adaptively lower the cost of computation at the same error?
 - **H5.** What, if anything, do the features of an environment say about conditions for chemical organisation? Never read as evidence of life.
 
+**Current focus (D-0014).** The programme works on H1 for one question: how much of the depth of the HI gas of M31, relative to its stars, the Doppler shift gives alone and how much the extinction of resolved stars adds, region by region, with the regions where it is not identifiable named. H2 to H5 are parked until that has a result.
+
 ## When the aim is met
 
 For the features and regions chosen, each carries either a reconstruction with a calibrated uncertainty or a stated limit beyond which these data cannot decide it. A negative answer meets the aim as fully as a positive one: "not recoverable from these data" is a result.
