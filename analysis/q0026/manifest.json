@@ -1,0 +1,34 @@
+{
+  "question": "Q-0026",
+  "iteration": "I-0025",
+  "frozen": "2026-12-07, after the cube header was read (170 channels of 4.1238 km/s from +55.25 km/s downwards, 3129 by 3640 pixels, float64, K) and before any spectrum was read",
+  "inputs": {
+    "cube": "external/lglbs or D:/Git/lglbs_cube/m31_hilores.fits (checksum in data/inputs.tsv); velocity of channel k (zero-based) = 55.25270711 - 4.123801797 k km/s",
+    "cells": "the 45 cells of analysis/results/q0024.csv; the patch is the cells of brick 15, ring 10-11, with contains_stars_mean False (five); the others are the remaining 40"
+  },
+  "spectrum": "the mean over the finite pixels within 15 arcsec of the cell (the aperture of analysis/q0023/run.py) in each channel; the noise sigma is the robust standard deviation (1.4826 times the median absolute deviation) of the spectrum in the channels with velocity above +10 km/s, where there is no M31 emission",
+  "statistics": {
+    "peak_velocity": "the velocity of the highest channel, refined by the parabola through it and its two neighbours",
+    "cube_mom1": "the intensity-weighted mean velocity over the channels with S above 3 sigma",
+    "shift": "the absolute difference of peak_velocity and cube_mom1 in km/s",
+    "second_component": "a local maximum with velocity at least 25 km/s from the peak, S at least the larger of 5 sigma and 0.25 of the peak, and a minimum between the two below 0.8 of the lower of the two maxima",
+    "width": "the second moment of the channels above 3 sigma, in km/s"
+  },
+  "criteria": {
+    "patch_min_two_component_cells": 3,
+    "others_max_two_component_share": 0.2,
+    "share_difference_equal": 0.2,
+    "shift_ratio_equal": 2.0
+  },
+  "outcomes": {
+    "1": "the patch has a second component in at least 3 of its 5 cells and at most 20 percent of the other 40 cells have one: the line supports a second component or a layer, a reading in which the velocity centroid of the patch is not the gas of the disc",
+    "2": "the shares of cells with a second component differ by 20 percentage points or less between the patch and the others, and the median shift of the patch is at most 2 times that of the others: the line profile gives no support for non-circular motion in the patch; the offset reading stays open",
+    "3": "neither: the patch differs in the shift or the width but not by a second component, or the others also show second components in more than 20 percent of the cells; the cells are listed"
+  },
+  "not_done": [
+    "a fit of Gaussian components",
+    "the 0.8 km/s cube",
+    "the calibration ring's spectra",
+    "a test of the offset itself"
+  ]
+}

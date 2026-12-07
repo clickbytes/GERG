@@ -26,7 +26,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0020](tasks/T-0020.md) · Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade · needs data · raised in 0.8.0
 - [T-0024](tasks/T-0024.md) · A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison · needs data · raised in 0.13.0
 - [T-0025](tasks/T-0025.md) · A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains · needs data · raised in 0.14.0
-- [T-0028](tasks/T-0028.md) · Download the LGLBS cube of M31 (15.5 GB, m31_C+D+tp_hilores.fits) to D: and fit a warp or a variable inclination to the ring of C-0061; repeat the cells of C-0062 with the new model error · needs data · raised in 0.22.0
+- [T-0029](tasks/T-0029.md) · Fit one or two Gaussian components to the aperture spectra of the 45 footprint cells, take the disc component, and repeat the cells of C-0064 with its centroid · needs data · raised in 0.25.0
 
 ## Work that needs someone or something outside
 
@@ -39,4 +39,4 @@ Nothing.
 
 ## Closed
 
-8 done.
+9 done.

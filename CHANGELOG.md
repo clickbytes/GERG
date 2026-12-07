@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.25.0 (2026-12-07)
+
+- [neutral] The LGLBS cube was read in the footprint cells: the patch where velocity and stars disagree carries the Galactic foreground line at -2 km/s, and all cells of brick 14 carry a second M31 component 40 to 50 km/s below the disc peak; a single-layer velocity model is poor there (I-0025, C-0066, C-0067).
 ## 0.24.0 (2026-12-07)
 
 - [neutral] NASA ADS searched: no title among the citations of PHAT XX, Murray et al. and Yanchulova Merica-Jones et al. places the gas of an inclined disc in depth from extinction and velocity; shallow, by title (I-0024, C-0065).
