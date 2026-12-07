@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.26.0** · a research programme, not peer reviewed
+**Version 0.27.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 69: 5 assumed, 21 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 28 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 26: 26 closed |
+| Iterations | 27: 1 running, 26 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 38 neutral |
@@ -102,7 +102,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0027](../iterations/I-0027.md) · running · Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? · on Q-0028
 
 ## What waits for a decision or for someone outside
 

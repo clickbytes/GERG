@@ -43,7 +43,7 @@ The data are the public PHAT v2 catalogues and the public LGLBS HI v1.0 release 
 
 ## State
 
-**Version 0.26.0**, released 2026-12-07.
+**Version 0.27.0**, in progress, draft: this is not a release. The last released version is 0.26.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -51,9 +51,10 @@ The data are the public PHAT v2 catalogues and the public LGLBS HI v1.0 release 
   - Question: [Q-0027](questions/Q-0027.md) After a one- or two-Gaussian decomposition of the aperture spectra of the 45 footprint cells, does the velocity of the disc component still disagree with the offset from the stars in the patch of brick 15, and does the leverage of brick 14 survive?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0027](iterations/I-0027.md) Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? · running · on the branch `version/0.27`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.27`
+  - To be worked on the branch `version/0.28`
 
 ## What has been overturned
 
