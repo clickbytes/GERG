@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 54: 5 assumed, 8 reported, 39 computed, 2 derived |
-| Questions | 3 open or proposed, of 17 |
+| Claims | 55: 5 assumed, 8 reported, 40 computed, 2 derived |
+| Questions | 2 open or proposed, of 17 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 16: 1 running, 15 closed |
+| Iterations | 16: 16 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 9 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 27 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 28 neutral |
 
 ## What has been overturned
 
@@ -76,6 +76,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0052](../claims/C-0052.md) · observation, computed · On 2026-12-07 in 42 cells (analysis/results/q0015.csv), with a prior of 0.3 kpc and the width as the median posterior sd over 300 draws: the velocity alone gave 0.999 of the prior on the minor axis (azimuth 90, where the velocity is zero whatever the height),…
 - [C-0053](../claims/C-0053.md) · observation, computed · On 2026-12-07, in the same 42 cells with the dust screen placed at z_g plus a random offset of standard deviation 0.15 kpc (control N1, seed 1), the mean coverage of the 90 percent interval was 0.362 for the stars alone, 0.367 for both and 0.888 for the veloc…
 - [C-0054](../claims/C-0054.md) · observation, computed · On 2026-12-07 the solver of I-0014 (300 truths per brick, seed 0) gave, at the sky position of each of the 23 PHAT bricks (centres from the median of rows of the star catalogues; deprojected with a position angle of 37.7 degrees, 77 degrees and 776 kpc), a wi…
+- [C-0055](../claims/C-0055.md) · observation, computed · On 2026-12-07 the method of iteration 0.13, unchanged, applied to 93 cells of 30 arcsec of PHAT brick 14 (azimuth -43 degrees, 13.5 kpc) gave a median reddening of 0.08 to 0.24 mag (median 0.13), with 9 cells at 0.2 mag or more: fewer than the 10 the rule req…
 
 ## Open questions
 
@@ -83,11 +84,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0017](../questions/Q-0017.md) | Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model sits near 0.3 to 0.4, with the method fixed in iteration 0.13? | proposed | data | A prediction fixed before the catalogue is read, with a correlation criterion that a constant cannot pass; the fit with the first run kept; an outcome of agreement, bias or untestability. |
 
 ## Iterations under way
 
-- [I-0016](../iterations/I-0016.md) · running · Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model varies from about 0.1 to 0.4, with the method fixed in iteration 0.13? · on Q-0017
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -103,6 +103,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.15.0 (2026-12-07)**
+**0.16.0 (2026-12-07)**
 
-- [neutral] Where the Doppler shift has leverage among the 23 PHAT bricks: 6 of 23 are below 0.7 of the prior (the best 0.64), all on the far side; bricks 13 and 15, used so far, have 0.90 and 0.81. The LGLBS cube of M31 was not reached (503 and 404 from the data centre; the address is from a summary of a paper), which is recorded as a block of access (I-0015, C-0054, T-0018).
+- [neutral] The off-axis test of the reddened fraction could not be made as fixed: in PHAT brick 14 (far side, 13.5 kpc) only 9 of 93 cells have enough reddening (rule: 10); the 9 agree with the geometric model (I-0016, C-0055). Where the model has leverage PHAT has little dust, so the gate rests on the weak reproduction of brick 15.

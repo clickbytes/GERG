@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.16.0 (2026-12-07)
+
+- [neutral] The off-axis test of the reddened fraction could not be made as fixed: in PHAT brick 14 (far side, 13.5 kpc) only 9 of 93 cells have enough reddening (rule: 10); the 9 agree with the geometric model (I-0016, C-0055). Where the model has leverage PHAT has little dust, so the gate rests on the weak reproduction of brick 15.
 ## 0.15.0 (2026-12-07)
 
 - [neutral] Where the Doppler shift has leverage among the 23 PHAT bricks: 6 of 23 are below 0.7 of the prior (the best 0.64), all on the far side; bricks 13 and 15, used so far, have 0.90 and 0.81. The LGLBS cube of M31 was not reached (503 and 404 from the data centre; the address is from a summary of a paper), which is recorded as a block of access (I-0015, C-0054, T-0018).

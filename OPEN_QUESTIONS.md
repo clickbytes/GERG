@@ -16,12 +16,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repeated on the frame that fits; the outcome stated before the rerun.
 
-## Q-0017 · Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model sits near 0.3 to 0.4, with the method fixed in iteration 0.13?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0017.md)
-
-**What would close it.** A prediction fixed before the catalogue is read, with a correlation criterion that a constant cannot pass; the fit with the first run kept; an outcome of agreement, bias or untestability.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the hypothesis, stated so that an observation could refute it? · answered by D-0005
@@ -38,3 +32,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0014](questions/Q-0014.md) · Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires? · answered by I-0013
 - [Q-0015](questions/Q-0015.md) · On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable? · answered by I-0014
 - [Q-0016](questions/Q-0016.md) · In which PHAT bricks does the Doppler shift have leverage on the vertical offset of the gas, so that it can check the dust-gas coupling, and is the LGLBS cube of M31 reachable? · answered by I-0015
+- [Q-0017](questions/Q-0017.md) · Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model sits near 0.3 to 0.4, with the method fixed in iteration 0.13? · answered by I-0016
