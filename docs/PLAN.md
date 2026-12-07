@@ -22,6 +22,7 @@ Counted by iterations released locally (merge commits on `main`, nothing pushed,
 | 0.10 | released | I-0010, C-0044, C-0045: first brick of PHAT against the frame |
 | 0.11 | released | I-0011, C-0046: the deficit repeats in two bricks |
 | 0.12 | released | I-0012, D-0014, C-0047 to C-0049: the literature gate, go; the aim narrowed |
+| 0.13 | released | I-0013, C-0050: f_red of PHAT XX reproduced in brick 15, weakly |
 
 ## 1. Overview
 

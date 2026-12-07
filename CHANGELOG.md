@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.13.0 (2026-12-07)
+
+- [neutral] Gate A3 of the depth line passed in a weak form: a two-component fit of the colour of red giants in 147 cells of PHAT brick 15 gives a reddened fraction that follows the geometry of a thick disc at 77 degrees within 0.12 in the 36 cells with enough reddening; the brick lies on the major axis, where the model varies little, so the test has little leverage (I-0013, C-0050).
 ## 0.12.0 (2026-12-07)
 
 - [neutral] The aim is narrowed to the depth of the HI of M31 relative to its stars, from the Doppler shift and from the extinction of resolved stars (D-0014, formulation changed). Five recorded searches and the partial reading of five works found the idea for the Small Magellanic Cloud (Murray et al. 2023) and no work for M31; the novelty stays unknown until the full reading and NASA ADS (I-0012, C-0047 to C-0049, T-0022). H2 to H5 are parked.

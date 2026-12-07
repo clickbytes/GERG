@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.12.0** · a research programme, not peer reviewed
+**Version 0.13.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -95,6 +95,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0047](../claims/C-0047.md) | Murray et al. place velocity components of the HI of the Small Magellanic Cloud in front of and behind one another by comparing the extinction of young stars at different radial velocities | observation | reported | known | found in part |
 | [C-0048](../claims/C-0048.md) | No work was found that locates the HI velocity components of M31 in depth relative to its stars by stellar extinction, or that states where such a location is not identifiable | observation | reported | unknown | not found |
 | [C-0049](../claims/C-0049.md) | The reddened fraction f_red of Dalcanton et al. is the fraction of RGB stars behind the dust layer, runs from 20 to 80 percent across M31, and gives h_z/h_r = 0.14 and h_z = 770 pc under the assumption that each star is in front of or behind the dust | observation | reported | known | found in part |
+| [C-0050](../claims/C-0050.md) | In brick 15 a two-component fit of the colour of red giant stars gives a reddened fraction that agrees with the geometry of a thick disc of h_z = 770 pc at 77 degrees to within 0.12 in all 36 cells with a median reddening of 0.2 mag or more, with a mean difference of -0.001, but the test has little leverage | observation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -104,4 +105,3 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0014](../questions/Q-0014.md) | Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires? | proposed | data | A prediction fixed before the fit, with a band of agreement per cell and over the brick; the fit on brick 15 with its first run kept; an outcome of agreement, of a bias or of a failure of the method. |

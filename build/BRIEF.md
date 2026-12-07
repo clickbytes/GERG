@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.12.0** · a research programme, not peer reviewed
+**Version 0.13.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 49: 5 assumed, 8 reported, 34 computed, 2 derived |
-| Questions | 3 open or proposed, of 14 |
+| Claims | 50: 5 assumed, 8 reported, 35 computed, 2 derived |
+| Questions | 2 open or proposed, of 14 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 12: 12 closed |
+| Iterations | 13: 13 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 19, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 24 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 25 neutral |
 
 ## What has been overturned
 
@@ -71,6 +71,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0047](../claims/C-0047.md) · observation, reported · Murray et al. (arXiv 2312.07750) match young red supergiants with Gaia and APOGEE radial velocities to GASKAP-HI structures and compare the extinction towards stars of different radial velocity, under the stated assumption that the gas, the dust and the young…
 - [C-0048](../claims/C-0048.md) · observation, reported · In five recorded searches of 2026-12-07 (sources/searches/2026-12-07-*.md, a general web search with about ten hits each, and extended mode) and in the abstracts and parts read of S-0015, S-0024, S-0025, S-0026, S-0027 and S-0028, no work was found that assig…
 - [C-0049](../claims/C-0049.md) · observation, reported · Dalcanton et al. 2023 (PHAT XX) define f_red = Sigma_behind / (Sigma_in front + Sigma_behind), the fraction of red giant branch stars that lie behind the dust layer of M31, measured per pixel of about 25 pc from the F110W-F160W colour-magnitude diagram; it va…
+- [C-0050](../claims/C-0050.md) · observation, computed · On 2026-12-07 the fit of analysis/q0014/fred.py to the F110W-F160W colour of red giants (F160W 19.5 to 21.5) in 147 cells of 30 arcsec of PHAT brick 15 gave f_red between 0.26 and 0.68 (median 0.51); the model of C-0049 (h_r 5.5 kpc, h_z 0.77 kpc, 77 degrees,…
 
 ## Open questions
 
@@ -78,7 +79,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0014](../questions/Q-0014.md) | Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires? | proposed | data | A prediction fixed before the fit, with a band of agreement per cell and over the brick; the fit on brick 15 with its first run kept; an outcome of agreement, of a bias or of a failure of the method. |
 
 ## Iterations under way
 
@@ -97,6 +97,6 @@ None.
 
 ## Latest released changes
 
-**0.12.0 (2026-12-07)**
+**0.13.0 (2026-12-07)**
 
-- [neutral] The aim is narrowed to the depth of the HI of M31 relative to its stars, from the Doppler shift and from the extinction of resolved stars (D-0014, formulation changed). Five recorded searches and the partial reading of five works found the idea for the Small Magellanic Cloud (Murray et al. 2023) and no work for M31; the novelty stays unknown until the full reading and NASA ADS (I-0012, C-0047 to C-0049, T-0022). H2 to H5 are parked.
+- [neutral] Gate A3 of the depth line passed in a weak form: a two-component fit of the colour of red giants in 147 cells of PHAT brick 15 gives a reddened fraction that follows the geometry of a thick disc at 77 degrees within 0.12 in the 36 cells with enough reddening; the brick lies on the major axis, where the model varies little, so the test has little leverage (I-0013, C-0050).
