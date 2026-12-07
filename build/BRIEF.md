@@ -13,7 +13,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 13 in force, 1 superseded |
 | Iterations | 21: 21 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
-| Open tasks | 20, of which 9 wait for a decision or for someone outside |
+| Open tasks | 19, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 33 neutral |
 
 ## What has been overturned
@@ -104,7 +104,6 @@ None.
 - [T-0009](../tasks/T-0009.md) · work · needs author · Confirm that GENESIS is the predecessor of BABE and not a separate repository
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Decide whether the journal check and qualified identifiers are offered to research-boilerplate
-- [T-0018](../tasks/T-0018.md) · work · needs access · Fetch the catalogues and cubes of the M31 layers into external/, with checksums, and compute the coverage of the candidate regions from the footprints
 - [T-0022](../tasks/T-0022.md) · work · needs access · Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made
 
 ## Latest released changes
