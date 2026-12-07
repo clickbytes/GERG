@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.10.0** · a research programme, not peer reviewed
+**Version 0.11.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 45: 5 assumed, 5 reported, 33 computed, 2 derived |
+| Claims | 46: 5 assumed, 5 reported, 34 computed, 2 derived |
 | Questions | 2 open or proposed, of 12 |
 | Decisions | 12 in force, 1 superseded |
-| Iterations | 10: 10 closed |
+| Iterations | 11: 11 closed |
 | Sources | 23: 7 abstract, 2 extract, 3 secondary, 11 not read |
 | Open tasks | 17, of which 7 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 22 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 23 neutral |
 
 ## What has been overturned
 
@@ -67,6 +67,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0043](../claims/C-0043.md) · computation, computed · On 2026-12-07 a script (analysis/q0010/check.py) recomputed 19 numbers typed in the statements of claims from the saved tables of I-0007 and I-0008; 16 were the same and 3 differed: the median extinction of the holdout (0.3075 rounded up), the range of the ra…
 - [C-0044](../claims/C-0044.md) · observation, computed · On 2026-12-07 the star catalogue of PHAT brick 15 (hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_..._v2_st.fits, 5,505,771 stars, SHA-256 in data/inputs.tsv) holds 105,732 stars within 40.6 arcseconds of the median position of the brick (RA 11.23811,…
 - [C-0045](../claims/C-0045.md) · observation, computed · In the aperture of C-0044 the counts per half magnitude in F475W (Vega) are 4,688 at 25.0, 9,448 at 25.5, 14,792 at 26.0, 17,584 at 26.5, 17,976 at 27.0, 14,646 at 27.5, 8,569 at 28.0 and 4,640 at 28.5: the differential counts peak at 27.0 to 27.5 and have fa…
+- [C-0046](../claims/C-0046.md) · observation, computed · On 2026-12-07, in a 3 by 3 grid of apertures of 81 arcseconds per brick fixed before brick 13 was fetched, all 18 apertures held at least 3000 stars; the ratio of the stars between F475W 22 and 27 to the frame's 107,927 was in brick 15 from 0.113 to 0.465 (me…
 
 ## Open questions
 
@@ -91,7 +92,6 @@ None.
 
 ## Latest released changes
 
-**0.10.0 (2026-12-07)**
+**0.11.0 (2026-12-07)**
 
-- [neutral] First contact of the frame with a real catalogue: in an aperture of 81 arcseconds at the centre of PHAT brick 15 (about 10.6 kpc deprojected) there are 0.465 of the stars the frame of the Synthetic Observer predicts (outcome 2 of the prediction, by 0.035), at every magnitude, so the deficit is population, dust or thickness and not completeness; the turnover of the counts is at F475W 27.0 to 27.5 (I-0010, C-0044, C-0045). The release workflow now installs numpy. One brick, one aperture; the limit of I-0008 is to be restated with measured quantities before it is quoted for M31.
-- [neutral] The programme is renamed GERG, the Galactic Environment Reconstruction Gauge, at the repository clickbytes/GERG; the package is `gerg` (D-0013). Records of what was decided before keep the old name.
+- [neutral] The deficit of the frame against PHAT repeats: in pre-registered grids of nine apertures in bricks 15 and 13 the catalogued stars are 0.285 and 0.399 of the frame's (medians), 0.41 inside the footprint, so the frame overstates them by a factor of 2 to 3 at about 10 kpc on the northeast side (I-0011, C-0046). Two bricks of one side; population, dust and thickness are not separated.
