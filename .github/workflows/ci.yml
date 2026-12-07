@@ -42,6 +42,14 @@ jobs:
           python -m pip install uv
           uv pip install --system numpy scipy
 
+      # I-0019: the synthetic tables of the depth line are regenerated and must equal those in git, byte for byte.
+      # A difference is a result (the differing digits are in the log), and the step fails on it.
+      - name: Regenerate the synthetic tables and compare them with git
+        run: |
+          python analysis/q0015/run.py --write
+          python analysis/q0018/run.py --write
+          git diff --exit-code -- analysis/results
+
       - name: Every test suite
         run: python build.py --test
 
