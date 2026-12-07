@@ -17,23 +17,23 @@ The programme follows five lines of inquiry. Each is a question, not a predictio
 - **H4.** Can choosing among models adaptively lower the cost of computation at the same error?
 - **H5.** What, if anything, do the features of an environment say about conditions for chemical organisation? Never read as evidence of life.
 
-**Current focus (D-0014).** The programme works on H1 for one question: how much of the depth of the HI gas of M31, relative to its stars, the Doppler shift gives alone and how much the extinction of resolved stars adds, region by region, with the regions where it is not identifiable named. H2 to H5 are parked until that has a result.
+**Current focus (D-0014).** The programme works on H1 for one question: how much of the depth of the HI gas of M31, relative to its stars, the Doppler shift gives alone and how much the extinction of resolved stars adds, region by region, with the regions where it is not identifiable named. H2 to H5 are parked until that has a result. **First result (I-0022, C-0062):** in the footprint of PHAT bricks 14 and 15 the extinction of stars gives the offset of the gas layer to about 100 pc, the Doppler shift of the real HI adds at most 4 percent and agrees with it in 45 of 45 cells, which is a weak check that the dust follows the gas.
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
 ## State
 
-**Version 0.21.0**, released 2026-12-07.
+**Version 0.22.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0021](iterations/I-0021.md) Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics?
-  - Question: [Q-0022](questions/Q-0022.md) Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics?
+- Last closed iteration: [I-0022](iterations/I-0022.md) On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction?
+  - Question: [Q-0023](questions/Q-0023.md) On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction?
   - Decision: 1.
   - Direction of its changes: neutral
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.22`
+  - To be worked on the branch `version/0.23`
 
 ## What has been overturned
 
@@ -41,7 +41,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-60 claims stand: 5 assumed, 12 reported, 41 computed, 2 derived.
+62 claims stand: 5 assumed, 14 reported, 41 computed, 2 derived.
 
 - [C-0001](claims/C-0001.md) · assumption, assumed · Every model of this programme (the observation operator, the reconstruction models M0 to M8, the evolution of a state) is built on standard physics: special and general relativity in the regime each model states, the standard cosmological…
 - [C-0002](claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocent…
@@ -103,12 +103,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 - [C-0058](claims/C-0058.md) · observation, reported · On 2026-12-07, in the run of the CI on the branch version/0.19 (run 47737613182 of clickbytes/GERG), the step that runs analysis/q0015/run.py --write and analysis/q0018/run.py --write and then `git diff --exit-code -- analysis/results` suc…
 - [C-0059](claims/C-0059.md) · observation, reported · Section 5.3 of Dalcanton et al.
 - [C-0060](claims/C-0060.md) · observation, reported · Abstract of arXiv 2010.11181: the dust lies on the near side of the stars by 3.22 (+1.69, -1.44) kpc, with a reddened fraction of 73 percent and a stellar FWHM of about 11.3 kpc.
+- [C-0061](claims/C-0061.md) · observation, reported · On 2026-12-07 the first run of analysis/q0023/run.py on the strict first-moment map of LGLBS v1.0 (native beam 24.1 arcsec, LSRK) fitted v = v_sys + c V(R) (x0/R) sin 77 degrees with V(R) = 250 (1 - exp(-R/1.5)) km/s and z_g = 0 in 5359 ce…
+- [C-0062](claims/C-0062.md) · observation, reported · On 2026-12-07, first run of analysis/q0023/run.py with the calibration of C-0061 (sigma_v 13.8 km/s in quadrature with the error of the first moment) and a Gaussian likelihood of f_red with sd 0.06 around the model fraction: all 45 cells w…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?<br>Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?<br>Q-0023 On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0019 Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values<br>T-0020 Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade<br>T-0024 A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison<br>T-0025 A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains |
+| data (the project can do these unaided) | Q-0011 Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?<br>Q-0012 Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?<br>T-0005 Source the working M31 parameters with their frames and versions<br>T-0006 Draft the first upstream test cases: depth degeneracy for MATTER, Sedov-Taylor blast for BABE<br>T-0008 Measure the roofline of the reference workstation<br>T-0014 Install 3D-Barolo and record its version and a reference run, for the baseline of model M1<br>T-0015 Read arXiv 2606.14973 (The Milky Way as a distant galaxy) and the other external-view mock studies before the central programme claims novelty<br>T-0016 Repeat the searches of I-0002 with NASA ADS access and Bayesian tilted-ring terms before any claim of novelty<br>T-0017 Source the characteristic times of HII regions, young massive stars and supernova remnants (C-0026) and rerun the table of I-0005<br>T-0019 Add to the SOL-500 vector the layers Gaia does not give: the 3D dust map (S-0001), HI and CO of the Milky Way, history, fields; and compare the Gaia numbers with published local values<br>T-0020 Separate the three mismatches of I-0008 (scale height, dust layer, radial gradient), measure the completeness curve by artificial star tests, and repeat with a dust prior of one decade<br>T-0024 A brick off the major axis for the reproduction of f_red and the published map for a cell-by-cell comparison<br>T-0025 A generator with correlated non-circular motions and a rotation curve fitted from the cube, to see how much of the velocity leverage of I-0014 remains<br>T-0028 Download the LGLBS cube of M31 (15.5 GB, m31_C+D+tp_hilores.fits) to D: and fit a warp or a variable inclination to the ring of C-0061; repeat the cells of C-0062 with the new model error |
 | access | T-0022 Read in full Murray et al. 2023, Dalcanton et al. 2023 and Sun et al. 2026 and check the novelty in NASA ADS before the claim of novelty is made |
 | author | T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0003 Choose the ABI of hand-written assembly: System V through WSL2, or Win64<br>T-0004 Choose the language of the native core: C17 with NASM and CUDA, or Rust as in BABE<br>T-0007 Decide whether the drafted test cases are opened as issues in MATTER and BABE<br>T-0009 Confirm that GENESIS is the predecessor of BABE and not a separate repository<br>T-0010 Decide whether the local Local Bubble supernova ledger becomes a versioned repository and an input to SOL-R<br>T-0011 Decide whether the journal check and qualified identifiers are offered to research-boilerplate |
 
@@ -116,13 +118,13 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.22.0 | 2026-12-07 | [I-0022](iterations/I-0022.md) | Q-0023 On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? | 1. | no | neutral | [v0.22.0](https://github.com/clickbytes/GERG/tree/v0.22.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.22.0) |
 | 0.21.0 | 2026-12-07 | [I-0021](iterations/I-0021.md) | Q-0022 Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics? | 1. | no | neutral | [v0.21.0](https://github.com/clickbytes/GERG/tree/v0.21.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.21.0) |
 | 0.20.0 | 2026-12-07 | [I-0020](iterations/I-0020.md) | Q-0021 Do the full texts of Murray et al. 2023 and Dalcanton et al. 2023 state a limit of identifiability of the depth of HI from stellar extinction, and does PHAT XX propose the combination with HI kinematics that this programme tests? | 1. | no | neutral | [v0.20.0](https://github.com/clickbytes/GERG/tree/v0.20.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.20.0) |
 | 0.19.0 | 2026-12-07 | [I-0019](iterations/I-0019.md) | Q-0020 Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine? | 1. | no | neutral | [v0.19.0](https://github.com/clickbytes/GERG/tree/v0.19.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.19.0) |
 | 0.18.0 | 2026-12-07 | [I-0018](iterations/I-0018.md) | Q-0019 Does a clean clone of the repository reproduce the saved tables of the synthetic part of the depth line byte for byte, with one command and numpy only, and can the line be read in two pages by an outside astronomer? | 1. | no | neutral | [v0.18.0](https://github.com/clickbytes/GERG/tree/v0.18.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.18.0) |
-| 0.17.0 | 2026-12-07 | [I-0017](iterations/I-0017.md) | Q-0018 How much of the leverage of the Doppler shift on the vertical offset of the gas survives when the rotation amplitude is fitted from the cells of a ring and the non-circular motions are coherent between cells? | 1. | no | neutral | [v0.17.0](https://github.com/clickbytes/GERG/tree/v0.17.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.17.0) |
 
-The 5 newest of 21. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 22. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
