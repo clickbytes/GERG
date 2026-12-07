@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.26.0** · a research programme, not peer reviewed
+**Version 0.27.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -115,6 +115,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0067](../claims/C-0067.md) | The second components of the footprint cells lie at -2 km/s, the Galactic foreground, in 9 cells of brick 15 including all 5 of the patch, and at -139 to -147 km/s, 40 to 50 km/s below the main peak, in all 9 cells of brick 14 | observation | reported | unknown | not compared |
 | [C-0068](../claims/C-0068.md) | With a two-Gaussian decomposition of the aperture spectra, the component nearer to the tilted-ring model taken as the disc makes 43 of the 45 footprint cells consistent with the stars, including 3 of the 5 patch cells and all 9 of brick 14, but the BIC chose two components in all 45 cells and the rule is circular | observation | reported | unknown | not compared |
 | [C-0069](../claims/C-0069.md) | With the strongest component taken as the disc, instead of the one nearer to the model, only 34 of the 45 footprint cells are consistent with the stars and none of the 9 of brick 14, whose strongest component lies a median 42 km/s from the tilted-ring model velocity while its weaker component lies within 5 km/s | observation | reported | unknown | not compared |
+| [C-0070](../claims/C-0070.md) | The abstracts of the five works nearest to the programme (Scylla IV and VI, the SMIDGE catalogue of 2025, Rathore et al. 2026, an AAS abstract of 2023) do not describe placing HI gas in depth from stellar extinction with HI velocities; the AAS abstract announces BEAST work on M31 and its 3-D structure | observation | reported | unknown | found in part |
 
 ## 3. What is open
 
@@ -124,4 +125,3 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
-| [Q-0028](../questions/Q-0028.md) | Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? | proposed | person | The abstracts quoted in a file of sources/searches, each judged against D-0014, and C-0065 and the summary restated. |
