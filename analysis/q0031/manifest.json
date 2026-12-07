@@ -1,0 +1,32 @@
+{
+ "iteration": "I-0030",
+ "question": "Q-0029",
+ "date": "2026-12-07",
+ "galaxy": "synthetic face-on disc on a 64 by 64 grid of 0.5 kpc pixels (32 kpc); four feature maps: gas (exponential disc 4 kpc scale times a smooth random field), metallicity (gradient -0.06 dex/kpc plus a smooth random field), dust (gas times metallicity), stellar age (smooth random field); the smooth fields are Gaussian-filtered noise of 2 kpc, fixed seeds",
+ "regions": "8 by 8 pixel blocks (4 kpc), 64 regions; the reference region is the one containing 8 kpc from the centre on the +x axis (the Sun's place); the true similarity of a region is minus the Euclidean distance of its standardised feature vector from the reference",
+ "distortions": {
+  "inclination_deg": [
+   0,
+   30,
+   60,
+   77
+  ],
+  "beam_fwhm_kpc": [
+   0.0,
+   1.0,
+   3.0
+  ],
+  "extinction": "the stellar-age feature is dimmed in the observation by exp(-tau/cos i) with tau = 0.5 times the dust map normalised to its median, other features not dimmed; compared with extinction off"
+ },
+ "observer": "samples the galaxy as seen on the sky (compression of the y axis by cos i, bilinear), blurs with the beam in sky pixels (gerg.window.Blur along each axis), averages the pixels inside the projected footprint of each region, standardises with the observed values; it knows the inclination exactly and the beam size; it does not correct for extinction",
+ "measure": "Spearman rank correlation of the true and the observed similarity over the 63 regions other than the reference, from gerg.window.rank_correlation; 200 draws of the random fields per cell of the sweep; mean and the 5th and 95th percentile reported; output analysis/results/q0031.csv",
+ "breaking_level": "the smallest inclination at which the mean rank correlation falls below 0.8, per beam and extinction setting",
+ "prediction": {
+  "face_on_no_beam_no_extinction": "mean rank correlation above 0.99 (the observer only resamples): probability 0.9",
+  "inclination_alone_77": "at 77 degrees with no beam and no extinction the mean stays above 0.9, because the observer deprojects exactly: probability 0.7",
+  "beam_3kpc": "a beam of 3 kpc lowers the mean below 0.8 at every inclination: probability 0.6",
+  "extinction": "extinction with inclination 77 lowers the mean by more than 0.1 relative to the same cell without extinction: probability 0.7",
+  "breaking": "there is a level at which the ranking breaks (mean below 0.8) within the sweep for at least one beam: probability 0.85",
+  "written": "before any code of the run. The operators of gerg.window are known; no result of this galaxy is"
+ }
+}

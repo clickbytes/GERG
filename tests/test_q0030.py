@@ -32,6 +32,11 @@ class Operators(unittest.TestCase):
         for op, xs, ys in cases:
             self.assertLess(dot_test(op, xs, ys), 1e-12, op.name)
 
+    def test_blur_with_a_kernel_longer_than_the_signal_keeps_the_shape_and_the_dot_test(self):
+        op = Blur(20.0)
+        self.assertEqual(op.forward(np.ones((3, 30))).shape, (3, 30))
+        self.assertLess(dot_test(op, (3, 30), (3, 30)), 1e-12)
+
     def test_blur_keeps_the_total_and_blend_adds_the_weight(self):
         x = np.zeros(41)
         x[20] = 1.0

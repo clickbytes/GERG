@@ -57,6 +57,10 @@ Abstracts of 35 ADS queries, ten works each (I-0028, T-0032). A: partly covered,
 
 `src/gerg/window/` holds five named linear operators (blur, blend, extinction, line of sight, distance error) with their adjoints and the dot-product test, and the survival width and error and the rank correlation (I-0029, C-0075, C-0076). Inclination and a two-dimensional point-spread operator are the first additions, needed by branch A.
 
+## First answer of branch A
+
+On a synthetic galaxy (I-0030, C-0077) the ranking of regions by similarity to a reference breaks first under uncorrected dust on one feature, next under a beam of the size of a region at 77 degrees, and not under inclination alone for an observer that knows the angle. It is a synthetic result and not M31.
+
 ## Order
 
 1. **B first, as a core** (operators, survival measure), re-running the existing M31 depth result through it as the first test of generality.

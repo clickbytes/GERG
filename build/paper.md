@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.29.0** · a research programme, not peer reviewed
+**Version 0.30.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -124,6 +124,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0074](../claims/C-0074.md) | Of the features of the Gaia vector of the neighbourhood of the Sun, only three groups (the bright part of the luminosity function, the median metallicity and the dust as a column) can be measured in a region of M31 with the PHAT and LGLBS data in hand, and only 7.9 percent by number of the Sun's stars brighter than M_G 8 lie in luminosity bins that PHAT can see at M31 | computation | computed | unknown | not compared |
 | [C-0075](../claims/C-0075.md) | A survival measure written independently of the depth solver, the posterior sd over the prior sd on a grid, reproduces the 135 widths of the 45 M31 cells of C-0062 to within 0.0005, and five named linear distortions (blur, blend, extinction, line of sight, distance error) pass the dot-product test of their adjoints at rounding level | computation | computed | unknown | not compared |
 | [C-0076](../claims/C-0076.md) | On the geometry of the 45 M31 cells with noise-free observations at a truth of zero, displacing the dust screen by 0.15 kpc from the gas raises the median survival error of the stars channel from 0.305 to 0.599, while a second HI component of 30 percent weight 45 km/s from the disc raises that of the velocity channel only from 0.915 to 0.982 | computation | computed | unknown | not compared |
+| [C-0077](../claims/C-0077.md) | On a synthetic galaxy of four features with the Sun's place as reference, an observer who knows the inclination keeps the rank correlation of true and observed similarity of regions at 1.000 under inclination alone and at 0.916 or more up to 60 degrees with a beam of 3 kpc, breaks it (mean 0.638) only at 77 degrees with that beam, and an uncorrected extinction of one feature, tau 0.5, breaks it at every inclination (0.725 face-on, 0.676 at 77 degrees) | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
