@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 76: 5 assumed, 25 reported, 44 computed, 2 derived |
+| Claims | 77: 5 assumed, 25 reported, 45 computed, 2 derived |
 | Questions | 10 open or proposed, of 37 |
 | Decisions | 15 in force, 1 superseded |
-| Iterations | 30: 1 running, 29 closed |
+| Iterations | 30: 30 closed |
 | Sources | 33: 2 fulltext, 7 abstract, 10 extract, 3 secondary, 11 not read |
 | Open tasks | 21, of which 9 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 46 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 47 neutral |
 
 ## What has been overturned
 
@@ -98,6 +98,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0074](../claims/C-0074.md) · computation, computed · On 2026-12-07, with analysis/t0036/manifest.json (rules and prediction frozen before the script) and analysis/t0036/run.py, applied to the reference sphere of analysis/results/q0005.csv (Gaia DR3, 500 light-years, I-0007): the distance modulus of M31 at 776 k…
 - [C-0075](../claims/C-0075.md) · computation, computed · On 2026-12-07, in iteration 0.29 with the manifest and prediction of analysis/q0030/manifest.json committed before the library: the package src/gerg/window holds the operators Blur, Blend, Extinction, LineOfSight and DistanceError with forward and adjoint, an…
 - [C-0076](../claims/C-0076.md) · computation, computed · On 2026-12-07, in iteration 0.29, with gerg.window.survival_error (the root of sd squared plus bias squared over the prior sd of 0.3 kpc) on the cells of analysis/results/q0023.csv: stars channel 0.305 without distortion and 0.599 with the dust displaced by 0…
+- [C-0077](../claims/C-0077.md) · computation, computed · On 2026-12-07, in iteration 0.30 with the manifest and prediction of analysis/q0031/manifest.json committed before the run: 200 draws of a 64 by 64 galaxy (0.5 kpc pixels; gas, metallicity, dust, stellar age), 64 regions of 4 kpc, reference at 8 kpc on the +x…
 
 ## Open questions
 
@@ -116,7 +117,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0030](../iterations/I-0030.md) · running · A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)? · on Q-0029
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -132,10 +133,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.29.0 (2026-12-07)**
+**0.30.0 (2026-12-07)**
 
-- [neutral] The Window has a first version: five operators with adjoints and a survival measure that reproduces the 135 widths of the M31 depth work; a ranking of two distortions on one case (I-0029, C-0075, C-0076).
-- [neutral] The Gaia vector of the Sun's neighbourhood was intersected with what PHAT and LGLBS give in M31: three feature groups are comparable now and 7.9 percent of the Sun's stars would be visible (T-0036, C-0074).
-- [neutral] The full text of Spitoni et al. 2014 was read: its habitable-zone calculation for M31 has no observational distortion, so the observational part of branch A stays open (T-0033, C-0073, S-0031).
-- [neutral] The galactic habitable zone of M31 has been computed by chemical evolution models (Spitoni et al. 2014); branch A is partly covered, its observational part open (T-0032, C-0072).
-- [neutral] The programme is named the Galactic Fingerprint (D-0016): a region is described by a vector of features, compared with our own neighbourhood, and the question is whether the similarity survives the observation; the README gains a diagram and a table of the branches generated from the question records; no result is evidence of life.
+- [neutral] Branch A has a first answer on a synthetic galaxy: where the ranking of regions by similarity to a reference breaks under inclination, beam and dust (I-0030, C-0077); a defect of Blur for kernels longer than the signal was fixed.
+- [neutral] Public disc data for branch C were read (DSHARP release page and exoALMA data page; one DSHARP image with its checksum) and five benchmark cases for branch D were listed (T-0034, T-0035, S-0032, S-0033).

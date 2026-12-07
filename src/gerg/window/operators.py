@@ -25,8 +25,14 @@ class Blur(Operator):
         k = np.exp(-0.5 * (np.arange(-half, half + 1) / sigma_pix) ** 2)
         self.kernel = k / k.sum()
 
+    def _row(self, v):
+        """Zero padded convolution cropped to the length of v, also when the kernel is longer than v."""
+        full = np.convolve(v, self.kernel, mode="full")
+        start = (len(self.kernel) - 1) // 2
+        return full[start:start + len(v)]
+
     def forward(self, x):
-        return np.apply_along_axis(lambda v: np.convolve(v, self.kernel, mode="same"), -1, np.asarray(x, dtype=float))
+        return np.apply_along_axis(self._row, -1, np.asarray(x, dtype=float))
 
     adjoint = forward
 

@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.30.0 | 2026-12-07 | [I-0030](iterations/I-0030.md) | Q-0029 A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)? | 1. | no | neutral | [v0.30.0](https://github.com/clickbytes/GERG/tree/v0.30.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.30.0) |
 | 0.29.0 | 2026-12-07 | [I-0029](iterations/I-0029.md) | Q-0030 B: can the distortions of an observation be put on one scale, as the share of the state that survives them, so that they can be ranked and compared across scales? | 1. | no | neutral | [v0.29.0](https://github.com/clickbytes/GERG/tree/v0.29.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.29.0) |
 | 0.28.0 | 2026-12-07 | [I-0028](iterations/I-0028.md) | Q-0029 A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)? | 1. | yes | neutral | [v0.28.0](https://github.com/clickbytes/GERG/tree/v0.28.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.28.0) |
 | 0.27.0 | 2026-12-07 | [I-0027](iterations/I-0027.md) | Q-0028 Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? | 1. | no | neutral | [v0.27.0](https://github.com/clickbytes/GERG/tree/v0.27.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.27.0) |
@@ -36,4 +37,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0003 Which existing methods already recover 3D structure from PPV data, and what do they leave to this programme? | 1. | no | neutral | [v0.2.0](https://github.com/clickbytes/GERG/tree/v0.2.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0002 Can PPV data alone tell apart two 3D scenes that differ only in depth, and which added observable separates them? | 1. | yes | neutral | [v0.1.0](https://github.com/clickbytes/GERG/tree/v0.1.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.1.0) |
 
-In progress: version 0.30.0, on the branch `version/0.30`; not released.
+No version is in progress.

@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.30.0 (2026-12-07)
+
+- [neutral] Branch A has a first answer on a synthetic galaxy: where the ranking of regions by similarity to a reference breaks under inclination, beam and dust (I-0030, C-0077); a defect of Blur for kernels longer than the signal was fixed.
 - [neutral] Public disc data for branch C were read (DSHARP release page and exoALMA data page; one DSHARP image with its checksum) and five benchmark cases for branch D were listed (T-0034, T-0035, S-0032, S-0033).
 ## 0.29.0 (2026-12-07)
 

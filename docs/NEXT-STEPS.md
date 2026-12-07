@@ -48,6 +48,8 @@ flowchart TD
 
 - **T-0034 done for the pilot, T-0035 first look, on 2026-12-07 (S-0032, S-0033):** the DSHARP page (no licence stated, cite DSHARP I) and the exoALMA page (public, cite exoALMA I and II) were read; one DSHARP image is downloaded with its checksum; five benchmark cases are listed for branch D, their data and licences not yet checked.
 
+- **0.30 done on 2026-12-07 (I-0030, C-0077):** on a synthetic galaxy the ranking of regions by similarity breaks first under uncorrected dust on a feature, then under a 3 kpc beam at 77 degrees, and not under inclination alone; one expectation of six was wrong (the beam breaks only at 77 degrees).
+
 ## Nodes, in the order of the work
 
 | Node | Owner | What it needs | Record | Gate to pass |
