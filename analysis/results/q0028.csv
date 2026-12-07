@@ -1,0 +1,40 @@
+branch,query,rank,bibcode,year,first_author,title,citations
+A,1,1,2023eas..conf.2010T,2023,"Toomey, Jonathan",HII regions in individual Giant Molecular Clouds of the Andromeda Galaxy as traced by cm radio emission,0
+A,1,2,2026A&A...715A..74S,2026,"Semczuk, Marcin",Analogues of the Milky Way-Sagittarius interaction in the TNG50: Effect on the Milky Way,0
+C,1,1,2026MNRAS.548ag423L,2026,"Luo, Lilian","The ALMA Survey of Gas Evolution of PROtoplanetary discs (AGE-PRO): constraints on disc turbulence, fragmentation velocity, and inner pebble fluxes",9
+C,1,2,2022MNRAS.517.3598W,2022,"Weber, Michael L.",The interplay between forming planets and photoevaporating discs I: forbidden line diagnostics,5
+C,1,3,2026A&A...706A..16C,2026,"Columba, G.",Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): V721 CrA and BN CrA have wide and structured disks in the polarised infrared,2
+C,1,4,2022EPSC...16.1074W,2022,"Weber, Michael","Modelling the interplay between protoplanetary disks, planets and X-ray photoevaporative winds: Observational diagnostics",0
+C,1,5,2026A&A...711L...8S,2026,"Scardoni, C. E.",Azimuthal brightness modulation reveals hidden rings in CI Tau,0
+D,1,1,2019AGUFM.P23B3496H,2019,"Hayworth, B.",Effect of Space Weather on Atmospheric Chemistry and Climate,0
+D,1,2,2020AGUFMP013.0002C,2020,"Crouse, J.",Exploring the Detectability of Disequilibrium Biosignature Gas Pairings,0
+D,1,3,2021PhDT.........2F,2021,"Felton, Ryan Christopher",The Titan Laboratory: Studies of Hazy and Reducing Atmospheres Near and Far,0
+D,1,4,2018AGUFM.P43G3822R,2018,"Ramirez, R. M.",Linking the Habitable Zone to Solar System and Exoplanetary Habitability,0
+D,1,5,2023AAS...24112504M,2023,"Meadows, Victoria",The feasibility of detecting biosignatures in the TRAPPIST-1 system with JWST,0
+D,1,6,2020AGUFMP018...01D,2020,"Domagal-Goldman, S. D.",Biosphere False Positives from Thin Air: Abiotic Mechanisms for O2 and O3 Generation in Planetary Stratospheres,0
+D,2,1,2014ApJ...792...90D,2014,"Domagal-Goldman, Shawn D.",Abiotic Ozone and Oxygen in Atmospheres Similar to Prebiotic Earth,185
+D,2,2,2016ApJ...819L..13S,2016,"Schwieterman, Edward W.",Identifying Planetary Biosignature Impostors: Spectral Features of CO and O<SUB>4</SUB> Resulting from Abiotic O<SUB>2</SUB>/O<SUB>3</SUB> Production,97
+D,2,3,2018ApJ...866...56H,2018,"Harman, C. E.","Abiotic O<SUB>2</SUB> Levels on Planets around F, G, K, and M Stars: Effects of Lightning-produced Catalysts in Eliminating Oxygen False Positives",70
+D,2,4,2021AGUA....200294K,2021,"Krissansen-Totton, Joshua",Oxygen False Positives on Habitable Zone Planets Around Sun-Like Stars,48
+D,2,5,2022ApJ...937..109S,2022,"Schwieterman, Edward W.","Evaluating the Plausible Range of N<SUB>2</SUB>O Biosignatures on Exo-Earths: An Integrated Biogeochemical, Photochemical, and Spectral Modeling Approach",39
+D,2,6,2024A&A...686A..58B,2024,"Barth, Patrick",The effect of lightning on the atmospheric chemistry of exoplanets and potential biosignatures,18
+D,2,7,2025ApJ...990...48U,2025,"Ulses, Anna Grace",Detecting Land with Reflected-light Spectroscopy to Rule Out Waterworld O<SUB>2</SUB> Biosignature False Positives,13
+D,2,8,2018arXiv180102744S,2018,"Schwieterman, Edward",The Importance of UV Capabilities for Identifying Inhabited Exoplanets with Next Generation Space Telescopes,10
+D,2,9,2022JGRE..12706853F,2022,"Felton, Ryan C.",The Role of Atmospheric Exchange in False-Positive Biosignature Detection,8
+D,2,10,2025MNRAS.540.2432C,2025,"Calder, Robb",Abiotic ozone in the observable atmospheres of Venus and Venus-like exoplanets,5
+E,1,1,2025PhDT........60M,2025,"Mau, Sidney David",Precision shear calibration for cosmology with current and future galaxy surveys,0
+F,1,1,2018JCAP...04..023R,2018,"Remazeilles, M.",Exploring cosmic origins with CORE: B-mode component separation,79
+F,1,2,2026sf2a.conf..233M,2026,"Micheli, S.",Impact of Galactic EB correlation on the calibration of CMB B-modes for future space missions,0
+G,1,1,2026arXiv260116893A,2026,"Arnaboldi, Magda",Extragalactic Planetary Nebulae (xPNe). Determining Distances out to 100 Mpc and the Renaissance of the PN Luminosity Function Method,0
+H,1,1,2012PhDT.......180R,2012,"Robinson, Tyler D.",Simulating and Characterizing the Pale Blue Dot,1
+H,1,2,2012EGUGA..1410571K,2012,"Karalidi, T.",Observing the Earth as an exoplanet,0
+I,1,1,2019AJ....157..206W,2019,"Welbanks, Luis",On Degeneracies in Retrievals of Exoplanetary Transmission Spectra,114
+I,1,2,2019ApJ...883..144M,2019,"Mai, Chuhong",Exploring Exoplanet Cloud Assumptions in JWST Transmission Spectra,59
+I,1,3,2022eas..conf..512D,2022,"Dash, Spandan",Detecting molecules above the cloud decks of exoplanets,0
+I,1,4,2021AAS...23711105W,2021,"Welbanks, L.",Considerations for next-generation retrievals of exoplanetary transmission spectra,0
+I,1,5,2025epsc.conf.1521L,2025,"Liu, Ruohan",Exploring the Atmosphere of K2-18b through Retrievals and Forward Modelling,0
+I,1,6,2026epsc.conf..749L,2026,"Lobodenko, Mariia",Spectral Analysis and Atmospheric Retrieval of Terrestrial Exoplanets and Mini-Neptunes Using the TauREx 3 Framework,0
+I,1,7,2025epsc.conf..644M,2025,"Masson, Adrien",A Homogeneous Study of Exoplanetary Atmospheres Using High-Resolution Transit Spectroscopy,0
+I,1,8,2021PhDT.......157W,2021,"Welbanks Camarena, Luis",Towards Generalized Characterization of Exoplanet Atmospheres with Transit Spectroscopy,0
+I,1,9,2021PhDT........15W,2021,"Welbanks, Luis Camarena",Towards Generalized Characterization of Exoplanet Atmospheres with Transit Spectroscopy,0
+I,1,10,2024asi..confP.203D,2024,"Dash, Spandan",Looking above the cloud deck of GJ 3470b,0

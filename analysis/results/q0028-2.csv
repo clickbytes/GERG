@@ -1,0 +1,116 @@
+branch,query,rank,bibcode,year,first_author,title,citations
+A,1,1,2018MNRAS.481..286L,2018,"Laporte, Chervin F. P.",The influence of Sagittarius and the Large Magellanic Cloud on the stellar disc of the Milky Way Galaxy,253
+A,1,2,2013MNRAS.435.3206D,2013,"Dambis, A. K.","RR Lyrae variables: visual and infrared luminosities, intrinsic colours and kinematics",102
+A,1,3,2011ApJ...726...39C,2011,"Cordiner, Martin A.",A Survey of Diffuse Interstellar Bands in the Andromeda Galaxy: Optical Spectroscopy of M31 OB Stars,60
+A,1,4,2013ApJ...766...24D,2013,"Deason, A. J.",The Velocity Anisotropy of Distant Milky Way Halo Stars from Hubble Space Telescope Proper Motions,56
+A,1,5,2019MNRAS.487.4832C,2019,"Chatys, Filip W.",The period-luminosity relation of red supergiants with Gaia DR2,44
+A,1,6,2019MNRAS.488.3972T,2019,"Trujillo-Gomez, Sebastian",A model for the minimum mass of bound stellar clusters and its dependence on the galactic environment,34
+A,1,7,2016ApJ...820...18C,2016,"Cunningham, Emily C.",Isotropic at the Break? 3D Kinematics of Milky Way Halo Stars in the Foreground of M31,28
+A,1,8,2024A&A...690A.352R,2024,"Ratcliffe, B.",Empirical derivation of the metallicity evolution with time and radius using TNG50 Milky Way and Andromeda analogues,21
+A,1,9,2026MNRAS.545f1551O,2026,"Orkney, Matthew D. A.",The Milky Way in context: the formation of galactic discs and chemical sequences from a cosmological perspective,16
+A,1,10,2010A&A...512A..16B,2010,"Bogdán, Á.",Soft band X/K luminosity ratios for gas-poor early-type galaxies,10
+A,2,1,2013ApJ...768..180L,2013,"Li, Yiming",Star Formation Rates in Resolved Galaxies: Calibrations with Near- and Far-infrared Data for NGC 5055 and NGC 6946,28
+A,2,2,2016MNRAS.459.4136C,2016,"Curran, S. J.",A correlation between the H I 21-cm absorption strength and impact parameter in external galaxies,26
+A,2,3,2022eas..conf.1043G,2022,"Gherghinescu, Paula",A Bayesian action-based approach to revealing accretion histories of galaxies,0
+B,1,1,2019A&A...624A...7V,2019,"Villenave, M.",Spatial segregation of dust grains in transition disks. SPHERE observations of 2MASS J16083070-3828268 and RXJ1852.3-3700,66
+B,1,2,2016ApJ...823...51B,2016,"Barth, Aaron J.",Toward Precision Black Hole Masses with ALMA: NGC 1332 as a Case Study in Molecular Disk Dynamics,43
+B,1,3,2012A&A...548A..45D,2012,"Drouart, G.",Jet and torus orientations in high redshift radio galaxies,42
+B,1,4,2022ApJ...932...54N,2022,"Nagaraj, Gautam",A Bayesian Population Model for the Observed Dust Attenuation in Galaxies,41
+B,1,5,2025A&A...693A.288R,2025,"Rocha, W. R. M.",Ice inventory towards the protostar Ced 110 IRS4 observed with the James Webb Space Telescope: Results from the Early Release Science Ice Age program,39
+B,1,6,2016AJ....152..128M,2016,"Millar-Blanchaer, Maxwell A.",Imaging an 80 au Radius Dust Ring around the F5V Star HD 157587,24
+B,1,7,2022ApJ...930...66Q,2022,"Qiu, Yisheng",Starduster: A Multiwavelength SED Model Based on Radiative Transfer Simulations and Deep Learning,15
+B,1,8,2021ApJ...923..127N,2021,"Nikutta, Robert",Hypercubes of AGN Tori (HYPERCAT). II. Resolving the Torus with Extremely Large Telescopes,14
+B,1,9,2022A&A...663A.175K,2022,"Konstantinou, A.",Polarization power spectra and dust cloud morphology,8
+B,1,10,2024A&A...686A.204L,2024,"Leftley, J. H.",Chromatically modeling the parsec-scale dusty structure in the center of NGC 1068,7
+B,2,1,2020A&A...636A...5R,2020,"Roelofs, F.",SYMBA: An end-to-end VLBI synthetic data generation pipeline. Simulating Event Horizon Telescope observations of M 87,26
+B,2,2,2023eas..conf.2072B,2023,"Barrientos Acevedo, Daniela",Exploring the rotational support in simulated and observed galaxies from z~0.7 to present day. The need for synthetic observations.,0
+C,1,1,2012A&A...541A..97M,2012,"Mordasini, C.","Extrasolar planet population synthesis . IV. Correlations with disk metallicity, mass, and lifetime",333
+C,1,2,2017ApJ...835..230F,2017,"Flock, M.",3D Radiation Nonideal Magnetohydrodynamical Simulations of the Inner Rim in Protoplanetary Disks,125
+C,1,3,2018MNRAS.475.2642K,2018,"Kuffmeier, Michael",Episodic accretion: the interplay of infall and disc instabilities,104
+C,1,4,2017ApJ...847...31M,2017,"Mulders, Gijs D.",Constraints from Dust Mass and Mass Accretion Rate Measurements on Angular Momentum Transport in Protoplanetary Disks,86
+C,1,5,2015MNRAS.449.1996D,2015,"Dai, Fei",A tidal encounter caught in the act: modelling a star-disc fly-by in the young RW Aurigae system,81
+C,1,6,2017MNRAS.468L.108H,2017,"Haworth, Thomas J.",First evidence of external disc photoevaporation in a low mass star forming region: the case of IM Lup,72
+C,1,7,2022A&A...664A.180S,2022,"Schlecker, M.",RV-detected planets around M dwarfs: Challenges for core accretion models,67
+C,1,8,2014MNRAS.444..887D,2014,"Dunham, Michael M.",On the reliability of protostellar disc mass measurements and the existence of fragmenting discs,66
+C,1,9,2021ApJ...912...56B,2021,"Bae, Jaehan",Observational Signature of Tightly Wound Spirals Driven by Buoyancy Resonances in Protoplanetary Disks,60
+C,1,10,2017A&A...604A..15R,2017,"Rab, Ch.",The chemistry of episodic accretion in embedded objects. 2D radiation thermo-chemical models of the post-burst phase,59
+C,2,1,2019ApJ...877L..18Z,2019,"Zhu, Zhaohuan",One Solution to the Mass Budget Problem for Planet Formation: Optically Thick Disks with Dust Scattering,226
+C,2,2,2017ApJ...840...23L,2017,"Loomis, Ryan A.","A Multi-ringed, Modestly Inclined Protoplanetary Disk around AA Tau",139
+C,2,3,2018ApJ...869L..50P,2018,"Pérez, Laura M.","The Disk Substructures at High Angular Resolution Project (DSHARP). X. Multiple Rings, a Misaligned Inner Disk, and a Bright Arc in the Disk around the T Tauri star HD 143006",117
+C,2,4,2017A&A...597A..32V,2017,"van der Plas, G.",Cavity and other radial substructures in the disk around HD 97048,96
+C,2,5,2025A&A...693A.151M,2025,"Matrà, L.",REsolved ALMA and SMA Observations of Nearby Stars (REASONS): A population of 74 resolved planetesimal belts at millimetre wavelengths,57
+C,2,6,2025ApJ...984L...8I,2025,"Izquierdo, Andrés F.",exoALMA. III. Line-intensity Modeling and System Property Extraction from Protoplanetary Disks,51
+C,2,7,2021A&A...655A..32K,2021,"Kamiński, Tomek",V838 Monocerotis as seen by ALMA: A remnant of a binary merger in a triple system,41
+C,2,8,2018A&A...616A..34H,2018,"Homan, Ward",An unusual face-on spiral in the wind of the M-type AGB star EP Aquarii,38
+C,2,9,2026A&A...705A.195M,2026,"Marino, S.","The ALMA survey to Resolve exoKuiper belt Substructures (ARKS): I. Motivation, sample, data reduction, and results overview",35
+C,2,10,2025PASJ...77..572S,2025,"Shoshi, Ayumu",ALMA 2D super-resolution imaging survey of Ophiuchus Class I/flat spectrum/II disks. I. Discovery of new disk substructures,26
+E,1,1,2017arXiv170202600H,2017,"Huff, Eric",Metacalibration: Direct Self-Calibration of Biases in Shear Measurement,262
+E,1,2,2022MNRAS.509.3371M,2022,"MacCrann, N.",Dark Energy Survey Y3 results: blending shear and redshift biases in image simulations,173
+E,1,3,2013ApJ...765...74J,2013,"Jee, M. James",Cosmic Shear Results from the Deep Lens Survey. I. Joint Constraints on Ω<SUB> M </SUB> and σ<SUB>8</SUB> with a Two-dimensional Analysis,139
+E,1,4,2023A&A...679A.133L,2023,"Li, Shun-Sheng",KiDS-1000: Cosmology with improved cosmic shear measurements,69
+E,1,5,2022A&A...666A.162G,2022,"Guinot, Axel",ShapePipe: A new shape measurement pipeline and weak-lensing application to UNIONS/CFIS data,36
+E,1,6,2023MNRAS.519.4241Y,2023,"Yamamoto, Masaya",Weak gravitational lensing shear estimation with METACALIBRATION for the Roman High-Latitude Imaging Survey,16
+E,1,7,2020A&A...643A.158P,2020,"Pujol, Arnau",Shear measurement bias. II. A fast machine-learning calibration method,12
+E,1,8,2015MNRAS.449.3597K,2015,"Kannawadi, Arun",The impact of cosmic variance on simulating weak lensing surveys,10
+E,1,9,2025A&A...695A.283E,2025,Euclid Collaboration,Euclid preparation: LXVII. Deep learning true galaxy morphologies for weak lensing shear bias calibration,6
+E,1,10,2026arXiv260513549H,2026,"Hervas-Peters, F.",UNIONS-3500 Weak Lensing: I. A Galaxy Shape Catalogue in the Northern Sky,5
+E,2,1,2022PhRvD.105b3514A,2022,"Amon, A.",Dark Energy Survey Year 3 results: Cosmology from cosmic shear and robustness to data calibration,554
+E,2,2,2017MNRAS.470.2100K,2017,"Krause, Elisabeth",cosmolike - cosmological likelihood analyses for photometric galaxy surveys,294
+E,2,3,2016ApJ...816...11D,2016,"Dawson, William A.",The Ellipticity Distribution of Ambiguously Blended Objects,70
+E,2,4,2019ApJ...875...48Z,2019,"Zhang, Jun",Testing Shear Recovery with Field Distortion,39
+E,2,5,2011A&A...528A..51H,2011,"Hartlap, J.",A bias in cosmic shear from galaxy selection: results from ray-tracing simulations,38
+E,2,6,2019A&A...621A..36T,2019,"Tewes, M.",Weak-lensing shear measurement with machine learning. Teaching artificial neural networks about feature noise,37
+E,2,7,2021JCAP...07..043S,2021,"Sanchez, Javier",Effects of overlapping sources on cosmic shear estimation: Statistical sensitivity and pixel-noise bias,30
+E,2,8,2022MNRAS.511.4850L,2022,"Li, Xiangchong",Weak gravitational lensing shear measurement with FPFS: analytical mitigation of noise bias and selection bias,27
+E,2,9,2021A&A...646A.124H,2021,"Hoekstra, Henk",Accounting for object detection bias in weak gravitational lensing studies,26
+E,2,10,2022MNRAS.514.5905N,2022,"Nourbakhsh, Erfan",Galaxy blending effects in deep imaging cosmic shear probes of cosmology,23
+F,1,1,2020A&A...641A..11P,2020,Planck Collaboration,Planck 2018 results. XI. Polarized dust foregrounds,271
+F,1,2,2016MNRAS.458.2032R,2016,"Remazeilles, M.",Sensitivity and foreground modelling for large-scale cosmic microwave background B-mode polarization satellite missions,100
+F,1,3,2018JCAP...04..023R,2018,"Remazeilles, M.",Exploring cosmic origins with CORE: B-mode component separation,79
+F,1,4,2016A&A...596A.105P,2016,Planck Collaboration,Planck intermediate results. XLIV. Structure of the Galactic magnetic field from dust polarization maps of the southern Galactic cap,70
+F,1,5,2015JCAP...11..031C,2015,"Creminelli, Paolo",Detecting primordial B-modes after Planck,69
+F,1,6,2017A&A...603A..62V,2017,"Vansyngel, F.",Statistical simulations of the dust foreground to cosmic microwave background polarization,60
+F,1,7,2020A&A...642A.232L,2020,"Lagache, G.",Impact of polarised extragalactic sources on the measurement of CMB B-mode anisotropies,49
+F,1,8,2018ApJ...853..127H,2018,"Hensley, Brandon S.",Mitigating Complex Dust Foregrounds in Future Cosmic Microwave Background Polarization Experiments,45
+F,1,9,2019PhRvD..99d3529E,2019,"Errard, Josquin",Characterizing bias on large scale CMB B -modes after Galactic foregrounds cleaning,41
+F,1,10,2017A&A...601A..71G,2017,"Ghosh, T.",Modelling and simulation of large-scale polarized dust emission over the southern Galactic cap using the GASS HI data,40
+G,1,1,2022ApJ...934L...7R,2022,"Riess, Adam G.",A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s<SUP>-1</SUP> Mpc<SUP>-1</SUP> Uncertainty from the Hubble Space Telescope and the SH0ES Team,2892
+G,1,2,2019ApJ...882...34F,2019,"Freedman, Wendy L.",The Carnegie-Chicago Hubble Program. VIII. An Independent Determination of the Hubble Constant Based on the Tip of the Red Giant Branch,849
+G,1,3,2021ApJ...919...16F,2021,"Freedman, Wendy L.",Measurements of the Hubble Constant: Tensions in Perspective,639
+G,1,4,2024ApJ...973...30B,2024,"Breuval, Louise",Small Magellanic Cloud Cepheids Observed with the Hubble Space Telescope Provide a New Anchor for the SH0ES Distance Ladder,212
+G,1,5,2024ApJ...962L..17R,2024,"Riess, Adam G.",JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8σ Confidence,130
+G,1,6,2017AcA....67....1J,2017,"Jacyszyn-Dobrzeniecka, A. M.",OGLE-ing the Magellanic System: Three-Dimensional Structure of the Clouds and the Bridge using RR Lyrae Stars,103
+G,1,7,2023ApJ...956L..18R,2023,"Riess, Adam G.",Crowded No More: The Accuracy of the Hubble Constant Tested with High-resolution Observations of Cepheids by JWST,102
+G,1,8,2023JCAP...11..050F,2023,"Freedman, Wendy L.",Progress in direct measurements of the Hubble constant,90
+G,1,9,2025ApJ...992L..34R,2025,"Riess, Adam G.",The Perfect Host: JWST Cepheid Observations in a Background-free Type Ia Supernova Host Confirm No Bias in Hubble-constant Measurements,68
+G,1,10,2013ApJ...773...69G,2013,"Gieren, Wolfgang",The Araucaria Project. A Distance Determination to the Local Group Spiral M33 from Near-infrared Photometry of Cepheid Variables,61
+G,2,1,2021ApJ...919...16F,2021,"Freedman, Wendy L.",Measurements of the Hubble Constant: Tensions in Perspective,639
+G,2,2,2019ApJ...886L..27R,2019,"Reid, M. J.",An Improved Distance to NGC 4258 and Its Implications for the Hubble Constant,333
+G,2,3,2016ApJ...832..210B,2016,"Beaton, Rachael L.",The Carnegie-Chicago Hubble Program. I. An Independent Approach to the Extragalactic Distance Scale Using Only Population II Distance Indicators,152
+G,2,4,2021ApJ...908L...5S,2021,"Soltis, John","The Parallax of ω Centauri Measured from Gaia EDR3 and a Direct, Geometric Calibration of the Tip of the Red Giant Branch and the Hubble Constant",133
+G,2,5,2019ApJ...885..141B,2019,"Beaton, Rachael L.",The Carnegie-Chicago Hubble Program. VII. The Distance to M101 via the Optical Tip of the Red Giant Branch Method,59
+G,2,6,2025ApJ...985..182L,2025,"Lee, Abigail J.",The Chicago─Carnegie Hubble Program: The JWST J-region Asymptotic Giant Branch Extragalactic Distance Scale,46
+G,2,7,2018ApJ...866..145H,2018,"Hatt, Dylan",The Carnegie-Chicago Hubble Program. V. The Distances to NGC 1448 and NGC 1316 via the Tip of the Red Giant Branch,37
+G,2,8,2017ApJ...847...88Z,2017,"Zgirski, Bartlomiej",The Araucaria Project. The Distance to the Sculptor Group Galaxy NGC 7793 from Near-infrared Photometry of Cepheid Variables,25
+G,2,9,2021ApJ...910..121N,2021,"Nataf, David M.",On the Color-Metallicity Relation of the Red Clump and the Reddening toward the Magellanic Clouds,23
+G,2,10,2022A&A...658A.148A,2022,"Anderson, Richard I.",Relativistic corrections for measuring Hubble's constant to 1% using stellar standard candles,16
+H,1,1,2017Natur.542..456G,2017,"Gillon, Michaël",Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1,1457
+H,1,2,2014Natur.505...69K,2014,"Kreidberg, Laura",Clouds in the atmosphere of the super-Earth exoplanet GJ1214b,838
+H,1,3,2016ApJ...828...46A,2016,"Ansdell, M.",ALMA Survey of Lupus Protoplanetary Disks. I. Dust and Gas Masses,671
+H,1,4,2020SciA....6.1420C,2020,"Catling, David C.",The Archean atmosphere,393
+H,1,5,2023ApJ...956L..13M,2023,"Madhusudhan, Nikku",Carbon-bearing Molecules in a Possible Hycean Atmosphere,348
+H,1,6,2012ApJ...747...35B,2012,"Berta, Zachory K.",The Flat Transmission Spectrum of the Super-Earth GJ1214b from Wide Field Camera 3 on the Hubble Space Telescope,332
+H,1,7,2010Natur.468..669B,2010,"Bean, Jacob L.",A ground-based transmission spectrum of the super-Earth exoplanet GJ 1214b,326
+H,1,8,2013ApJ...778..153B,2013,"Benneke, Björn",How to Distinguish between Cloudy Mini-Neptunes and Water/Volatile-dominated Super-Earths,324
+H,1,9,2016Natur.532..207D,2016,"Demory, Brice-Olivier",A map of the large day-night temperature gradient of a super-Earth exoplanet,258
+H,1,10,2021pdaa.book.....N,2021,"National Academies of Sciences, Engineering, and Medicine",Pathways to Discovery in Astronomy and Astrophysics for the 2020s,221
+H,2,1,2018ApJ...853..122R,2018,"Rackham, Benjamin V.",The Transit Light Source Effect: False Spectral Features and Incorrect Densities for M-dwarf Transiting Planets,450
+H,2,2,2012Natur.483...64S,2012,"Sterzik, Michael F.",Biosignatures as revealed by spectropolarimetry of Earthshine,109
+H,2,3,2018AJ....156..301L,2018,"Lustig-Yaeger, Jacob",Detecting Ocean Glint on Exoplanets Using Multiphase Mapping,83
+H,2,4,2015ApJ...810...57S,2015,"Schwieterman, Edward W.",Detecting and Constraining N<SUB>2</SUB> Abundances in Planetary Atmospheres Using Collisional Pairs,81
+H,2,5,2013MNRAS.434.2465C,2013,"Cowan, Nicolas B.","Light curves of stars and exoplanets: estimating inclination, obliquity and albedo",74
+H,2,6,2014ApJ...787..171R,2014,"Robinson, Tyler D.",Detection of Ocean Glint and Ozone Absorption Using LCROSS Earth Observations,70
+H,2,7,2017ApJ...846...59D,2017,"Davis, Allen B.",Insights on the Spectral Signatures of Stellar Activity and Planets from PCA,66
+H,2,8,2011MNRAS.417.2874M,2011,"Marley, Mark S.",Probing the physical properties of directly imaged gas giant exoplanets through polarization,62
+H,2,9,2020ApJ...889...78I,2020,"Iyer, Aishwarya R.",The Influence of Stellar Contamination on the Interpretation of Near-infrared Transmission Spectra of Sub-Neptune Worlds around M-dwarfs,58
+H,2,10,2011ApJ...731...76C,2011,"Cowan, Nicolas B.",Rotational Variability of Earth's Polar Regions: Implications for Detecting Snowball Planets,56

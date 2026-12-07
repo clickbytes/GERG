@@ -38,4 +38,4 @@ Nothing is sent or published until the author decides. The agent prepares, the a
 
 ## The overarching aim
 
-D-0015 (2026-12-07) sets the translation of what is seen above the single question of D-0014: [docs/PROGRAMME-WINDOW.md](docs/PROGRAMME-WINDOW.md), branches A to D (Q-0029 to Q-0032) and the cross-check tracks E to I (Q-0033 to Q-0037). Each opens with a literature search and a go or no-go (iteration 0.28); novelty is `unknown` for all of them. Branch D is a limit of detectability, never a search for life.
+D-0015 (2026-12-07) sets the translation of what is seen above the single question of D-0014: [docs/PROGRAMME-WINDOW.md](docs/PROGRAMME-WINDOW.md), branches A to D (Q-0029 to Q-0032) and the cross-check tracks E to I (Q-0033 to Q-0037). The literature search of iteration 0.28 (C-0071, abstracts only) found A and B open, C and D partly covered and E to I covered; go for B first; novelty stays `unknown` for all of them. Branch D is a limit of detectability, never a search for life.

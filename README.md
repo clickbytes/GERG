@@ -47,17 +47,17 @@ The work is narrowed to one question: how deep the HI gas of the Andromeda galax
 
 ## State
 
-**Version 0.27.0**, released 2026-12-07.
+**Version 0.28.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0027](iterations/I-0027.md) Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities?
-  - Question: [Q-0028](questions/Q-0028.md) Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities?
+- Last closed iteration: [I-0028](iterations/I-0028.md) A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)?
+  - Question: [Q-0029](questions/Q-0029.md) A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)?
   - Decision: 1.
   - Direction of its changes: neutral
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.28`
+  - To be worked on the branch `version/0.29`
 
 ## What has been overturned
 
@@ -65,7 +65,7 @@ The work is narrowed to one question: how deep the HI gas of the Andromeda galax
 
 ## What stands
 
-70 claims stand: 5 assumed, 22 reported, 41 computed, 2 derived.
+71 claims stand: 5 assumed, 23 reported, 41 computed, 2 derived.
 
 - [C-0001](claims/C-0001.md) · assumption, assumed · Every model of this programme (the observation operator, the reconstruction models M0 to M8, the evolution of a state) is built on standard physics: special and general relativity in the regime each model states, the standard cosmological…
 - [C-0002](claims/C-0002.md) · assumption, assumed · Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocent…
@@ -137,6 +137,7 @@ The work is narrowed to one question: how deep the HI gas of the Andromeda galax
 - [C-0068](claims/C-0068.md) · observation, reported · On 2026-12-07, first run of analysis/q0027/run.py (the aperture spectra of C-0066; one or two Gaussians by least squares and Nelder-Mead; two chosen if BIC_B < BIC_A - 10; the disc component the one whose centre is nearer to the tilted-rin…
 - [C-0069](claims/C-0069.md) · observation, reported · On 2026-12-07, post hoc, with the same decomposition as C-0068 (analysis/q0027/run.py --rule strongest, analysis/results/q0027_strongest.csv): the share of cells consistent with the stars was 0.756 (34 of 45); the patch still had 3 of 5 co…
 - [C-0070](claims/C-0070.md) · observation, reported · On 2026-12-07 the abstracts of 2025ApJ...982...33L, 2026ApJ..1004...17L, 2025ApJ...978..144Y, 2026ApJ..1000...50R and 2023AAS...24126908Y were fetched from NASA ADS and read: Scylla IV and the SMIDGE catalogue compare extinction with the H…
+- [C-0071](claims/C-0071.md) · observation, reported · On 2026-12-07, with the manifests analysis/q0028/manifest.json (14 queries, first pass) and manifest2.json (13 broader queries, second pass, written after the first returned 0 to 2 works for most branches), the ten most cited works per que…
 
 ## What is open, and who has to move it
 
@@ -150,13 +151,13 @@ The work is narrowed to one question: how deep the HI gas of the Andromeda galax
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.28.0 | 2026-12-07 | [I-0028](iterations/I-0028.md) | Q-0029 A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)? | 1. | yes | neutral | [v0.28.0](https://github.com/clickbytes/GERG/tree/v0.28.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.28.0) |
 | 0.27.0 | 2026-12-07 | [I-0027](iterations/I-0027.md) | Q-0028 Do the abstracts of the citing papers nearest to the programme (Lindberg et al. 2025 and 2026 Scylla IV and VI, Yanchulova Merica-Jones et al. 2025, Rathore et al. 2026, Yanchulova Merica-Jones 2023 AAS) describe placing HI gas in depth from stellar extinction, with or without velocities? | 1. | no | neutral | [v0.27.0](https://github.com/clickbytes/GERG/tree/v0.27.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.27.0) |
 | 0.26.0 | 2026-12-07 | [I-0026](iterations/I-0026.md) | Q-0027 After a one- or two-Gaussian decomposition of the aperture spectra of the 45 footprint cells, does the velocity of the disc component still disagree with the offset from the stars in the patch of brick 15, and does the leverage of brick 14 survive? | 1. | no | neutral | [v0.26.0](https://github.com/clickbytes/GERG/tree/v0.26.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.26.0) |
 | 0.25.0 | 2026-12-07 | [I-0025](iterations/I-0025.md) | Q-0026 Do the line profiles in the LGLBS cube of M31 show, in the five cells of the patch of PHAT brick 15 at 10 to 11 kpc where the velocity disagrees with the stars (C-0064), a second component or a shifted peak that the other 40 footprint cells do not show? | 1. | no | neutral | [v0.25.0](https://github.com/clickbytes/GERG/tree/v0.25.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.25.0) |
 | 0.24.0 | 2026-12-07 | [I-0024](iterations/I-0024.md) | Q-0025 Does a search of NASA ADS (the citations of PHAT XX, of Murray et al. 2024 and of Yanchulova Merica-Jones et al. 2021, and keyword queries) find a work that places the HI gas of M31 in depth relative to its stars from the extinction of resolved stars and the Doppler shift, or states where this is not identifiable? | 1. | no | neutral | [v0.24.0](https://github.com/clickbytes/GERG/tree/v0.24.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.24.0) |
-| 0.23.0 | 2026-12-07 | [I-0023](iterations/I-0023.md) | Q-0024 Does a tilted-ring model of the ring at 8 to 14 kpc outside the footprint (free position angle, inclination and rotation per kiloparsec) lower the model error of 13.8 km/s of the real HI of M31, and does the leverage of the velocity on the offset of the gas layer in PHAT bricks 14 and 15 change? | 1. | no | neutral | [v0.23.0](https://github.com/clickbytes/GERG/tree/v0.23.0) | [notes](https://github.com/clickbytes/GERG/releases/tag/v0.23.0) |
 
-The 5 newest of 27. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 28. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

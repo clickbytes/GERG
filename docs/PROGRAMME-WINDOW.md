@@ -41,6 +41,10 @@ Written from the memory of the agent, not checked against the literature (iterat
 | H, Q-0036 | Earth as a pixel | reduction to one point, phase, inclination | what survives of a known state | idea studied; novelty only in the common scale |
 | I, Q-0037 | exoplanet transmission spectra | haze, cloud, stellar contamination | degeneracy of haze and composition; disputed detections | benchmark for D |
 
+## What the literature says (I-0028, C-0071)
+
+Abstracts of 27 ADS queries, ten works each. A and B: none found. C and D: partly. E to I: covered. Each field has its own tool for its own distortion; a common scale was not found, which is the gap of branch B and possibly a gap of no use. Go for B, then A and C; go with caution for D; E to I only as cross-checks.
+
 ## Order
 
 1. **B first, as a core** (operators, survival measure), re-running the existing M31 depth result through it as the first test of generality.
