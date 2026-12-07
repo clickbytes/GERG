@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.21.0**, released 2026-12-07.
+**Version 0.22.0**, in progress, draft: this is not a release. The last released version is 0.21.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0022](questions/Q-0022.md) Does Yanchulova Merica-Jones et al. 2021 (SMC) already measure the offset between the dust and the stars and state its degeneracy with the line-of-sight depth, and does it use gas kinematics?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0022](iterations/I-0022.md) On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? · running · on the branch `version/0.22`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.22`
+  - To be worked on the branch `version/0.23`
 
 ## What has been overturned
 

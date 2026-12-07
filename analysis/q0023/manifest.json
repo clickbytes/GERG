@@ -1,0 +1,34 @@
+{
+  "question": "Q-0023",
+  "iteration": "I-0022",
+  "frozen": "2026-12-07, after the four maps were downloaded and their headers read (size, beam, pixel scale, units) and before any value of any map was read or any posterior computed",
+  "inputs": {
+    "hi_maps": "external/lglbs/m31_mom1.fits and m31_emom1.fits (strict first moment and its error, km/s, LSRK), m31_mom0.fits (strict zeroth moment); native beam 24.1 arcsec; checksums in data/inputs.tsv",
+    "cells": "the cells of analysis/results/q0014.csv (brick 15) and q0017.csv (brick 14) with median_reddening >= 0.2: ra, dec, stars, f_red, major_arcsec, near_arcsec; x0 = major_arcsec * 776 kpc * pi/648000, y0 = near_arcsec * same / cos(77 degrees)",
+    "velocity_of_a_cell": "the mean of the finite pixels of mom1 within 15 arcsec of the cell position; the cell is used if at least 50 percent of the 3.5-arcsec pixels of that circle are finite and mom0 is positive",
+    "calibration_set": "the same measure in cells of 30 arcsec on a grid over the whole map with a deprojected radius between 8 and 14 kpc (centre 10.6847, 41.2687; position angle 37.7; 77 degrees; 776 kpc), at least 600 arcsec (on the sky) from every cell of the eligible set; each usable by the same coverage rule",
+    "calibration": "with z_g = 0 for all cells: the least-squares fit of v_obs = v_sys + s * amp * V(R) sin(i) cos(phi) over the calibration set, with V(R) = 250 (1 - exp(-R/1.5)) as in src/gerg/tomography/hi_depth.py, the sign s fixed to the one with the lower residual, v_sys and amp free; the model error sigma_v = 1.4826 times the median absolute residual (km/s), floored at 8 km/s, to which the error of the mean of the cell (emom1, in quadrature) is added",
+    "stars_likelihood": "f_red of the cell Gaussian around the model fraction (thin dust screen at z_g, stellar layer of thickness h_z = 0.77 +/- 0.077 kpc marginalised on the five-point grid) with sd 0.06 (the scatter of 0.053 of C-0050, rounded up); the binomial likelihood of I-0014 is not used because the measured scatter of f_red around the model is larger than its binomial error"
+  },
+  "solver": "src/gerg/tomography/hi_depth.py as committed at I-0017, with the one function loglik_fred added; the prior of z_g Gaussian with sd 0.3 kpc; the velocity of the cell enters as s*(v - v_sys)/amp against the model with amp 1 +/- 0.03, sigma = sigma_v / amp",
+  "quantities": "per cell: the sd of the posterior of z_g from the velocity alone, from the stars alone, and from both, each divided by 0.3 (the width); the mean of the stars-alone posterior; whether the 90 percent interval of the velocity-alone posterior contains that mean",
+  "criteria": {
+    "min_usable_cells": 20,
+    "no_leverage_width": 0.9,
+    "share_no_leverage_min": 0.8,
+    "consistent_min_share": 0.9,
+    "brick14_width_min": 0.75
+  },
+  "outcomes": {
+    "1": "at least 20 cells are usable; the width from velocity alone is at least 0.9 in at least 80 percent of them; the velocity interval contains the stars mean in at least 90 percent: the Doppler shift adds nothing in these bricks and does not contradict the stars",
+    "2": "at least 20 usable; the width is below 0.9 in more than 20 percent of the cells; consistent in at least 90 percent: the velocity gives a usable check where it has leverage",
+    "3": "at least 20 usable; the velocity interval misses the stars mean in more than 10 percent of the cells: the velocity and the stars disagree there, because of the model error or because the dust is decoupled from the gas; the cells are listed",
+    "4": "fewer than 20 usable cells: the strict mask leaves the footprint empty and the cube would be needed"
+  },
+  "not_done": [
+    "the cube (15.5 GB) and the 4.2 km/s spectra",
+    "a warp or a variable inclination",
+    "brick 13, which has no eligible-cell table",
+    "the maps at 30 arcsec or 120 pc (their file names were not found)"
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.21.0** · a research programme, not peer reviewed
+**Version 0.22.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 60: 5 assumed, 12 reported, 41 computed, 2 derived |
 | Questions | 3 open or proposed, of 23 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 21: 21 closed |
+| Iterations | 22: 1 running, 21 closed |
 | Sources | 30: 1 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 19, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 33 neutral |
@@ -93,7 +93,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0022](../iterations/I-0022.md) · running · On the real HI of M31 (LGLBS, strict first-moment map) in the cells of PHAT bricks 14 and 15 that carry reddening, what does the Doppler shift say about the offset of the gas layer, with the model error measured outside the footprint, and does it agree with the reddened fraction? · on Q-0023
 
 ## What waits for a decision or for someone outside
 
