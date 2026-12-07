@@ -42,6 +42,8 @@ flowchart TD
 
 - **T-0033, gate G0, passed on 2026-12-07 (C-0073):** the full text of Spitoni et al. 2014 shows no observational distortion in the habitable-zone calculation of M31, so A-observational stays open and the work goes on to 0.29.
 
+- **T-0036 done on 2026-12-07 (C-0074):** only three groups of features are measurable on both sides today; the fingerprint for A is that intersection, and the Sun's gas and star-formation history are the first additions.
+
 ## Nodes, in the order of the work
 
 | Node | Owner | What it needs | Record | Gate to pass |

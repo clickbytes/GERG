@@ -1,0 +1,31 @@
+{
+ "task": "T-0036",
+ "date": "2026-12-07",
+ "input": "analysis/results/q0005.csv (the Gaia DR3 vector of SOL-500, sphere 'reference'); nothing is fetched",
+ "m31": {
+  "distance_kpc": 776.0,
+  "limit_mag_F475W": 27.7,
+  "note": "the distance of D-0014 and the completeness limit of q0011; extinction of M31 is ignored, which makes the visible share an upper bound; Gaia G and F475W are treated as the same band for a bin of 1 mag, which is an assumption"
+ },
+ "rules": {
+  "stars/luminosity function": "visible in PHAT if the upper edge of the M_G bin is at most limit_mag - distance modulus; partly visible if only the lower edge is; otherwise not visible",
+  "stars/density": "not comparable as a single number; replaced by the sum of the visible luminosity-function bins",
+  "kinematics": "not comparable: PHAT has no stellar velocities; the HI dispersion of LGLBS is a different tracer",
+  "dust": "partly comparable: Gaia gives the median A_G inside a sphere, PHAT gives the column through the disc to RGB stars",
+  "chemistry": "comparable: [M/H] from GSP-Phot against [M/H] from BEAST fits of PHAT, both inferred and model dependent",
+  "history": "Sun side unknown in the vector; M31 side exists (PHAT colour-magnitude fits) but is not used here",
+  "gas": "Sun side unknown in the vector; M31 side exists (LGLBS HI)",
+  "fields": "unknown on both sides in this repository",
+  "structure": "unknown on both sides in this repository"
+ },
+ "outputs": [
+  "analysis/results/t0036.csv: the rows of the reference sphere with a column of comparability",
+  "the number of feature groups comparable now",
+  "the share by number of the stars of M_G below 8 that lie in bins visible in PHAT"
+ ],
+ "prediction": {
+  "comparable_groups_now": "3 (the bright part of the luminosity function, [M/H], dust as a column) with probability 0.7; 2 with 0.2; 4 or more with 0.1",
+  "visible_share": "between 0.05 and 0.15 with probability 0.7; below 0.05 with 0.1; above 0.15 with 0.2",
+  "written": "before the script was written, from memory of the table of q0005.csv read just now: this is disclosed, since the values were seen"
+ }
+}
