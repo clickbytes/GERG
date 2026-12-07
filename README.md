@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.13.0**, released 2026-12-07.
+**Version 0.14.0**, in progress, draft: this is not a release. The last released version is 0.13.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0014](questions/Q-0014.md) Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0014](iterations/I-0014.md) On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable? · running · on the branch `version/0.14`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.14`
+  - To be worked on the branch `version/0.15`
 
 ## What has been overturned
 

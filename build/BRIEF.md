@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.13.0** · a research programme, not peer reviewed
+**Version 0.14.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 50: 5 assumed, 8 reported, 35 computed, 2 derived |
 | Questions | 3 open or proposed, of 15 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 13: 13 closed |
+| Iterations | 14: 1 running, 13 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 19, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 25 neutral |
@@ -83,7 +83,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0014](../iterations/I-0014.md) · running · On a synthetic inclined disc with known truth and a generator independent of the solver, how much of the vertical offset of the gas layer from the stellar midplane does the Doppler shift give alone, how much the extinction of stars, and where in the disc is each identifiable? · on Q-0015
 
 ## What waits for a decision or for someone outside
 
