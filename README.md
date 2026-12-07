@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.16.0**, released 2026-12-07.
+**Version 0.17.0**, in progress, draft: this is not a release. The last released version is 0.16.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0017](questions/Q-0017.md) Does the f_red of PHAT XX reproduce in brick 14, off the major axis on the far side, where the geometric model sits near 0.3 to 0.4, with the method fixed in iteration 0.13?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0017](iterations/I-0017.md) How much of the leverage of the Doppler shift on the vertical offset of the gas survives when the rotation amplitude is fitted from the cells of a ring and the non-circular motions are coherent between cells? · running · on the branch `version/0.17`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.17`
+  - To be worked on the branch `version/0.18`
 
 ## What has been overturned
 

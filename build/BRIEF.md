@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.16.0** · a research programme, not peer reviewed
+**Version 0.17.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 55: 5 assumed, 8 reported, 40 computed, 2 derived |
 | Questions | 3 open or proposed, of 18 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 16: 16 closed |
+| Iterations | 17: 1 running, 16 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 20, of which 9 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 28 neutral |
@@ -88,7 +88,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0017](../iterations/I-0017.md) · running · How much of the leverage of the Doppler shift on the vertical offset of the gas survives when the rotation amplitude is fitted from the cells of a ring and the non-circular motions are coherent between cells? · on Q-0018
 
 ## What waits for a decision or for someone outside
 
