@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.28.0** · a research programme, not peer reviewed
+**Version 0.29.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 74: 5 assumed, 25 reported, 42 computed, 2 derived |
 | Questions | 11 open or proposed, of 37 |
 | Decisions | 15 in force, 1 superseded |
-| Iterations | 28: 28 closed |
+| Iterations | 29: 1 running, 28 closed |
 | Sources | 31: 2 fulltext, 7 abstract, 8 extract, 3 secondary, 11 not read |
 | Open tasks | 22, of which 10 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 44 neutral |
@@ -115,7 +115,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0029](../iterations/I-0029.md) · running · B: can the distortions of an observation be put on one scale, as the share of the state that survives them, so that they can be ranked and compared across scales? · on Q-0030
 
 ## What waits for a decision or for someone outside
 

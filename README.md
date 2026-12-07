@@ -95,7 +95,7 @@ The first worked instance, and the part with data, is one question: how deep the
 
 ## State
 
-**Version 0.28.0**, released 2026-12-07.
+**Version 0.29.0**, in progress, draft: this is not a release. The last released version is 0.28.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -103,9 +103,10 @@ The first worked instance, and the part with data, is one question: how deep the
   - Question: [Q-0029](questions/Q-0029.md) A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0029](iterations/I-0029.md) B: can the distortions of an observation be put on one scale, as the share of the state that survives them, so that they can be ranked and compared across scales? · running · on the branch `version/0.29`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.29`
+  - To be worked on the branch `version/0.30`
 
 ## What has been overturned
 
