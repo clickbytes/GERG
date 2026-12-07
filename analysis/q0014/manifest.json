@@ -1,0 +1,38 @@
+{
+  "question": "Q-0014",
+  "iteration": "I-0013",
+  "frozen": "2026-12-07, before brick 15 was run; analysis/q0014/fred.py is committed with this manifest and is not changed before the run",
+  "exploration_set": "brick 13 (D-0006): the method was developed on it; not part of the test",
+  "test_set": "brick 15, F160W 19.5 to 21.5, good stars in F110W and F160W, F110W-F160W between 0.2 and 3.0, cells of 30 arcsec holding at least 600 such stars",
+  "model": {
+    "h_r_kpc": 5.5,
+    "h_z_kpc": 0.77,
+    "inclination_deg": 77.0,
+    "centre_ra_dec": [
+      10.6847,
+      41.2687
+    ],
+    "position_angle_deg": 37.7,
+    "distance_kpc": 776.0,
+    "dust": "infinitely thin midplane",
+    "source": "C-0049"
+  },
+  "eligible_cell": "a cell whose fitted median reddening is at least 0.2 mag in F110W-F160W (about A_V of 1 mag; the published sample cut is A_V > 1.25)",
+  "criteria": {
+    "min_eligible_cells": 10,
+    "per_cell_band": 0.15,
+    "share_in_band_min": 0.7,
+    "mean_difference_band": 0.1,
+    "correlation_min": 0.3
+  },
+  "outcomes": {
+    "1": "at least 10 eligible cells, at least 70 percent of them with |f_red - f_model| <= 0.15, the mean of f_red - f_model within +/-0.1 and the Pearson correlation of f_red with f_model over the eligible cells above 0.3: the catalogue and the method reproduce the geometry",
+    "2": "at least 10 eligible cells and one of the other criteria failed: a bias or a mismatch; the sign and size of the mean difference are the result",
+    "3": "fewer than 10 eligible cells: the geometry cannot be tested in this brick; the gate of A3 is not passed and a dustier brick is needed"
+  },
+  "not_done": [
+    "the published map of Dalcanton et al. is not compared (not on this machine)",
+    "the magnitude shift of reddened stars in the window is not corrected",
+    "the HI is not used"
+  ]
+}

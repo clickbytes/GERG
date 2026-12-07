@@ -23,7 +23,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.12.0**, released 2026-12-07.
+**Version 0.13.0**, in progress, draft: this is not a release. The last released version is 0.12.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -31,9 +31,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0013](questions/Q-0013.md) Has the depth of HI gas relative to the stars of M31 been measured by combining its line-of-sight velocity with the extinction of resolved stars, and where is it not identifiable?
   - Decision: 1.
   - Direction of its changes: neutral
+- Under way: [I-0013](iterations/I-0013.md) Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires? · running · on the branch `version/0.13`
 - Recommended next: [Q-0011](questions/Q-0011.md) Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?
   - Needs: data
-  - To be worked on the branch `version/0.13`
+  - To be worked on the branch `version/0.14`
 
 ## What has been overturned
 

@@ -44,7 +44,8 @@ def load_columns(path, names, chunk_rows=500000):
             m = min(chunk_rows, left)
             t = np.frombuffer(f.read(m * dt.itemsize), dtype=dt)
             for k in names:
-                out[k].append(np.array(t[k], dtype=float))
+                col = t[k]
+                out[k].append(np.array(col == b"T", dtype=float) if col.dtype.kind == "S" else np.array(col, dtype=float))
             left -= m
     return {k: np.concatenate(v) for k, v in out.items()}
 

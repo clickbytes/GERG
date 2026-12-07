@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.12.0** · a research programme, not peer reviewed
+**Version 0.13.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 49: 5 assumed, 8 reported, 34 computed, 2 derived |
 | Questions | 3 open or proposed, of 14 |
 | Decisions | 13 in force, 1 superseded |
-| Iterations | 12: 12 closed |
+| Iterations | 13: 1 running, 12 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
 | Open tasks | 19, of which 8 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 24 neutral |
@@ -82,7 +82,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0013](../iterations/I-0013.md) · running · Does the catalogue on this machine, with a method of our own, reproduce the geometry of the reddened fraction of PHAT XX: f_red close to 0.5 on the major axis of M31 and rising towards the near side as a thick disc at 77 degrees requires? · on Q-0014
 
 ## What waits for a decision or for someone outside
 
