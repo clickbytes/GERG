@@ -9,7 +9,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 57: 5 assumed, 9 reported, 41 computed, 2 derived |
-| Questions | 2 open or proposed, of 19 |
+| Questions | 3 open or proposed, of 20 |
 | Decisions | 13 in force, 1 superseded |
 | Iterations | 18: 18 closed |
 | Sources | 28: 7 abstract, 7 extract, 3 secondary, 11 not read |
@@ -86,6 +86,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0011](../questions/Q-0011.md) | Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed? | proposed | data | The data of one region in `external/` with checksums; the footprints and the coverage of C-0032 recomputed from the files; a measured completeness curve of the stellar catalogue in that region; a dust density from the m… |
 | [Q-0012](../questions/Q-0012.md) | Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it? | proposed | data | Counts in several pre-registered apertures of at least two bricks, the frame rerun with the stellar density scaled, the dust and the thickness varied over ranges stated before the run, and the experiment of I-0008 repea… |
+| [Q-0020](../questions/Q-0020.md) | Do the synthetic tables of the depth line regenerate byte for byte on the CI runners (Ubuntu and Windows, Python 3.10 and 3.13), as they did on this machine? | proposed | person | A CI step that regenerates the tables and compares them with git, run on the four runners; the outcome per runner, and any differing table with the digits that differ. |
 
 ## Iterations under way
 
