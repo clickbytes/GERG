@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.26.0 (2026-12-07)
+
+- [neutral] A two-Gaussian decomposition of the HI spectra of the footprint cells: with the component nearer to the model as the disc 43 of 45 cells agree with the stars, with the strongest component 34 of 45 and none of brick 14; which line is the disc there is open (I-0026, C-0068, C-0069).
 ## 0.25.0 (2026-12-07)
 
 - [neutral] The LGLBS cube was read in the footprint cells: the patch where velocity and stars disagree carries the Galactic foreground line at -2 km/s, and all cells of brick 14 carry a second M31 component 40 to 50 km/s below the disc peak; a single-layer velocity model is poor there (I-0025, C-0066, C-0067).

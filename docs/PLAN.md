@@ -35,6 +35,7 @@ Counted by iterations released locally (merge commits on `main`, nothing pushed,
 | 0.23 | released | I-0023, C-0063, C-0064: tilted rings; the agreement is model-dependent; a patch disagrees |
 | 0.24 | released | I-0024, C-0065: the ADS search for precedents; nothing found by title |
 | 0.25 | released | I-0025, C-0066, C-0067: line profiles; foreground in the patch, a second component in brick 14 |
+| 0.26 | released | I-0026, C-0068, C-0069: decomposition; the result in brick 14 depends on which line is the disc |
 
 ## 1. Overview
 

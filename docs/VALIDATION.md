@@ -38,7 +38,7 @@ A result that misses its threshold is recorded as negative. A threshold is not m
 | uncertainty | coverage of the 50, 90 and 95 percent intervals; calibration curves; log score |
 | classification | precision, recall, for environment classes |
 | ranking | rank correlation of recovered against true similarity |
-| identifiability | posterior against prior, per feature; the limit where they stop differing |
+| identifiability | posterior against prior, per feature; the limit where they stop differing (the width of the posterior of the offset over its prior in the depth line, C-0052, C-0062, C-0064) |
 | cost | wall time, memory, energy where measured, on a named machine (NATIVE.md) |
 
 ## 5. Negative controls
