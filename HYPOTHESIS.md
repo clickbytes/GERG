@@ -1,6 +1,6 @@
 # GERG: the aim of the programme
 
-**Version:** 0.9.0
+**Version:** 0.10.0
 
 **Status:** a research programme stated as an aim, not as a hypothesis (D-0005). Unpublished and not peer reviewed.
 

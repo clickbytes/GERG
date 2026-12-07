@@ -6,6 +6,9 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.10.0 (2026-12-07)
+
+- [neutral] First contact of the frame with a real catalogue: in an aperture of 81 arcseconds at the centre of PHAT brick 15 (about 10.6 kpc deprojected) there are 0.465 of the stars the frame of the Synthetic Observer predicts (outcome 2 of the prediction, by 0.035), at every magnitude, so the deficit is population, dust or thickness and not completeness; the turnover of the counts is at F475W 27.0 to 27.5 (I-0010, C-0044, C-0045). The release workflow now installs numpy. One brick, one aperture; the limit of I-0008 is to be restated with measured quantities before it is quoted for M31.
 - [neutral] The programme is renamed GERG, the Galactic Environment Reconstruction Gauge, at the repository clickbytes/GERG; the package is `gerg` (D-0013). Records of what was decided before keep the old name.
 ## 0.9.0 (2026-12-07)
 

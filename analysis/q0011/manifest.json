@@ -1,0 +1,44 @@
+{
+  "question": "Q-0011",
+  "iteration": "I-0010",
+  "frozen": "2026-12-07, before any file of M31 was fetched",
+  "region": {
+    "rule": "the PHAT brick whose centre lies nearest to a deprojected galactocentric radius of 10 kpc on the northeast side, from the brick centres of the PHAT readme and the adopted geometry (distance 779 kpc, inclination 77 degrees, position angle 38 degrees, centre of M31 from the readme or SIMBAD); an aperture of 81.2 arcseconds in diameter at the brick centre",
+    "fallback": "if the brick catalogue cannot be fetched, the next nearest brick; the choice is logged"
+  },
+  "observable": "counts of catalogued stars per magnitude in F475W, bins of 1 mag from 22 to 28, in the aperture",
+  "frame_prediction": "the generator of I-0008 (simulations/sol_at_m31/scene.py) with the matched world (h 0.77 kpc, dust height equal to the stars', no gradient), inclination 77 degrees, dust ratio 1, m50 27.7, the luminosity function of the reference sphere, converted to apparent magnitude with the distance modulus 24.457 and the extinction along the line of sight; Gaia G taken as F475W (assumption C-0036)",
+  "comparison": {
+    "total_ratio": "real counts in F475W 22 to 27.7 over the frame's, the sum over the bins",
+    "holds": [
+      0.5,
+      2.0
+    ],
+    "per_bin_ratio_holds": [
+      0.5,
+      2.0
+    ]
+  },
+  "outcomes": {
+    "1": "total ratio inside 0.5 to 2.0: the frame holds in order of magnitude for this region",
+    "2": "below 0.5",
+    "3": "above 2.0"
+  },
+  "also_measured": [
+    "the turnover of the observed luminosity function as an estimate of the 50 percent completeness limit, to be compared with 27.7 and 26.0",
+    "the stellar surface density per arcsec2 as a measure of crowding"
+  ],
+  "not_done": [
+    "artificial star tests (not in the catalogue file)",
+    "the dust density along the path",
+    "the HI cubes",
+    "the scale height"
+  ],
+  "amendment_before_any_count": {
+    "why": "the PHAT readme carries no brick centres; the centres were estimated from 24000 rows read by range requests from each star catalogue (analysis/q0011/bricks.py), the deprojected radius computed with centre (10.6847, 41.2688), position angle 38, inclination 77, distance 779 kpc",
+    "result": "brick 15 is nearest to 10 kpc (10.57 kpc); brick 13 is at 8.67; bricks 2 to 23: see the log of the script",
+    "rule_unchanged": true,
+    "file": "hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_f275w-f336w-f475w-f814w-f110w-f160w_v2_st.fits",
+    "catalogue": "the star catalogue (_st), version 2 (Williams et al. 2014), not the good-star catalogue: every detected star, so that the counts are not cut by the quality flags"
+  }
+}
