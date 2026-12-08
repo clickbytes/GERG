@@ -5,7 +5,9 @@ import os
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CUBE = "D:/Git/lglbs_cube/m31_hilores.fits"
+CUBE = os.environ.get("LGLBS_CUBE") or next(
+    (p for p in ("D:/Git/data/lglbs_cube/m31_hilores.fits", "D:/Git/lglbs_cube/m31_hilores.fits") if os.path.exists(p)),
+    "D:/Git/data/lglbs_cube/m31_hilores.fits")
 _spec = importlib.util.spec_from_file_location("t0030_run", os.path.join(ROOT, "analysis", "t0030", "run.py"))
 R = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(R)

@@ -1,7 +1,7 @@
 """I-0025 (Q-0026): the aperture-mean line profiles of the LGLBS cube of M31 in the 45 footprint cells; the patch of brick 15 at 10 to 11 kpc against the others.
 
 Usage: python analysis/q0026/run.py [--write] [--cube PATH]
-Needs the cube (data/inputs.tsv; D:/Git/lglbs_cube/m31_hilores.fits) and analysis/results/q0024.csv.
+Needs the cube (data/inputs.tsv; $LGLBS_CUBE, else D:/Git/data/lglbs_cube/m31_hilores.fits) and analysis/results/q0024.csv.
 """
 import csv
 import importlib.util
@@ -21,7 +21,9 @@ _spec.loader.exec_module(Q)
 MANIFEST = os.path.join(HERE, "manifest.json")
 RES = os.path.join(ROOT, "analysis", "results")
 NL = chr(10)
-CUBE = "D:/Git/lglbs_cube/m31_hilores.fits"
+CUBE = os.environ.get("LGLBS_CUBE") or next(
+    (p for p in ("D:/Git/data/lglbs_cube/m31_hilores.fits", "D:/Git/lglbs_cube/m31_hilores.fits") if os.path.exists(p)),
+    "D:/Git/data/lglbs_cube/m31_hilores.fits")
 NCH, NY, NX = 170, 3640, 3129
 V0, DV = 55.25270711222, -4.123801797053
 VEL = V0 + DV * np.arange(NCH)
