@@ -9,8 +9,8 @@ packages = ["src/gerg"]
 name = "gerg"
 version = "0.30.0"
 description = "GERG: how much of the state of matter in another galaxy can be recovered from its light. A research compendium of records and the code that checks them."
-license = "MIT"
-license-files = ["LICENSES/MIT.txt"]
+license = "CC0-1.0"
+license-files = ["LICENSES/CC0-1.0.txt"]
 readme = "README.md"
 requires-python = ">=3.10"
 # The framework itself (tools/, build.py, research.py, init.py) runs on the standard
