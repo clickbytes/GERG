@@ -1,5 +1,7 @@
 # Search (n) NASA ADS: galactic habitable zone and environment similarity (T-0032)
 
+> Abstract excerpts are the words of their authors, quoted with their bibcodes; they are not covered by this repository's CC0 dedication.
+
 Date 2026-12-07; analysis/t0032/manifest.json; ten most cited works per query; abstracts shortened to 500 characters; classification by the agent, from abstracts only.
 
 ## galactic habitable zone, by radius

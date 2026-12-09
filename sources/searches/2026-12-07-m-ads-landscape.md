@@ -1,5 +1,7 @@
 # Search (m) NASA ADS: the landscape of the nine branches of D-0015
 
+> Abstract excerpts are the words of their authors, quoted with their bibcodes; they are not covered by this repository's CC0 dedication.
+
 Date 2026-12-07; analysis/q0028/manifest.json; the ten most cited works of each query; abstracts shortened to 500 characters; classification by the agent, from abstracts only.
 
 ## Branch A, query 1

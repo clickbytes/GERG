@@ -1,5 +1,7 @@
 # Search (k) NASA ADS: keyword queries and the citation lists of the three nearest works
 
+> Abstract excerpts are the words of their authors, quoted with their bibcodes; they are not covered by this repository's CC0 dedication.
+
 Database: NASA ADS (api.adsabs.harvard.edu, search/query), date 2026-12-07, with the author's token (not stored). Read by title only; counts are those returned. Sorted by citation count.
 
 ## Keyword queries (the first round)

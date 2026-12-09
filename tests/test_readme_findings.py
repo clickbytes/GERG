@@ -36,6 +36,7 @@ class Findings(unittest.TestCase):
         text = read("tools/readme-template.md")
         text = re.sub(r"`[^`]*`", "", text)
         text = re.sub(r"\]\([^)]*\)", "]", text)
+        text = re.sub(r"CC0( 1\.0)?|<3", "", text)  # the licence name and the heart of the licence note are not numbers from the records
         self.assertIsNone(re.search(r"\S*\d\S*", text))
 
 

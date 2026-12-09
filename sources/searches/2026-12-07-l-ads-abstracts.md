@@ -1,5 +1,7 @@
 # Search (l) NASA ADS: the abstracts of the five citing papers nearest to the programme
 
+> Abstract excerpts are the words of their authors, quoted with their bibcodes; they are not covered by this repository's CC0 dedication.
+
 Database: NASA ADS (api.adsabs.harvard.edu), date 2026-12-07; the abstracts were read in full by the agent; only the sentence that decides each is quoted. The token is read from a file outside the repository.
 
 - **2025ApJ...982...33L** (Lindberg et al., Scylla IV): SED fits of 1.5 million stars of the SMC and LMC; "We compare A_V with ancillary gas and dust tracers like H I, Halpha, and far-infrared (FIR) dust emission and find positive correlations on a field-by-field basis." HI is a column density, no velocity and no depth of the gas.
