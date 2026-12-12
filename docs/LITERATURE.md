@@ -63,3 +63,10 @@ Recorded on 2026-12-06 by targeted lookups, each DOI checked against Crossref.
 - **Q-0005:** SOL-R features: the local mass function, ages and metallicities near the Sun, the local interstellar medium, the radiation field.
 - **Q-0006:** characteristic times of change of the observables used.
 - **Novelty of the programme as a whole:** whether synthetic observation of the solar neighbourhood at the distance of M31 has been done.
+
+## 4. Author-supplied audiovisual reference awaiting verification
+
+- **YouTube:** [Video GCgG8-fJWsc](https://www.youtube.com/watch?v=GCgG8-fJWsc) — supplied by the author on 2026-12-12.
+- **Reading level:** `not read`. The watch page and YouTube oEmbed metadata could not be retrieved during intake. The title, channel, publication date, content and relevance to GERG remain unverified.
+- **Next review:** verify the metadata and examine the video or its transcript; record relevant timestamps and any original publications or datasets it cites. If relevant, register it in `sources/` and `references.bib` with the appropriate reading level, and map it to the applicable programme question.
+- **Evidence boundary:** this is a reference for follow-up, not evidence for any claim, result, novelty or hypothesis. No video content is reproduced here.
